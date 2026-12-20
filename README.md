@@ -1,8 +1,8 @@
 # Physiological responses to slightly warm office cooling configurations
 
-[Download the interactive overview](https://github.com/bilgekobas/SL2201_PMV05/raw/refs/heads/main/signals/revision/overview.html)
+**[Open the interactive overview](https://bilgekobas.github.io/SL2201_PMV05/)** · [Download an offline copy](https://github.com/bilgekobas/SL2201_PMV05/raw/refs/heads/main/signals/revision/overview.html)
 
-Save the HTML file and open it in a browser. It works offline. Compare T1–T4 across 88 sessions, 83 questionnaires and 14,878 eligible minutes. Filter by configuration, period or sex, switch signal resolution, or group the trend lines. The session table reports medians and cooling requests. Each signal has its own valid count.
+Compare T1–T4 across 88 sessions, 83 questionnaires and 14,878 eligible minutes. Filter by configuration, period or sex, switch signal resolution, or group the trend lines. The session table reports medians and cooling requests. Each signal has its own valid count.
 
 The sortable Table 5 and the AR(1) results use the full analysis samples and stay fixed when you filter the plots. Plot R² describes the displayed points and ignores repeated measurements. The page embeds selected processed observations without participant IDs, dates or absolute timestamps.
 
