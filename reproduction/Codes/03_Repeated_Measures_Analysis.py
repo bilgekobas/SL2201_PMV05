@@ -40,6 +40,8 @@ RNG = np.random.default_rng(2201)
 def paired_estimate(values):
     values = np.asarray(values, dtype=float)
     n = len(values)
+    if n < 2:
+        return (np.nan,)*4
     assert 1 < n <= 11 and np.isfinite(values).all()
     if np.allclose(values, 0, rtol=0, atol=1e-12):
         return 0., 0., 0., 1.

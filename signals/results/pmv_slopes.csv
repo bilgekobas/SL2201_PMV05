@@ -1,0 +1,8 @@
+Outcome,Scale,Per +0.1 PMV
+Wrist skin temperature (°C),Difference in original units,"0.054 [-0.248, 0.356]"
+Tonic EDA,Tonic EDA ratio,"1.197 [0.820, 1.746]"
+Heart rate (bpm),Difference in original units,"3.137 [1.191, 5.083]"
+RMSSD,Ratio,"0.917 [0.821, 1.025]"
+LF/HF,Ratio,"1.383 [0.962, 1.989]"
+Thermal sensation vote,Odds ratio,"1.350 [0.586, 3.110]"
+Thermal comfort vote,Odds ratio,"2.689 [0.918, 7.875]"

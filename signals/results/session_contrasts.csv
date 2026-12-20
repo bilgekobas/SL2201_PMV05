@@ -1,0 +1,363 @@
+Family,Outcome,Comparison,Contrast,Model scale,Model estimate,95% CI low,95% CI high,Model p,Model Holm p
+PMV and SET,PMV,Scenario,T2 − T1,Difference,-0.04749528162,-0.1156439906,0.0206534274,0.151503309,0.7575165448
+PMV and SET,PMV,Scenario by time,T2 − T1,Difference,0.006099016891,-0.0306061145,0.04280414828,0.7189299425,1
+PMV and SET,PMV,Scenario,T3 − T1,Difference,0.05115316766,-0.0360964137,0.138402749,0.2206883209,0.8779331934
+PMV and SET,PMV,Scenario by time,T3 − T1,Difference,0.02178644154,-0.01491868985,0.05849157293,0.2154431566,1
+PMV and SET,PMV,Scenario,T4 − T1,Difference,-0.002355162667,-0.07509965856,0.07038933323,0.9439146424,1
+PMV and SET,PMV,Scenario by time,T4 − T1,Difference,0.02357048464,-0.01313464675,0.06027561604,0.1829804986,1
+PMV and SET,PMV,Scenario,T3 − T2,Difference,0.09864844928,0.005339463876,0.1919574347,0.04025149713,0.2817604799
+PMV and SET,PMV,Scenario by time,T3 − T2,Difference,0.01568742465,-0.02101770675,0.05239255604,0.3634021797,1
+PMV and SET,PMV,Scenario,T4 − T2,Difference,0.04514011895,-0.03163631369,0.1219165516,0.2194832984,0.8779331934
+PMV and SET,PMV,Scenario by time,T4 − T2,Difference,0.01747146775,-0.01923366364,0.05417659915,0.3138227869,1
+PMV and SET,PMV,Scenario,T4 − T3,Difference,-0.05350833033,-0.1246133304,0.01759666977,0.1245277305,0.747166383
+PMV and SET,PMV,Scenario by time,T4 − T3,Difference,0.001784043105,-0.03492108829,0.0384891745,0.9159014133,1
+PMV and SET,PMV,Time within scenario,T1,Difference,-0.02301047334,-0.04896492065,0.002943973977,0.07645464428,0.5351825099
+PMV and SET,PMV,Time within scenario,T2,Difference,-0.01691145644,-0.04286590376,0.009042990868,0.1771934607,1
+PMV and SET,PMV,Time within scenario,T3,Difference,-0.001224031797,-0.02717847911,0.02473041552,0.9183895855,1
+PMV and SET,PMV,Time within scenario,T4,Difference,0.0005600113085,-0.025394436,0.02651445862,0.9626023886,1
+PMV and SET,PMV,Visit order,2 − 1,Difference,0.06432397553,-0.02526151131,0.1539094624,0.1407165528,0.5628662113
+PMV and SET,PMV,Visit order,3 − 1,Difference,0.07683659458,-0.01398653317,0.1676597223,0.08878843003,0.5327305802
+PMV and SET,PMV,Visit order,4 − 1,Difference,0.03612783807,-0.03497716202,0.1072328382,0.284009227,0.5680184539
+PMV and SET,SET (°C),Scenario,T2 − T1,Difference,0.4648984631,0.2423019204,0.6874950059,0.0009031800041,0.009031800041
+PMV and SET,SET (°C),Scenario by time,T2 − T1,Difference,-0.03636363636,-0.1671274654,0.09440019266,0.5493677716,1
+PMV and SET,SET (°C),Scenario,T3 − T1,Difference,0.4995645568,0.214578158,0.7845509556,0.002933239295,0.02639915366
+PMV and SET,SET (°C),Scenario by time,T3 − T1,Difference,0.05454545455,-0.07621837448,0.1853092836,0.3745613112,1
+PMV and SET,SET (°C),Scenario,T4 − T1,Difference,-0.2602244668,-0.497832391,-0.0226165425,0.03483569961,0.2786855969
+PMV and SET,SET (°C),Scenario by time,T4 − T1,Difference,0.02272727273,-0.1080365563,0.1534911018,0.7066783266,1
+PMV and SET,SET (°C),Scenario,T3 − T2,Difference,0.0346660937,-0.2701123512,0.3394445386,0.8050679159,1
+PMV and SET,SET (°C),Scenario by time,T3 − T2,Difference,0.09090909091,-0.03985473812,0.2216729199,0.1524146998,1
+PMV and SET,SET (°C),Scenario,T4 − T2,Difference,-0.7251229299,-0.975900512,-0.4743453478,7.41693062e-05,0.0008158623682
+PMV and SET,SET (°C),Scenario by time,T4 − T2,Difference,0.05909090909,-0.07167291994,0.1898547381,0.3377368185,1
+PMV and SET,SET (°C),Scenario,T4 − T3,Difference,-0.7597890236,-0.9920418046,-0.5275362425,2.634690712e-05,0.0003161628855
+PMV and SET,SET (°C),Scenario by time,T4 − T3,Difference,-0.03181818182,-0.1625820108,0.09894564721,0.5995784794,1
+PMV and SET,SET (°C),Time within scenario,T1,Difference,-0.05454545455,-0.1470094448,0.03791853569,0.2180591738,1
+PMV and SET,SET (°C),Time within scenario,T2,Difference,-0.09090909091,-0.1833730811,0.00155489933,0.05327553371,0.4262042697
+PMV and SET,SET (°C),Time within scenario,T3,Difference,1.387778781e-17,-0.09246399024,0.09246399024,1,1
+PMV and SET,SET (°C),Time within scenario,T4,Difference,-0.03181818182,-0.1242821721,0.06064580842,0.4609569414,1
+PMV and SET,SET (°C),Visit order,2 − 1,Difference,0.2083553738,-0.08426087585,0.5009716234,0.143702378,0.5628662113
+PMV and SET,SET (°C),Visit order,3 − 1,Difference,0.2374647441,-0.0591940559,0.5341235442,0.1048214244,0.5327305802
+PMV and SET,SET (°C),Visit order,4 − 1,Difference,0.05896097641,-0.1732918046,0.2912137575,0.5841012884,0.5841012884
+Measured thermal exposure,Air temperature (°C),Scenario,T2 − T1,Difference,-0.9645271191,-1.166431171,-0.7626230672,8.944074972e-07,9.838482469e-06
+Measured thermal exposure,Air temperature (°C),Scenario by time,T2 − T1,Difference,0.1054545455,-0.0734703174,0.2843794083,0.2184429163,1
+Measured thermal exposure,Air temperature (°C),Scenario,T3 − T1,Difference,2.610895885,2.352401714,2.869390055,6.750990053e-10,1.147668309e-08
+Measured thermal exposure,Air temperature (°C),Scenario by time,T3 − T1,Difference,0.09318181818,-0.08574304467,0.272106681,0.2728442894,1
+Measured thermal exposure,Air temperature (°C),Scenario,T4 − T1,Difference,3.959394451,3.74387447,4.174914432,1.813097426e-12,4.532743565e-11
+Measured thermal exposure,Air temperature (°C),Scenario by time,T4 − T1,Difference,0.1277272727,-0.05119759012,0.3066521356,0.1427885847,1
+Measured thermal exposure,Air temperature (°C),Scenario,T3 − T2,Difference,3.575423004,3.298976649,3.851869359,5.897731767e-11,1.179546353e-09
+Measured thermal exposure,Air temperature (°C),Scenario by time,T3 − T2,Difference,-0.01227272727,-0.1911975901,0.1666521356,0.8815710253,1
+Measured thermal exposure,Air temperature (°C),Scenario,T4 − T2,Difference,4.92392157,4.696456177,5.151386962,3.541456041e-13,9.207785706e-12
+Measured thermal exposure,Air temperature (°C),Scenario by time,T4 − T2,Difference,0.02227272727,-0.1566521356,0.2011975901,0.7871524147,1
+Measured thermal exposure,Air temperature (°C),Scenario,T4 − T3,Difference,1.348498566,1.137835916,1.559161216,5.668933399e-08,7.369613419e-07
+Measured thermal exposure,Air temperature (°C),Scenario by time,T4 − T3,Difference,0.03454545455,-0.1443794083,0.2134703174,0.6761792183,1
+Measured thermal exposure,Air temperature (°C),Time within scenario,T1,Difference,-0.1118181818,-0.2383371657,0.01470080203,0.07724171629,1
+Measured thermal exposure,Air temperature (°C),Time within scenario,T2,Difference,-0.006363636364,-0.1328826202,0.1201553475,0.9129850711,1
+Measured thermal exposure,Air temperature (°C),Time within scenario,T3,Difference,-0.01863636364,-0.1451553475,0.1078826202,0.749524039,1
+Measured thermal exposure,Air temperature (°C),Time within scenario,T4,Difference,0.01590909091,-0.1106098929,0.1424280748,0.7850523647,1
+Measured thermal exposure,Air temperature (°C),Visit order,2 − 1,Difference,0.08869714281,-0.1767176103,0.354111896,0.4736449125,1
+Measured thermal exposure,Air temperature (°C),Visit order,3 − 1,Difference,0.0897475281,-0.1793339815,0.3588290377,0.4744834173,1
+Measured thermal exposure,Air temperature (°C),Visit order,4 − 1,Difference,0.1553735658,-0.05528908407,0.3660362157,0.1313380518,1
+Measured thermal exposure,Globe temperature (°C),Scenario,T2 − T1,Difference,0.3201035591,0.140008994,0.5001981243,0.00268498074,0.02147984592
+Measured thermal exposure,Globe temperature (°C),Scenario by time,T2 − T1,Difference,0.07090909091,-0.04029554542,0.1821137272,0.1858082771,1
+Measured thermal exposure,Globe temperature (°C),Scenario,T3 − T1,Difference,3.470021553,3.239449681,3.700593425,1.314603038e-11,3.023586987e-10
+Measured thermal exposure,Globe temperature (°C),Scenario by time,T3 − T1,Difference,0.06954545455,-0.04165918178,0.1807500909,0.1936811598,1
+Measured thermal exposure,Globe temperature (°C),Scenario,T4 − T1,Difference,4.765519818,4.573280103,4.957759532,9.172599739e-14,2.667212815e-12
+Measured thermal exposure,Globe temperature (°C),Scenario by time,T4 − T1,Difference,0.06954545455,-0.04165918178,0.1807500909,0.1936811598,1
+Measured thermal exposure,Globe temperature (°C),Scenario,T3 − T2,Difference,3.149917994,2.903333115,3.396502872,6.666962895e-11,1.26672295e-09
+Measured thermal exposure,Globe temperature (°C),Scenario by time,T3 − T2,Difference,-0.001363636364,-0.1125682727,0.109841,0.9787402045,1
+Measured thermal exposure,Globe temperature (°C),Scenario,T4 − T2,Difference,4.445416259,4.242521465,4.648311052,3.139987225e-13,8.477965507e-12
+Measured thermal exposure,Globe temperature (°C),Scenario by time,T4 − T2,Difference,-0.001363636364,-0.1125682727,0.109841,0.9787402045,1
+Measured thermal exposure,Globe temperature (°C),Scenario,T4 − T3,Difference,1.295498265,1.107591198,1.483405333,2.780398078e-08,3.892557309e-07
+Measured thermal exposure,Globe temperature (°C),Scenario by time,T4 − T3,Difference,9.436895709e-16,-0.1112046363,0.1112046363,1,1
+Measured thermal exposure,Globe temperature (°C),Time within scenario,T1,Difference,-0.08136363636,-0.1599971888,-0.002730083917,0.04384214828,0.7891586691
+Measured thermal exposure,Globe temperature (°C),Time within scenario,T2,Difference,-0.01045454545,-0.0890880979,0.06817900699,0.7731098295,1
+Measured thermal exposure,Globe temperature (°C),Time within scenario,T3,Difference,-0.01181818182,-0.09045173426,0.06681537063,0.7446363504,1
+Measured thermal exposure,Globe temperature (°C),Time within scenario,T4,Difference,-0.01181818182,-0.09045173426,0.06681537063,0.7446363504,1
+Measured thermal exposure,Globe temperature (°C),Visit order,2 − 1,Difference,0.1559796607,-0.08076523923,0.3927245606,0.1728381249,1
+Measured thermal exposure,Globe temperature (°C),Visit order,3 − 1,Difference,0.1702790136,-0.06973656317,0.4102945903,0.1450156852,1
+Measured thermal exposure,Globe temperature (°C),Visit order,4 − 1,Difference,0.1429982651,-0.04490880247,0.3309053328,0.120814682,1
+Measured thermal exposure,Mean radiant temperature (°C),Scenario,T2 − T1,Difference,1.452366846,1.123779974,1.780953718,1.82802051e-06,1.82802051e-05
+Measured thermal exposure,Mean radiant temperature (°C),Scenario by time,T2 − T1,Difference,0.03302495723,-0.1635753015,0.2296252159,0.7160078358,1
+Measured thermal exposure,Mean radiant temperature (°C),Scenario,T3 − T1,Difference,4.169194567,3.748510633,4.589878501,8.13396448e-10,1.301434317e-08
+Measured thermal exposure,Mean radiant temperature (°C),Scenario by time,T3 − T1,Difference,0.07065937934,-0.1259408794,0.2672596381,0.4418539687,1
+Measured thermal exposure,Mean radiant temperature (°C),Scenario,T4 − T1,Difference,5.385220589,5.0344746,5.735966579,1.078036268e-11,2.587287042e-10
+Measured thermal exposure,Mean radiant temperature (°C),Scenario by time,T4 − T1,Difference,-0.07464007153,-0.2712403302,0.1219601872,0.4173784427,1
+Measured thermal exposure,Mean radiant temperature (°C),Scenario,T3 − T2,Difference,2.716827721,2.266927671,3.166727772,9.889258116e-08,1.186710974e-06
+Measured thermal exposure,Mean radiant temperature (°C),Scenario by time,T3 − T2,Difference,0.03763442212,-0.1589658366,0.2342346808,0.6787621974,1
+Measured thermal exposure,Mean radiant temperature (°C),Scenario,T4 − T2,Difference,3.932853743,3.562667305,4.303040181,4.107635742e-10,7.393744336e-09
+Measured thermal exposure,Mean radiant temperature (°C),Scenario by time,T4 − T2,Difference,-0.1076650288,-0.3042652875,0.08893522996,0.2503807359,1
+Measured thermal exposure,Mean radiant temperature (°C),Scenario,T4 − T3,Difference,1.216026022,0.8731850512,1.558866993,1.310058615e-05,0.0001179052753
+Measured thermal exposure,Mean radiant temperature (°C),Scenario by time,T4 − T3,Difference,-0.1452994509,-0.3418997096,0.05130080785,0.1306350619,1
+Measured thermal exposure,Mean radiant temperature (°C),Time within scenario,T1,Difference,-0.07340500866,-0.2124223848,0.06561236746,0.2666341372,1
+Measured thermal exposure,Mean radiant temperature (°C),Time within scenario,T2,Difference,-0.04038005143,-0.1793974276,0.09863732469,0.5320759212,1
+Measured thermal exposure,Mean radiant temperature (°C),Time within scenario,T3,Difference,-0.002745629315,-0.1417630054,0.1362717468,0.9657656968,1
+Measured thermal exposure,Mean radiant temperature (°C),Time within scenario,T4,Difference,-0.1480450802,-0.2870624563,-0.009027704066,0.03908777345,0.7717805066
+Measured thermal exposure,Mean radiant temperature (°C),Visit order,2 − 1,Difference,0.2785348558,-0.1534119164,0.710481628,0.1813196517,1
+Measured thermal exposure,Mean radiant temperature (°C),Visit order,3 − 1,Difference,0.2749676282,-0.1629465726,0.7128818291,0.1920403136,1
+Measured thermal exposure,Mean radiant temperature (°C),Visit order,4 − 1,Difference,0.09991242601,-0.2429285448,0.4427533968,0.530752265,1
+Measured thermal exposure,Operative temperature (°C),Scenario,T2 − T1,Difference,0.1958368915,0.01948983987,0.3721839431,0.03285682883,0.2299978018
+Measured thermal exposure,Operative temperature (°C),Scenario by time,T2 − T1,Difference,0.07442545662,-0.03966453444,0.1885154477,0.1767350996,1
+Measured thermal exposure,Operative temperature (°C),Scenario,T3 − T1,Difference,3.380623368,3.154849371,3.606397365,1.382437473e-11,3.041362441e-10
+Measured thermal exposure,Operative temperature (°C),Scenario by time,T3 − T1,Difference,0.07625763393,-0.03783235713,0.190347625,0.1672580503,1
+Measured thermal exposure,Operative temperature (°C),Scenario,T4 − T1,Difference,4.680988113,4.492748635,4.86922759,8.890709383e-14,2.667212815e-12
+Measured thermal exposure,Operative temperature (°C),Scenario by time,T4 − T1,Difference,0.07518017153,-0.03890981952,0.1892701626,0.1727765964,1
+Measured thermal exposure,Operative temperature (°C),Scenario,T3 − T2,Difference,3.184786477,2.943332681,3.426240272,4.856243048e-11,1.01981104e-09
+Measured thermal exposure,Operative temperature (°C),Scenario by time,T3 − T2,Difference,0.001832177311,-0.1122578137,0.1159221684,0.9721605364,1
+Measured thermal exposure,Operative temperature (°C),Scenario,T4 − T2,Difference,4.485151221,4.286478382,4.683824061,2.330454183e-13,6.525271712e-12
+Measured thermal exposure,Operative temperature (°C),Scenario by time,T4 − T2,Difference,0.0007547149159,-0.1133352761,0.114844706,0.9885300658,1
+Measured thermal exposure,Operative temperature (°C),Scenario,T4 − T3,Difference,1.300364744,1.116367758,1.484361731,2.189866147e-08,3.284799221e-07
+Measured thermal exposure,Operative temperature (°C),Scenario by time,T4 − T3,Difference,-0.001077462396,-0.1151674535,0.1130125287,0.9836257221,1
+Measured thermal exposure,Operative temperature (°C),Time within scenario,T1,Difference,-0.08618506113,-0.1668588675,-0.005511254788,0.03858902533,0.7717805066
+Measured thermal exposure,Operative temperature (°C),Time within scenario,T2,Difference,-0.01175960451,-0.09243341086,0.06891420183,0.7520326232,1
+Measured thermal exposure,Operative temperature (°C),Time within scenario,T3,Difference,-0.009927427202,-0.09060123355,0.07074637914,0.7895216634,1
+Measured thermal exposure,Operative temperature (°C),Time within scenario,T4,Difference,-0.0110048896,-0.09167869594,0.06966891675,0.7673998545,1
+Measured thermal exposure,Operative temperature (°C),Visit order,2 − 1,Difference,0.1479586429,-0.0838599301,0.3797772158,0.1854258793,1
+Measured thermal exposure,Operative temperature (°C),Visit order,3 − 1,Difference,0.1633764508,-0.07164474086,0.3983976424,0.152446383,1
+Measured thermal exposure,Operative temperature (°C),Visit order,4 − 1,Difference,0.1441440439,-0.03985294309,0.3281410308,0.1114832347,1
+Measured thermal exposure,Relative humidity (percentage points),Scenario,T2 − T1,Difference,4.622785666,0.03410938228,9.211461949,0.04861487595,0.2916892557
+Measured thermal exposure,Relative humidity (percentage points),Scenario by time,T2 − T1,Difference,-1.834090909,-3.798332659,0.1301508411,0.06414372645,1
+Measured thermal exposure,Relative humidity (percentage points),Scenario,T3 − T1,Difference,2.510397646,-3.364403072,8.385198365,0.3634820939,1
+Measured thermal exposure,Relative humidity (percentage points),Scenario by time,T3 − T1,Difference,-0.7386363636,-2.702878114,1.225605387,0.4216765703,1
+Measured thermal exposure,Relative humidity (percentage points),Scenario,T4 − T1,Difference,0.1803406382,-4.717785062,5.078466338,0.9362366625,1
+Measured thermal exposure,Relative humidity (percentage points),Scenario by time,T4 − T1,Difference,0.04772727273,-1.916514478,2.011969023,0.9578903907,1
+Measured thermal exposure,Relative humidity (percentage points),Scenario,T3 − T2,Difference,-2.112388019,-8.395188303,4.170412264,0.4710277698,1
+Measured thermal exposure,Relative humidity (percentage points),Scenario by time,T3 − T2,Difference,1.095454545,-0.8687872048,3.059696296,0.2423530709,1
+Measured thermal exposure,Relative humidity (percentage points),Scenario,T4 − T2,Difference,-4.442445027,-9.612054264,0.727164209,0.08454250353,0.4227125176
+Measured thermal exposure,Relative humidity (percentage points),Scenario by time,T4 − T2,Difference,1.881818182,-0.08242356842,3.846059932,0.05856148613,1
+Measured thermal exposure,Relative humidity (percentage points),Scenario,T4 − T3,Difference,-2.330057008,-7.117790074,2.457676058,0.3036499797,1
+Measured thermal exposure,Relative humidity (percentage points),Scenario by time,T4 − T3,Difference,0.7863636364,-1.177878114,2.750605387,0.3933444296,1
+Measured thermal exposure,Relative humidity (percentage points),Time within scenario,T1,Difference,0.5072727273,-0.8816559342,1.896201389,0.4347233933,1
+Measured thermal exposure,Relative humidity (percentage points),Time within scenario,T2,Difference,-1.326818182,-2.715746843,0.06211047966,0.05917055461,1
+Measured thermal exposure,Relative humidity (percentage points),Time within scenario,T3,Difference,-0.2313636364,-1.620292298,1.157565025,0.7182631298,1
+Measured thermal exposure,Relative humidity (percentage points),Time within scenario,T4,Difference,0.555,-0.8339286615,1.943928661,0.3941997443,1
+Measured thermal exposure,Relative humidity (percentage points),Visit order,2 − 1,Difference,1.74407474,-4.288010163,7.776159642,0.5339245208,1
+Measured thermal exposure,Relative humidity (percentage points),Visit order,3 − 1,Difference,2.304022801,-3.811396528,8.419442129,0.4208236958,1
+Measured thermal exposure,Relative humidity (percentage points),Visit order,4 − 1,Difference,-1.134432008,-5.922165074,3.653301058,0.6090504491,1
+Other exposure indicators,PPD (percentage points),Scenario,T2 − T1,Difference,-1.135051051,-2.479809719,0.2097076165,0.08942463198,1
+Other exposure indicators,PPD (percentage points),Scenario by time,T2 − T1,Difference,0.1686213201,-0.6741245923,1.011367233,0.6652254539,1
+Other exposure indicators,PPD (percentage points),Scenario,T3 − T1,Difference,1.070288997,-0.6513816324,2.791959627,0.1961283993,1
+Other exposure indicators,PPD (percentage points),Scenario by time,T3 − T1,Difference,0.5383081221,-0.3044377903,1.381054035,0.1851093676,1
+Other exposure indicators,PPD (percentage points),Scenario,T4 − T1,Difference,-0.1669468215,-1.602392816,1.268499173,0.8007840062,1
+Other exposure indicators,PPD (percentage points),Scenario by time,T4 − T1,Difference,0.5097808173,-0.3329650952,1.35252673,0.2074582957,1
+Other exposure indicators,PPD (percentage points),Scenario,T3 − T2,Difference,2.205340048,0.3641009598,4.046579137,0.02354307454,0.4237753417
+Other exposure indicators,PPD (percentage points),Scenario by time,T3 − T2,Difference,0.369686802,-0.4730591104,1.212432714,0.3514156618,1
+Other exposure indicators,PPD (percentage points),Scenario,T4 − T2,Difference,0.9681042295,-0.5469028006,2.48311126,0.1849492426,1
+Other exposure indicators,PPD (percentage points),Scenario by time,T4 − T2,Difference,0.3411594972,-0.5015864153,1.18390541,0.3882697241,1
+Other exposure indicators,PPD (percentage points),Scenario,T4 − T3,Difference,-1.237235819,-2.640330119,0.1658584813,0.07781978489,1
+Other exposure indicators,PPD (percentage points),Scenario by time,T4 − T3,Difference,-0.02852730484,-0.8712732173,0.8142186076,0.9413653615,1
+Other exposure indicators,PPD (percentage points),Time within scenario,T1,Difference,-0.5197660749,-1.115677424,0.07614527459,0.08062175065,0.8868392571
+Other exposure indicators,PPD (percentage points),Time within scenario,T2,Difference,-0.3511447548,-0.9470561043,0.2447665947,0.2185312841,1
+Other exposure indicators,PPD (percentage points),Time within scenario,T3,Difference,0.0185420472,-0.5773693023,0.6144533967,0.9460940943,1
+Other exposure indicators,PPD (percentage points),Time within scenario,T4,Difference,-0.009985257636,-0.6058966071,0.5859260919,0.9709524516,1
+Other exposure indicators,PPD (percentage points),Visit order,2 − 1,Difference,1.439751931,-0.3280124423,3.207516305,0.09963484272,1
+Other exposure indicators,PPD (percentage points),Visit order,3 − 1,Difference,1.576766563,-0.2154198195,3.368952945,0.07839487822,0.9407385387
+Other exposure indicators,PPD (percentage points),Visit order,4 − 1,Difference,0.7120787876,-0.6910155126,2.115173088,0.2845325178,1
+Other exposure indicators,CO₂ (ppm),Scenario,T2 − T1,Difference,48.90693516,-32.43909425,130.2529646,0.2100218484,1
+Other exposure indicators,CO₂ (ppm),Scenario by time,T2 − T1,Difference,-49.72727273,-121.5734461,22.11890062,0.1540590622,1
+Other exposure indicators,CO₂ (ppm),Scenario,T3 − T1,Difference,12.76971801,-91.37615818,116.9155942,0.7902582951,1
+Other exposure indicators,CO₂ (ppm),Scenario by time,T3 − T1,Difference,-67.63636364,-139.482537,4.209809711,0.06233007086,1
+Other exposure indicators,CO₂ (ppm),Scenario,T4 − T1,Difference,24.99316169,-61.83865051,111.8249739,0.5357270785,1
+Other exposure indicators,CO₂ (ppm),Scenario by time,T4 − T1,Difference,-15.27272727,-87.11890062,56.57344608,0.6459223092,1
+Other exposure indicators,CO₂ (ppm),Scenario,T3 − T2,Difference,-36.13721715,-147.5159297,75.24149538,0.4862885577,1
+Other exposure indicators,CO₂ (ppm),Scenario by time,T3 − T2,Difference,-17.90909091,-89.75526426,53.93708244,0.5908231617,1
+Other exposure indicators,CO₂ (ppm),Scenario,T4 − T2,Difference,-23.91377347,-115.5583261,67.73077913,0.5738339639,1
+Other exposure indicators,CO₂ (ppm),Scenario by time,T4 − T2,Difference,34.45454545,-37.39162789,106.3007188,0.3103979652,1
+Other exposure indicators,CO₂ (ppm),Scenario,T4 − T3,Difference,12.22344369,-72.65137658,97.09826396,0.7548988804,1
+Other exposure indicators,CO₂ (ppm),Scenario by time,T4 − T3,Difference,52.36363636,-19.48253698,124.2098097,0.1354530839,1
+Other exposure indicators,CO₂ (ppm),Time within scenario,T1,Difference,106.9545455,56.15162908,157.7574618,0.0008533156102,0.01365304976
+Other exposure indicators,CO₂ (ppm),Time within scenario,T2,Difference,57.22727273,6.424356351,108.0301891,0.03091782912,0.4019317785
+Other exposure indicators,CO₂ (ppm),Time within scenario,T3,Difference,39.31818182,-11.48473456,90.12109819,0.1153450969,1
+Other exposure indicators,CO₂ (ppm),Time within scenario,T4,Difference,91.68181818,40.87890181,142.4847346,0.0024344267,0.03651640051
+Other exposure indicators,CO₂ (ppm),Visit order,2 − 1,Difference,36.06787353,-70.8662673,143.0020144,0.4696512378,1
+Other exposure indicators,CO₂ (ppm),Visit order,3 − 1,Difference,37.22115804,-71.19029874,145.6326148,0.461947973,1
+Other exposure indicators,CO₂ (ppm),Visit order,4 − 1,Difference,-0.9640563136,-85.83887658,83.91076396,0.9803068415,1
+Other exposure indicators,Recorded IAQ index,Scenario,T2 − T1,Difference,11.23879263,-40.52943253,63.00701778,0.6389985249,1
+Other exposure indicators,Recorded IAQ index,Scenario by time,T2 − T1,Difference,-36.31818182,-112.0915886,39.45522496,0.3106468766,1
+Other exposure indicators,Recorded IAQ index,Scenario,T3 − T1,Difference,7.862903912,-58.41503499,74.14084282,0.7968890544,1
+Other exposure indicators,Recorded IAQ index,Scenario by time,T3 − T1,Difference,5.136363636,-70.63704314,80.90977042,0.8829504485,1
+Other exposure indicators,Recorded IAQ index,Scenario,T4 − T1,Difference,25.28418621,-29.97516495,80.54353737,0.3319983884,1
+Other exposure indicators,Recorded IAQ index,Scenario by time,T4 − T1,Difference,46.18181818,-29.5915886,121.955225,0.2043156409,1
+Other exposure indicators,Recorded IAQ index,Scenario,T3 − T2,Difference,-3.375888714,-74.25677018,67.50499275,0.9175850065,1
+Other exposure indicators,Recorded IAQ index,Scenario by time,T3 − T2,Difference,41.45454545,-34.31886132,117.2279522,0.2508243759,1
+Other exposure indicators,Recorded IAQ index,Scenario,T4 − T2,Difference,14.04539359,-44.27676261,72.36754979,0.6032827096,1
+Other exposure indicators,Recorded IAQ index,Scenario by time,T4 − T2,Difference,82.5,6.726593221,158.2734068,0.03569741797,0.8567380313
+Other exposure indicators,Recorded IAQ index,Scenario,T4 − T3,Difference,17.4212823,-36.59264853,71.43521313,0.4888088692,1
+Other exposure indicators,Recorded IAQ index,Scenario by time,T4 − T3,Difference,41.04545455,-34.72795223,116.8188613,0.2552246502,1
+Other exposure indicators,Recorded IAQ index,Time within scenario,T1,Difference,30.77272727,-22.80716249,84.35261704,0.2295439727,1
+Other exposure indicators,Recorded IAQ index,Time within scenario,T2,Difference,-5.545454545,-59.12534431,48.03443522,0.8222674291,1
+Other exposure indicators,Recorded IAQ index,Time within scenario,T3,Difference,35.90909091,-17.67079886,89.48898068,0.1662247708,1
+Other exposure indicators,Recorded IAQ index,Time within scenario,T4,Difference,76.95454545,23.37465569,130.5344352,0.009488761133,0.1328426559
+Other exposure indicators,Recorded IAQ index,Visit order,2 − 1,Difference,32.24122994,-35.81114729,100.2936072,0.3159744465,1
+Other exposure indicators,Recorded IAQ index,Visit order,3 − 1,Difference,13.90235855,-55.0901755,82.8948926,0.66301802,1
+Other exposure indicators,Recorded IAQ index,Visit order,4 − 1,Difference,30.6712823,-23.34264853,84.68521313,0.2344762977,1
+Other exposure indicators,Recorded texp (°C),Scenario,T2 − T1,Difference,-0.3697032517,-0.5447038806,-0.1947026228,0.0008325196386,0.01581787313
+Other exposure indicators,Recorded texp (°C),Scenario by time,T2 − T1,Difference,0.07801580182,-0.03466391086,0.1906955145,0.1539344308,1
+Other exposure indicators,Recorded texp (°C),Scenario,T3 − T1,Difference,3.297947993,3.073897797,3.521998189,1.637845743e-11,3.439476061e-10
+Other exposure indicators,Recorded texp (°C),Scenario by time,T3 − T1,Difference,0.07880327773,-0.03387643495,0.1914829904,0.1502288654,1
+Other exposure indicators,Recorded texp (°C),Scenario,T4 − T1,Difference,4.597385621,4.410583366,4.784187876,9.857828588e-14,2.267300575e-12
+Other exposure indicators,Recorded texp (°C),Scenario by time,T4 − T1,Difference,0.07385380227,-0.03882591041,0.186533515,0.1748756312,1
+Other exposure indicators,Recorded texp (°C),Scenario,T3 − T2,Difference,3.667651244,3.428040966,3.907261523,1.111250197e-11,2.444750433e-10
+Other exposure indicators,Recorded texp (°C),Scenario by time,T3 − T2,Difference,0.0007874759091,-0.1118922368,0.1134671886,0.9878824429,1
+Other exposure indicators,Recorded texp (°C),Scenario,T4 − T2,Difference,4.967088873,4.769932915,5.164244831,7.806401757e-14,1.873536422e-12
+Other exposure indicators,Recorded texp (°C),Scenario by time,T4 − T2,Difference,-0.004161999545,-0.1168417122,0.1085177131,0.936032376,1
+Other exposure indicators,Recorded texp (°C),Scenario,T4 − T3,Difference,1.299437629,1.116845472,1.482029785,2.047836128e-08,4.095672255e-07
+Other exposure indicators,Recorded texp (°C),Scenario by time,T4 − T3,Difference,-0.004949475455,-0.1176291881,0.1077302372,0.9239683592,1
+Other exposure indicators,Recorded texp (°C),Time within scenario,T1,Difference,-0.08620401955,-0.1658806085,-0.006527430607,0.03664094163,0.4396912996
+Other exposure indicators,Recorded texp (°C),Time within scenario,T2,Difference,-0.008188217727,-0.08786480667,0.07148837121,0.823498149,1
+Other exposure indicators,Recorded texp (°C),Time within scenario,T3,Difference,-0.007400741818,-0.08707733076,0.07227584712,0.8401943854,1
+Other exposure indicators,Recorded texp (°C),Time within scenario,T4,Difference,-0.01235021727,-0.09202680621,0.06732637167,0.736970091,1
+Other exposure indicators,Recorded texp (°C),Visit order,2 − 1,Difference,0.1449522021,-0.08509641899,0.3750008231,0.190623585,1
+Other exposure indicators,Recorded texp (°C),Visit order,3 − 1,Difference,0.1650319806,-0.06819480693,0.3982587681,0.145957441,1
+Other exposure indicators,Recorded texp (°C),Visit order,4 − 1,Difference,0.1439294755,-0.03866268086,0.3265216319,0.1095501838,1
+Contextual temperatures,Climalab air temperature (°C),Scenario,T2 − T1,Difference,-0.2857885606,-1.446747051,0.8751699297,0.595386323,1
+Contextual temperatures,Climalab air temperature (°C),Scenario by time,T2 − T1,Difference,0.4090909091,0.00034221846,0.8178395997,0.04984210514,0.4984210514
+Contextual temperatures,Climalab air temperature (°C),Scenario,T3 − T1,Difference,1.722481055,0.2361265266,3.208835583,0.02731736817,0.2731736817
+Contextual temperatures,Climalab air temperature (°C),Scenario by time,T3 − T1,Difference,-0.07954545455,-0.4882941452,0.3292032361,0.6737750982,1
+Contextual temperatures,Climalab air temperature (°C),Scenario,T4 − T1,Difference,0.719302333,-0.5199484372,1.958553103,0.2249885891,0.8999543565
+Contextual temperatures,Climalab air temperature (°C),Scenario by time,T4 − T1,Difference,-0.1172727273,-0.5260214179,0.2914759634,0.5370164389,1
+Contextual temperatures,Climalab air temperature (°C),Scenario,T3 − T2,Difference,2.008269616,0.4186891174,3.597850114,0.01831643965,0.215835344
+Contextual temperatures,Climalab air temperature (°C),Scenario by time,T3 − T2,Difference,-0.4886363636,-0.8973850543,-0.07988767301,0.0237513931,0.2612653241
+Contextual temperatures,Climalab air temperature (°C),Scenario,T4 − T2,Difference,1.005090894,-0.3028465951,2.313028382,0.1176354813,0.7058128877
+Contextual temperatures,Climalab air temperature (°C),Scenario by time,T4 − T2,Difference,-0.5263636364,-0.935112327,-0.1176149457,0.01668954273,0.2002745127
+Contextual temperatures,Climalab air temperature (°C),Scenario,T4 − T3,Difference,-1.003178722,-2.214499593,0.2081421491,0.09477603784,0.6634322649
+Contextual temperatures,Climalab air temperature (°C),Scenario by time,T4 − T3,Difference,-0.03772727273,-0.4464759634,0.3710214179,0.8411859128,1
+Contextual temperatures,Climalab air temperature (°C),Time within scenario,T1,Difference,0.785,0.4959710291,1.074028971,0.0001233455871,0.0008634191095
+Contextual temperatures,Climalab air temperature (°C),Time within scenario,T2,Difference,1.194090909,0.9050619381,1.48311988,3.376939001e-06,2.7015512e-05
+Contextual temperatures,Climalab air temperature (°C),Time within scenario,T3,Difference,0.7054545455,0.4164255745,0.9944835164,0.000285495719,0.001712974314
+Contextual temperatures,Climalab air temperature (°C),Time within scenario,T4,Difference,0.6677272727,0.3786983018,0.9567562437,0.0004329885442,0.002164942721
+Contextual temperatures,Climalab air temperature (°C),Visit order,2 − 1,Difference,1.476966027,-0.04918220201,3.003114255,0.05645781565,0.1983928903
+Contextual temperatures,Climalab air temperature (°C),Visit order,3 − 1,Difference,0.9114275831,-0.6358046801,2.458659846,0.2186665553,0.4373331106
+Contextual temperatures,Climalab air temperature (°C),Visit order,4 − 1,Difference,0.194321278,-1.016999593,1.405642149,0.7281908994,0.7281908994
+Contextual temperatures,Outdoor temperature (°C),Scenario,T2 − T1,Difference,-1.843152114,-5.843976918,2.157672691,0.3288508028,0.9865524083
+Contextual temperatures,Outdoor temperature (°C),Scenario by time,T2 − T1,Difference,-0.4818181818,-3.120472338,2.156835974,0.6926838048,1
+Contextual temperatures,Outdoor temperature (°C),Scenario,T3 − T1,Difference,5.103699072,-0.01848584284,10.22588399,0.05068616751,0.4561755076
+Contextual temperatures,Outdoor temperature (°C),Scenario by time,T3 − T1,Difference,-0.004545454545,-2.643199611,2.634108701,0.9970129911,1
+Contextual temperatures,Outdoor temperature (°C),Scenario,T4 − T1,Difference,1.286993912,-2.983637004,5.557624828,0.5171314099,1
+Contextual temperatures,Outdoor temperature (°C),Scenario by time,T4 − T1,Difference,0.7090909091,-1.929563247,3.347745065,0.5626420208,1
+Contextual temperatures,Outdoor temperature (°C),Scenario,T3 − T2,Difference,6.946851186,1.468935189,12.42476718,0.01798627867,0.215835344
+Contextual temperatures,Outdoor temperature (°C),Scenario by time,T3 − T2,Difference,0.4772727273,-2.161381429,3.115926883,0.6954152191,1
+Contextual temperatures,Outdoor temperature (°C),Scenario,T4 − T2,Difference,3.130146026,-1.377188897,7.637480949,0.1528188453,0.7640942263
+Contextual temperatures,Outdoor temperature (°C),Scenario by time,T4 − T2,Difference,1.190909091,-1.447745065,3.829563247,0.3383063757,1
+Contextual temperatures,Outdoor temperature (°C),Scenario,T4 − T3,Difference,-3.81670516,-7.991085749,0.3576754296,0.06896675058,0.5517340046
+Contextual temperatures,Outdoor temperature (°C),Scenario by time,T4 − T3,Difference,0.7136363636,-1.925017792,3.35229052,0.5601841024,1
+Contextual temperatures,Outdoor temperature (°C),Time within scenario,T1,Difference,-0.3818181818,-2.247628429,1.483992065,0.6581568186,1
+Contextual temperatures,Outdoor temperature (°C),Time within scenario,T2,Difference,-0.8636363636,-2.729446611,1.002173883,0.3266757726,1
+Contextual temperatures,Outdoor temperature (°C),Time within scenario,T3,Difference,-0.3863636364,-2.252173883,1.479446611,0.6543896046,1
+Contextual temperatures,Outdoor temperature (°C),Time within scenario,T4,Difference,0.3272727273,-1.53853752,2.193082974,0.7041220919,1
+Contextual temperatures,Outdoor temperature (°C),Visit order,2 − 1,Difference,5.967953617,0.7086340632,11.22727317,0.0299552299,0.1497761495
+Contextual temperatures,Outdoor temperature (°C),Visit order,3 − 1,Difference,6.953072183,1.621094107,12.28505026,0.01568338963,0.09410033779
+Contextual temperatures,Outdoor temperature (°C),Visit order,4 − 1,Difference,4.18329484,0.008914250643,8.35767543,0.04959822256,0.1983928903
+Physiology,Wrist skin temperature (°C),Scenario,T2 − T1,Difference,-0.5574584469,-1.260654958,0.1457380639,0.1077877318,1
+Physiology,Wrist skin temperature (°C),Scenario by time,T2 − T1,Difference,-0.01217322591,-0.5031816582,0.4788352064,0.9570348158,1
+Physiology,Wrist skin temperature (°C),Scenario,T3 − T1,Difference,0.3099986785,-0.5902913207,1.210288678,0.4606812612,1
+Physiology,Wrist skin temperature (°C),Scenario by time,T3 − T1,Difference,-0.1638104655,-0.6548188978,0.3271979669,0.4743704052,1
+Physiology,Wrist skin temperature (°C),Scenario,T4 − T1,Difference,0.3833508198,-0.3672675916,1.133969231,0.2816746174,1
+Physiology,Wrist skin temperature (°C),Scenario by time,T4 − T1,Difference,-0.1593122255,-0.6503206578,0.3316962069,0.4862810773,1
+Physiology,Wrist skin temperature (°C),Scenario,T3 − T2,Difference,0.8674571254,-0.09535719514,1.830271446,0.07248060635,1
+Physiology,Wrist skin temperature (°C),Scenario by time,T3 − T2,Difference,-0.1516372395,-0.6426456719,0.3393711928,0.5070297109,1
+Physiology,Wrist skin temperature (°C),Scenario,T4 − T2,Difference,0.9408092668,0.148587076,1.733031458,0.02447876743,0.7098842553
+Physiology,Wrist skin temperature (°C),Scenario by time,T4 − T2,Difference,-0.1471389995,-0.6381474319,0.3438694328,0.5194368076,1
+Physiology,Wrist skin temperature (°C),Scenario,T4 − T3,Difference,0.07335214134,-0.660349035,0.8070533177,0.8282069211,1
+Physiology,Wrist skin temperature (°C),Scenario by time,T4 − T3,Difference,0.00449824,-0.4865101923,0.4955066723,0.9841158736,1
+Physiology,Wrist skin temperature (°C),Time within scenario,T1,Difference,0.5401119914,0.1929165993,0.8873073835,0.006059645179,0.1090736132
+Physiology,Wrist skin temperature (°C),Time within scenario,T2,Difference,0.5279387655,0.1807433734,0.8751341576,0.006908263216,0.1174404747
+Physiology,Wrist skin temperature (°C),Time within scenario,T3,Difference,0.3763015259,0.02910613381,0.723496918,0.03637562868,0.4847272695
+Physiology,Wrist skin temperature (°C),Time within scenario,T4,Difference,0.3807997659,0.03360437381,0.727995158,0.03462337639,0.4847272695
+Physiology,Wrist skin temperature (°C),Visit order,2 − 1,Difference,0.1342954393,-0.7900977397,1.058688618,0.7528310996,1
+Physiology,Wrist skin temperature (°C),Visit order,3 − 1,Difference,0.5358297203,-0.4013341302,1.472993571,0.2314910427,1
+Physiology,Wrist skin temperature (°C),Visit order,4 − 1,Difference,0.1931820188,-0.5405191575,0.9268831952,0.5704347968,1
+Physiology,Tonic EDA,Scenario,T2 − T1,Ratio,0.5941525437,0.2694902928,1.309944197,0.1730414303,1
+Physiology,Tonic EDA,Scenario by time,T2 − T1,Ratio,0.8438203916,0.4379346484,1.625888374,0.5767609795,1
+Physiology,Tonic EDA,Scenario,T3 − T1,Ratio,1.443073335,0.5244418102,3.970813559,0.4382303772,1
+Physiology,Tonic EDA,Scenario by time,T3 − T1,Ratio,0.9305209108,0.4829313821,1.7929445,0.8116842997,1
+Physiology,Tonic EDA,Scenario,T4 − T1,Ratio,1.928631962,0.8293531371,4.484966751,0.1135560681,1
+Physiology,Tonic EDA,Scenario by time,T4 − T1,Ratio,1.271978584,0.6601446225,2.450871313,0.4328069788,1
+Physiology,Tonic EDA,Scenario,T3 − T2,Ratio,2.428792657,0.822754271,7.169861013,0.09772368141,1
+Physiology,Tonic EDA,Scenario by time,T3 − T2,Ratio,1.102747599,0.5723153729,2.124793994,0.746548613,1
+Physiology,Tonic EDA,Scenario,T4 − T2,Ratio,3.246021552,1.332070938,7.909981078,0.01464884144,0.4394652432
+Physiology,Tonic EDA,Scenario by time,T4 − T2,Ratio,1.507404415,0.7823283593,2.904494057,0.1934625736,1
+Physiology,Tonic EDA,Scenario,T4 − T3,Ratio,1.336475365,0.5857487766,3.049372823,0.4515382514,1
+Physiology,Tonic EDA,Scenario by time,T4 − T3,Ratio,1.366953251,0.709435559,2.633870217,0.3132445404,1
+Physiology,Tonic EDA,Time within scenario,T1,Ratio,1.550963653,0.9754136372,2.466121204,0.06119229242,0.7343075091
+Physiology,Tonic EDA,Time within scenario,T2,Ratio,1.308734757,0.8230739173,2.08096336,0.2251910841,1
+Physiology,Tonic EDA,Time within scenario,T3,Ratio,1.443204111,0.9076427861,2.294777349,0.1084509386,1
+Physiology,Tonic EDA,Time within scenario,T4,Ratio,1.972792551,1.240705257,3.136853357,0.008511223837,0.1361795814
+Physiology,Tonic EDA,Visit order,2 − 1,Ratio,1.011508771,0.357774617,2.859761275,0.9809103569,1
+Physiology,Tonic EDA,Visit order,3 − 1,Ratio,1.080000773,0.3765549063,3.097560673,0.8739575186,1
+Physiology,Tonic EDA,Visit order,4 − 1,Ratio,1.184121723,0.5189754103,2.701754703,0.6577921029,1
+Physiology,Heart rate (bpm),Scenario,T2 − T1,Difference,1.643646346,-3.933533881,7.220826574,0.5262260562,1
+Physiology,Heart rate (bpm),Scenario by time,T2 − T1,Difference,-0.7277609102,-7.798892654,6.343370834,0.8232423578,1
+Physiology,Heart rate (bpm),Scenario,T3 − T1,Difference,-1.055474803,-6.655286147,4.544336541,0.6833891098,1
+Physiology,Heart rate (bpm),Scenario by time,T3 − T1,Difference,-2.448688744,-8.970102473,4.072724984,0.4223421025,1
+Physiology,Heart rate (bpm),Scenario,T4 − T1,Difference,1.024340378,-3.542606314,5.59128707,0.6280573669,1
+Physiology,Heart rate (bpm),Scenario by time,T4 − T1,Difference,1.989379939,-4.927490981,8.906250858,0.5360347769,1
+Physiology,Heart rate (bpm),Scenario,T3 − T2,Difference,-2.699121149,-9.9168936,4.518651302,0.4241728171,1
+Physiology,Heart rate (bpm),Scenario by time,T3 − T2,Difference,-1.720927834,-8.548627298,5.106771629,0.5867505843,1
+Physiology,Heart rate (bpm),Scenario,T4 − T2,Difference,-0.6193059684,-6.583180231,5.344568294,0.8216879951,1
+Physiology,Heart rate (bpm),Scenario by time,T4 − T2,Difference,2.717140849,-4.430446371,9.864728069,0.4167930167,1
+Physiology,Heart rate (bpm),Scenario,T4 − T3,Difference,2.079815181,-2.581301114,6.740931475,0.343569585,1
+Physiology,Heart rate (bpm),Scenario by time,T4 − T3,Difference,4.438068683,-2.149162558,11.02529992,0.1642062754,1
+Physiology,Heart rate (bpm),Time within scenario,T1,Difference,4.452954193,-0.4094786809,9.315387067,0.06858983069,0.7544881376
+Physiology,Heart rate (bpm),Time within scenario,T2,Difference,3.725193283,-1.465933836,8.916320402,0.140919685,1
+Physiology,Heart rate (bpm),Time within scenario,T3,Difference,2.004265449,-2.420373377,6.428904275,0.3366289566,1
+Physiology,Heart rate (bpm),Time within scenario,T4,Difference,6.442334132,1.529033958,11.35563431,0.01526012025,0.2289018038
+Physiology,Heart rate (bpm),Visit order,2 − 1,Difference,-1.219641953,-7.332705391,4.893421486,0.6661151279,1
+Physiology,Heart rate (bpm),Visit order,3 − 1,Difference,-1.798013152,-8.303110788,4.707084483,0.5517466538,1
+Physiology,Heart rate (bpm),Visit order,4 − 1,Difference,1.662390798,-2.863243669,6.188025265,0.4321671051,1
+Physiology,RMSSD,Scenario,T2 − T1,Ratio,0.8192192157,0.5675498746,1.182486603,0.2539035438,1
+Physiology,RMSSD,Scenario by time,T2 − T1,Ratio,0.5441997744,0.3748172977,0.79012734,0.004568913746,0.1370674124
+Physiology,RMSSD,Scenario,T3 − T1,Ratio,0.8640682306,0.6331382421,1.179227312,0.3198017488,1
+Physiology,RMSSD,Scenario by time,T3 − T1,Ratio,0.8281657339,0.6207681239,1.104854544,0.1756869373,1
+Physiology,RMSSD,Scenario,T4 − T1,Ratio,0.7847711923,0.6085685534,1.011990877,0.0596514187,1
+Physiology,RMSSD,Scenario by time,T4 − T1,Ratio,0.6604971942,0.4985428408,0.8750633002,0.008215889257,0.2382607885
+Physiology,RMSSD,Scenario,T3 − T2,Ratio,1.054746048,0.6903746926,1.611428169,0.7850256914,1
+Physiology,RMSSD,Scenario by time,T3 − T2,Ratio,1.521804626,1.072571038,2.159194345,0.0233179453,0.6529024684
+Physiology,RMSSD,Scenario,T4 − T2,Ratio,0.9579501765,0.6748445217,1.359822168,0.7902285515,1
+Physiology,RMSSD,Scenario by time,T4 − T2,Ratio,1.213703543,0.8618777107,1.709147681,0.2360601772,1
+Physiology,RMSSD,Scenario,T4 − T3,Ratio,0.9082282678,0.704101399,1.171533798,0.419198715,1
+Physiology,RMSSD,Scenario by time,T4 − T3,Ratio,0.797542288,0.6184730844,1.028458177,0.07558842221,1
+Physiology,RMSSD,Time within scenario,T1,Ratio,1.043939767,0.8353043597,1.304686398,0.6765013212,1
+Physiology,RMSSD,Time within scenario,T2,Ratio,0.5681117855,0.4227420013,0.7634703907,0.001655915639,0.03146239715
+Physiology,RMSSD,Time within scenario,T3,Ratio,0.8645551431,0.7182684851,1.040635376,0.1107936592,1
+Physiology,RMSSD,Time within scenario,T4,Ratio,0.6895192869,0.579322597,0.8206772004,0.0007722137863,0.01544427573
+Physiology,RMSSD,Visit order,2 − 1,Ratio,0.8768612477,0.6315564189,1.217445702,0.3932386914,1
+Physiology,RMSSD,Visit order,3 − 1,Ratio,1.094393644,0.7572153164,1.581713181,0.5972456742,1
+Physiology,RMSSD,Visit order,4 − 1,Ratio,0.9308826168,0.7255489741,1.19432661,0.5363265766,1
+Physiology,LF/HF,Scenario,T2 − T1,Ratio,0.4916982906,0.1080358781,2.237841848,0.3115191607,1
+Physiology,LF/HF,Scenario by time,T2 − T1,Ratio,0.5292073871,0.03269583079,8.565632122,0.6124316671,1
+Physiology,LF/HF,Scenario,T3 − T1,Ratio,0.8300309478,0.2174451118,3.1683921,0.756650502,1
+Physiology,LF/HF,Scenario by time,T3 − T1,Ratio,0.3858915695,0.02963117847,5.025527541,0.4171714967,1
+Physiology,LF/HF,Scenario,T4 − T1,Ratio,0.6845683891,0.1955726607,2.396213652,0.5052372366,1
+Physiology,LF/HF,Scenario by time,T4 − T1,Ratio,0.4591555763,0.03182760055,6.623931419,0.5202180476,1
+Physiology,LF/HF,Scenario,T3 − T2,Ratio,1.68808996,0.388557588,7.333913431,0.4348994052,1
+Physiology,LF/HF,Scenario by time,T3 − T2,Ratio,0.7291877985,0.1149821282,4.624326005,0.7036780855,1
+Physiology,LF/HF,Scenario,T4 − T2,Ratio,1.392252937,0.4413345681,4.392060764,0.52522496,1
+Physiology,LF/HF,Scenario by time,T4 − T2,Ratio,0.8676288116,0.1144991857,6.574542431,0.8755670555,1
+Physiology,LF/HF,Scenario,T4 − T3,Ratio,0.8247504397,0.3230281421,2.105740024,0.6481608574,1
+Physiology,LF/HF,Scenario by time,T4 − T3,Ratio,1.189856459,0.266938151,5.303694458,0.7953238544,1
+Physiology,LF/HF,Time within scenario,T1,Ratio,4.357017992,0.3979156045,47.70761833,0.1939164018,1
+Physiology,LF/HF,Time within scenario,T2,Ratio,2.305766107,0.4490443134,11.83971644,0.272831697,1
+Physiology,LF/HF,Time within scenario,T3,Ratio,1.681336512,0.7053546159,4.007760637,0.2051113941,1
+Physiology,LF/HF,Time within scenario,T4,Ratio,2.000549107,0.5411044275,7.396348149,0.2561638946,1
+Physiology,LF/HF,Visit order,2 − 1,Ratio,0.4027907491,0.08741378804,1.856004541,0.2071362407,1
+Physiology,LF/HF,Visit order,3 − 1,Ratio,0.767231509,0.2082838915,2.826162812,0.6518521088,1
+Physiology,LF/HF,Visit order,4 − 1,Ratio,0.8254537051,0.3532497489,1.928872763,0.6163671232,1
+Questionnaire,Thermal sensation vote,Scenario,T2 − T1,Odds ratio,0.3750879388,0.09208115179,1.527901846,0.1711811091,1
+Questionnaire,Thermal sensation vote,Scenario,T3 − T1,Odds ratio,2.662768854,0.4339761045,16.33808382,0.2900124479,1
+Questionnaire,Thermal sensation vote,Scenario,T4 − T1,Odds ratio,2.64850734,0.592966882,11.82965077,0.202116326,1
+Questionnaire,Thermal sensation vote,Scenario,T3 − T2,Odds ratio,7.099052193,0.9714545346,51.87740676,0.05343053639,0.5877359003
+Questionnaire,Thermal sensation vote,Scenario,T4 − T2,Odds ratio,7.061030406,1.328388526,37.53280716,0.02184159052,0.2620990862
+Questionnaire,Thermal sensation vote,Scenario,T4 − T3,Odds ratio,0.9946441037,0.2241807396,4.413032516,0.9943634189,1
+Questionnaire,Thermal sensation vote,Time across scenarios,Afternoon − Morning,Odds ratio,2.796383074,1.136362511,6.881394117,0.02520824166,0.02520824166
+Questionnaire,Thermal sensation vote,Visit order,2 − 1,Odds ratio,0.2477756444,0.03876921547,1.583544294,0.1404111651,0.7020558254
+Questionnaire,Thermal sensation vote,Visit order,3 − 1,Odds ratio,0.1089092172,0.01471420405,0.8061066402,0.02993049039,0.1795829423
+Questionnaire,Thermal sensation vote,Visit order,4 − 1,Odds ratio,0.6921217562,0.155530398,3.079992924,0.6290134122,1
+Questionnaire,Thermal comfort vote,Scenario,T2 − T1,Odds ratio,3.122431932,0.5308359417,18.36646768,0.207867594,1
+Questionnaire,Thermal comfort vote,Scenario,T3 − T1,Odds ratio,2.767742222,0.3351447056,22.8569835,0.3446108908,1
+Questionnaire,Thermal comfort vote,Scenario,T4 − T1,Odds ratio,2.834422875,0.460437197,17.44853171,0.2612024396,1
+Questionnaire,Thermal comfort vote,Scenario,T3 − T2,Odds ratio,0.8864059433,0.0937865239,8.37770144,0.9162038356,1
+Questionnaire,Thermal comfort vote,Scenario,T4 − T2,Odds ratio,0.9077613017,0.1387384515,5.939453495,0.919569176,1
+Questionnaire,Thermal comfort vote,Scenario,T4 − T3,Odds ratio,1.024092075,0.1883461505,5.568282522,0.9780164005,1
+Questionnaire,Thermal comfort vote,Time across scenarios,Afternoon − Morning,Odds ratio,3.581151664,1.329653015,9.645108229,0.01161608802,0.02323217604
+Questionnaire,Thermal comfort vote,Visit order,2 − 1,Odds ratio,0.2161563503,0.02327608193,2.00736395,0.1779383503,0.7117534011
+Questionnaire,Thermal comfort vote,Visit order,3 − 1,Odds ratio,0.8447671741,0.1015900904,7.024618006,0.875955374,1
+Questionnaire,Thermal comfort vote,Visit order,4 − 1,Odds ratio,0.9077551043,0.1665572338,4.947364402,0.9109284378,1

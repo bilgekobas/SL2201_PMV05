@@ -1,0 +1,8 @@
+work/
+__pycache__/
+experiments/*.csv
+!experiments/comparison.csv
+!experiments/duration_results.csv
+!experiments/model_means.csv
+!experiments/model_contrasts.csv
+!experiments/paired_check.csv

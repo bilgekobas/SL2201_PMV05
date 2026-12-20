@@ -1,0 +1,481 @@
+Signal,Comparison,Contrast,Bin start,Period,Estimate,CI low,CI high,Scale
+skin-temp-wrist-smooth,Within-session change,T1,0,Morning,0,0,0,Difference
+skin-temp-wrist-smooth,Within-session change,T1,0,Afternoon,0,0,0,Difference
+skin-temp-wrist-smooth,Within-session change,T1,0,Pooled,0,0,0,Difference
+skin-temp-wrist-smooth,Within-session change,T1,0,Afternoon minus morning,0,0,0,Difference
+skin-temp-wrist-smooth,Within-session change,T2,0,Morning,0,0,0,Difference
+skin-temp-wrist-smooth,Within-session change,T2,0,Afternoon,0,0,0,Difference
+skin-temp-wrist-smooth,Within-session change,T2,0,Pooled,0,0,0,Difference
+skin-temp-wrist-smooth,Within-session change,T2,0,Afternoon minus morning,0,0,0,Difference
+skin-temp-wrist-smooth,Within-session change,T3,0,Morning,0,0,0,Difference
+skin-temp-wrist-smooth,Within-session change,T3,0,Afternoon,0,0,0,Difference
+skin-temp-wrist-smooth,Within-session change,T3,0,Pooled,0,0,0,Difference
+skin-temp-wrist-smooth,Within-session change,T3,0,Afternoon minus morning,0,0,0,Difference
+skin-temp-wrist-smooth,Within-session change,T4,0,Morning,0,0,0,Difference
+skin-temp-wrist-smooth,Within-session change,T4,0,Afternoon,0,0,0,Difference
+skin-temp-wrist-smooth,Within-session change,T4,0,Pooled,0,0,0,Difference
+skin-temp-wrist-smooth,Within-session change,T4,0,Afternoon minus morning,0,0,0,Difference
+skin-temp-wrist-smooth,Difference in changes,T2 − T1,0,Morning,0,0,0,Difference
+skin-temp-wrist-smooth,Difference in changes,T2 − T1,0,Afternoon,0,0,0,Difference
+skin-temp-wrist-smooth,Difference in changes,T2 − T1,0,Pooled,0,0,0,Difference
+skin-temp-wrist-smooth,Difference in changes,T2 − T1,0,Afternoon minus morning,0,0,0,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T1,0,Morning,0,0,0,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T1,0,Afternoon,0,0,0,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T1,0,Pooled,0,0,0,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T1,0,Afternoon minus morning,0,0,0,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T1,0,Morning,0,0,0,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T1,0,Afternoon,0,0,0,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T1,0,Pooled,0,0,0,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T1,0,Afternoon minus morning,0,0,0,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T2,0,Morning,0,0,0,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T2,0,Afternoon,0,0,0,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T2,0,Pooled,0,0,0,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T2,0,Afternoon minus morning,0,0,0,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T2,0,Morning,0,0,0,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T2,0,Afternoon,0,0,0,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T2,0,Pooled,0,0,0,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T2,0,Afternoon minus morning,0,0,0,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T3,0,Morning,0,0,0,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T3,0,Afternoon,0,0,0,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T3,0,Pooled,0,0,0,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T3,0,Afternoon minus morning,0,0,0,Difference
+skin-temp-wrist-smooth,Within-session change,T1,30,Morning,0.4116411305,-0.1263799334,0.9496621945,Difference
+skin-temp-wrist-smooth,Within-session change,T1,30,Afternoon,0.229759605,-0.04885183398,0.508371044,Difference
+skin-temp-wrist-smooth,Within-session change,T1,30,Pooled,0.3207003678,0.04423782782,0.5971629077,Difference
+skin-temp-wrist-smooth,Within-session change,T1,30,Afternoon minus morning,-0.1818815255,-0.8364469191,0.472683868,Difference
+skin-temp-wrist-smooth,Within-session change,T2,30,Morning,-0.1280811491,-0.5034644669,0.2473021687,Difference
+skin-temp-wrist-smooth,Within-session change,T2,30,Afternoon,0.2682859814,-0.03627371864,0.5728456814,Difference
+skin-temp-wrist-smooth,Within-session change,T2,30,Pooled,0.07010241614,-0.2436082176,0.3838130499,Difference
+skin-temp-wrist-smooth,Within-session change,T2,30,Afternoon minus morning,0.3963671305,0.1249246035,0.6678096574,Difference
+skin-temp-wrist-smooth,Within-session change,T3,30,Morning,0.420336615,0.05806753299,0.782605697,Difference
+skin-temp-wrist-smooth,Within-session change,T3,30,Afternoon,0.255656755,-0.06671095546,0.5780244655,Difference
+skin-temp-wrist-smooth,Within-session change,T3,30,Pooled,0.337996685,0.1132471197,0.5627462503,Difference
+skin-temp-wrist-smooth,Within-session change,T3,30,Afternoon minus morning,-0.16467986,-0.6826279159,0.3532681959,Difference
+skin-temp-wrist-smooth,Within-session change,T4,30,Morning,0.5366778991,-0.007798755442,1.081154554,Difference
+skin-temp-wrist-smooth,Within-session change,T4,30,Afternoon,0.3496957177,0.01309125534,0.6863001801,Difference
+skin-temp-wrist-smooth,Within-session change,T4,30,Pooled,0.4431868084,0.03359062996,0.8527829869,Difference
+skin-temp-wrist-smooth,Within-session change,T4,30,Afternoon minus morning,-0.1869821814,-0.5722595688,0.1982952061,Difference
+skin-temp-wrist-smooth,Difference in changes,T2 − T1,30,Morning,-0.5397222796,-1.115607,0.03616244036,Difference
+skin-temp-wrist-smooth,Difference in changes,T2 − T1,30,Afternoon,0.03852637636,-0.3043299286,0.3813826813,Difference
+skin-temp-wrist-smooth,Difference in changes,T2 − T1,30,Pooled,-0.2505979516,-0.4927997096,-0.008396193695,Difference
+skin-temp-wrist-smooth,Difference in changes,T2 − T1,30,Afternoon minus morning,0.578248656,-0.2364540793,1.392951391,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T1,30,Morning,0.008695484456,-0.573765406,0.5911563749,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T1,30,Afternoon,0.02589715,-0.3290469965,0.3808412965,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T1,30,Pooled,0.01729631723,-0.2054316865,0.240024321,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T1,30,Afternoon minus morning,0.01720166554,-0.8384039781,0.8728073092,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T1,30,Morning,0.1250367685,-0.5515483128,0.8016218499,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T1,30,Afternoon,0.1199361127,-0.3115083868,0.5513806122,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T1,30,Pooled,0.1224864406,-0.3048270763,0.5497999576,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T1,30,Afternoon minus morning,-0.005100655819,-0.7517170834,0.7415157718,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T2,30,Morning,0.5484177641,0.1395668406,0.9572686876,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T2,30,Afternoon,-0.01262922636,-0.4249453587,0.399686906,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T2,30,Pooled,0.2678942689,-0.03194419716,0.5677327349,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T2,30,Afternoon minus morning,-0.5610469905,-1.12204157,-5.241070308e-05,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T2,30,Morning,0.6647590482,0.1233914036,1.206126693,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T2,30,Afternoon,0.08140973636,-0.3804574541,0.5432769268,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T2,30,Pooled,0.3730843923,-0.07230590234,0.8184746869,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T2,30,Afternoon minus morning,-0.5833493118,-1.051655193,-0.1150434307,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T3,30,Morning,0.1163412841,-0.3804663636,0.6131489317,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T3,30,Afternoon,0.09403896273,-0.3730627335,0.561140659,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T3,30,Pooled,0.1051901234,-0.2952174586,0.5055977054,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T3,30,Afternoon minus morning,-0.02230232136,-0.5596092541,0.5150046113,Difference
+skin-temp-wrist-smooth,Within-session change,T1,60,Morning,0.4032024078,-0.3844131745,1.19081799,Difference
+skin-temp-wrist-smooth,Within-session change,T1,60,Afternoon,0.5610727309,0.04625360277,1.075891859,Difference
+skin-temp-wrist-smooth,Within-session change,T1,60,Pooled,0.4821375694,-0.0669869967,1.031262135,Difference
+skin-temp-wrist-smooth,Within-session change,T1,60,Afternoon minus morning,0.1578703231,-0.5935303185,0.9092709647,Difference
+skin-temp-wrist-smooth,Within-session change,T2,60,Morning,-0.1470305314,-0.6537111743,0.3596501115,Difference
+skin-temp-wrist-smooth,Within-session change,T2,60,Afternoon,0.5429119305,0.2113084713,0.8745153896,Difference
+skin-temp-wrist-smooth,Within-session change,T2,60,Pooled,0.1979406995,-0.08955198655,0.4854333856,Difference
+skin-temp-wrist-smooth,Within-session change,T2,60,Afternoon minus morning,0.6899424618,0.05530549642,1.324579427,Difference
+skin-temp-wrist-smooth,Within-session change,T3,60,Morning,0.2220934541,-0.2373720626,0.6815589708,Difference
+skin-temp-wrist-smooth,Within-session change,T3,60,Afternoon,0.4035160941,-0.005070071003,0.8121022592,Difference
+skin-temp-wrist-smooth,Within-session change,T3,60,Pooled,0.3128047741,-0.01520763816,0.6408171863,Difference
+skin-temp-wrist-smooth,Within-session change,T3,60,Afternoon minus morning,0.18142264,-0.3893083478,0.7521536278,Difference
+skin-temp-wrist-smooth,Within-session change,T4,60,Morning,0.9326426114,0.06177675679,1.803508466,Difference
+skin-temp-wrist-smooth,Within-session change,T4,60,Afternoon,0.3320637259,-0.1001891844,0.7643166363,Difference
+skin-temp-wrist-smooth,Within-session change,T4,60,Pooled,0.6323531686,-0.001889422146,1.266595759,Difference
+skin-temp-wrist-smooth,Within-session change,T4,60,Afternoon minus morning,-0.6005788855,-1.131092952,-0.07006481921,Difference
+skin-temp-wrist-smooth,Difference in changes,T2 − T1,60,Morning,-0.5502329392,-1.22254048,0.1220746014,Difference
+skin-temp-wrist-smooth,Difference in changes,T2 − T1,60,Afternoon,-0.01816080045,-0.5648110465,0.5284894456,Difference
+skin-temp-wrist-smooth,Difference in changes,T2 − T1,60,Pooled,-0.2841968698,-0.7938848265,0.2254910869,Difference
+skin-temp-wrist-smooth,Difference in changes,T2 − T1,60,Afternoon minus morning,0.5320721387,-0.1480165234,1.212160801,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T1,60,Morning,-0.1811089537,-0.8735067003,0.5112887928,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T1,60,Afternoon,-0.1575566368,-0.7770692123,0.4619559387,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T1,60,Pooled,-0.1693327953,-0.6707307213,0.3320651308,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T1,60,Afternoon minus morning,0.02355231691,-0.8254597091,0.8725643429,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T1,60,Morning,0.5294402035,-0.5392301861,1.598110593,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T1,60,Afternoon,-0.229009005,-0.7316133644,0.2735953544,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T1,60,Pooled,0.1502155993,-0.5222539831,0.8226851816,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T1,60,Afternoon minus morning,-0.7584492085,-1.748637944,0.2317395264,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T2,60,Morning,0.3691239855,-0.1820568962,0.9203048671,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T2,60,Afternoon,-0.1393958364,-0.5334790464,0.2546873737,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T2,60,Pooled,0.1148640745,-0.2048720768,0.4346002258,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T2,60,Afternoon minus morning,-0.5085198218,-1.222157724,0.2051180805,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T2,60,Morning,1.079673143,0.07906871152,2.080277574,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T2,60,Afternoon,-0.2108482045,-0.7180758701,0.296379461,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T2,60,Pooled,0.4344124691,-0.2352175465,1.104042485,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T2,60,Afternoon minus morning,-1.290521347,-2.141027569,-0.4400151253,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T3,60,Morning,0.7105491573,-0.1630730361,1.584171351,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T3,60,Afternoon,-0.07145236818,-0.6283368711,0.4854321347,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T3,60,Pooled,0.3195483945,-0.3171320512,0.9562288403,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T3,60,Afternoon minus morning,-0.7820015255,-1.506725068,-0.05727798325,Difference
+skin-temp-wrist-smooth,Within-session change,T1,90,Morning,0.1538071028,-0.6801132669,0.9877274725,Difference
+skin-temp-wrist-smooth,Within-session change,T1,90,Afternoon,0.4384353477,-0.2620769421,1.138947638,Difference
+skin-temp-wrist-smooth,Within-session change,T1,90,Pooled,0.2961212253,-0.3744531541,0.9666956046,Difference
+skin-temp-wrist-smooth,Within-session change,T1,90,Afternoon minus morning,0.2846282449,-0.4727364687,1.041992959,Difference
+skin-temp-wrist-smooth,Within-session change,T2,90,Morning,-0.1886502125,-0.8858700781,0.5085696531,Difference
+skin-temp-wrist-smooth,Within-session change,T2,90,Afternoon,0.4256377736,0.09605142943,0.7552241178,Difference
+skin-temp-wrist-smooth,Within-session change,T2,90,Pooled,0.1184937806,-0.2247398816,0.4617274428,Difference
+skin-temp-wrist-smooth,Within-session change,T2,90,Afternoon minus morning,0.6142879861,-0.2332071531,1.461783125,Difference
+skin-temp-wrist-smooth,Within-session change,T3,90,Morning,0.235441912,-0.190530965,0.661414789,Difference
+skin-temp-wrist-smooth,Within-session change,T3,90,Afternoon,0.304030345,-0.2403349813,0.8483956713,Difference
+skin-temp-wrist-smooth,Within-session change,T3,90,Pooled,0.2697361285,-0.1195560277,0.6590282847,Difference
+skin-temp-wrist-smooth,Within-session change,T3,90,Afternoon minus morning,0.06858843302,-0.5224948685,0.6596717345,Difference
+skin-temp-wrist-smooth,Within-session change,T4,90,Morning,0.8373073695,-0.1738901763,1.848504915,Difference
+skin-temp-wrist-smooth,Within-session change,T4,90,Afternoon,0.2405081323,-0.1660558625,0.647072127,Difference
+skin-temp-wrist-smooth,Within-session change,T4,90,Pooled,0.5389077509,-0.1375163404,1.215331842,Difference
+skin-temp-wrist-smooth,Within-session change,T4,90,Afternoon minus morning,-0.5967992373,-1.335332454,0.1417339791,Difference
+skin-temp-wrist-smooth,Difference in changes,T2 − T1,90,Morning,-0.3424573153,-1.119531183,0.4346165522,Difference
+skin-temp-wrist-smooth,Difference in changes,T2 − T1,90,Afternoon,-0.01279757409,-0.7542659972,0.728670849,Difference
+skin-temp-wrist-smooth,Difference in changes,T2 − T1,90,Pooled,-0.1776274447,-0.768527082,0.4132721926,Difference
+skin-temp-wrist-smooth,Difference in changes,T2 − T1,90,Afternoon minus morning,0.3296597412,-0.6245880832,1.283907566,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T1,90,Morning,0.08163480917,-0.5480169502,0.7112865686,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T1,90,Afternoon,-0.1344050027,-0.9000573304,0.631247325,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T1,90,Pooled,-0.02638509678,-0.5343345357,0.4815643421,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T1,90,Afternoon minus morning,-0.2160398119,-1.182124239,0.7500446151,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T1,90,Morning,0.6835002667,-0.554277617,1.92127815,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T1,90,Afternoon,-0.1979272155,-0.9681825953,0.5723281644,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T1,90,Pooled,0.2427865256,-0.6680019867,1.153575038,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T1,90,Afternoon minus morning,-0.8814274822,-1.847156234,0.08430126991,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T2,90,Morning,0.4240921245,-0.2333262941,1.081510543,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T2,90,Afternoon,-0.1216074286,-0.6627470498,0.4195321926,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T2,90,Pooled,0.1512423479,-0.1088651803,0.4113498761,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T2,90,Afternoon minus morning,-0.5456995531,-1.631719087,0.540319981,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T2,90,Morning,1.025957582,-0.1688004114,2.220715575,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T2,90,Afternoon,-0.1851296414,-0.6834096506,0.3131503679,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T2,90,Pooled,0.4204139703,-0.3023045246,1.143132465,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T2,90,Afternoon minus morning,-1.211087223,-2.334551139,-0.08762330792,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T3,90,Morning,0.6018654576,-0.4225236394,1.626254555,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T3,90,Afternoon,-0.06352221273,-0.8124756208,0.6854311954,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T3,90,Pooled,0.2691716224,-0.5157663077,1.054109553,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T3,90,Afternoon minus morning,-0.6653876703,-1.534926768,0.2041514274,Difference
+skin-temp-wrist-smooth,Within-session change,T1,120,Morning,0.2235182559,-0.6625704213,1.109606933,Difference
+skin-temp-wrist-smooth,Within-session change,T1,120,Afternoon,0.5303132027,-0.163589321,1.224215726,Difference
+skin-temp-wrist-smooth,Within-session change,T1,120,Pooled,0.3769157293,-0.3174018846,1.071233343,Difference
+skin-temp-wrist-smooth,Within-session change,T1,120,Afternoon minus morning,0.3067949468,-0.471022459,1.084612353,Difference
+skin-temp-wrist-smooth,Within-session change,T2,120,Morning,-0.5251231814,-1.320248647,0.2700022845,Difference
+skin-temp-wrist-smooth,Within-session change,T2,120,Afternoon,0.3066090114,-0.09703485408,0.7102528768,Difference
+skin-temp-wrist-smooth,Within-session change,T2,120,Pooled,-0.109257085,-0.5206708276,0.3021566576,Difference
+skin-temp-wrist-smooth,Within-session change,T2,120,Afternoon minus morning,0.8317321927,-0.1239145425,1.787378928,Difference
+skin-temp-wrist-smooth,Within-session change,T3,120,Morning,0.2295687031,-0.1968591199,0.6559965261,Difference
+skin-temp-wrist-smooth,Within-session change,T3,120,Afternoon,0.1449534514,-0.5340772753,0.8239841781,Difference
+skin-temp-wrist-smooth,Within-session change,T3,120,Pooled,0.1872610772,-0.2493325644,0.6238547188,Difference
+skin-temp-wrist-smooth,Within-session change,T3,120,Afternoon minus morning,-0.08461525173,-0.8080727837,0.6388422803,Difference
+skin-temp-wrist-smooth,Within-session change,T4,120,Morning,0.8677651723,-0.003170118743,1.738700463,Difference
+skin-temp-wrist-smooth,Within-session change,T4,120,Afternoon,0.1466148264,-0.3005518144,0.5937814672,Difference
+skin-temp-wrist-smooth,Within-session change,T4,120,Pooled,0.5071899993,-0.1073354622,1.121715461,Difference
+skin-temp-wrist-smooth,Within-session change,T4,120,Afternoon minus morning,-0.7211503459,-1.358650464,-0.08365022799,Difference
+skin-temp-wrist-smooth,Difference in changes,T2 − T1,120,Morning,-0.7486414373,-1.527203639,0.02992076418,Difference
+skin-temp-wrist-smooth,Difference in changes,T2 − T1,120,Afternoon,-0.2237041914,-0.999501269,0.5520928863,Difference
+skin-temp-wrist-smooth,Difference in changes,T2 − T1,120,Pooled,-0.4861728143,-1.066880854,0.09453522581,Difference
+skin-temp-wrist-smooth,Difference in changes,T2 − T1,120,Afternoon minus morning,0.5249372459,-0.5080937812,1.557968273,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T1,120,Morning,0.006050447208,-0.7421474093,0.7542483037,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T1,120,Afternoon,-0.3853597514,-1.154042089,0.3833225867,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T1,120,Pooled,-0.1896546521,-0.65961428,0.2803049758,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T1,120,Afternoon minus morning,-0.3914101986,-1.582164972,0.7993445751,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T1,120,Morning,0.6442469164,-0.5170219603,1.805515793,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T1,120,Afternoon,-0.3836983764,-1.17270333,0.4053065778,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T1,120,Pooled,0.13027427,-0.7184291796,0.9789777196,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T1,120,Afternoon minus morning,-1.027945293,-2.057973575,0.002082989247,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T2,120,Morning,0.7546918845,-0.03935701268,1.548740782,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T2,120,Afternoon,-0.16165556,-0.9886695414,0.6653584214,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T2,120,Pooled,0.2965181622,-0.082373702,0.6754100265,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T2,120,Afternoon minus morning,-0.9163474445,-2.349768309,0.5170734197,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T2,120,Morning,1.392888354,0.3850580666,2.400718641,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T2,120,Afternoon,-0.159994185,-0.8032023875,0.4832140175,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T2,120,Pooled,0.6164470843,-0.02550318261,1.258397351,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T2,120,Afternoon minus morning,-1.552882539,-2.653099234,-0.4526658429,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T3,120,Morning,0.6381964692,-0.09877982212,1.37517276,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T3,120,Afternoon,0.001661375,-0.8092982715,0.8126210215,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T3,120,Pooled,0.3199289221,-0.3434365275,0.9832943717,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T3,120,Afternoon minus morning,-0.6365350942,-1.437387344,0.1643171552,Difference
+skin-temp-wrist-smooth,Within-session change,T1,150,Morning,0.111727641,-0.9052565929,1.128711875,Difference
+skin-temp-wrist-smooth,Within-session change,T1,150,Afternoon,0.3936086573,-0.4234233006,1.210640615,Difference
+skin-temp-wrist-smooth,Within-session change,T1,150,Pooled,0.2526681491,-0.5454381582,1.050774456,Difference
+skin-temp-wrist-smooth,Within-session change,T1,150,Afternoon minus morning,0.2818810163,-0.6431603846,1.206922417,Difference
+skin-temp-wrist-smooth,Within-session change,T2,150,Morning,-0.6067314247,-1.552754726,0.3392918764,Difference
+skin-temp-wrist-smooth,Within-session change,T2,150,Afternoon,0.2558780291,-0.3003327343,0.8120887924,Difference
+skin-temp-wrist-smooth,Within-session change,T2,150,Pooled,-0.1754266978,-0.6174966419,0.2666432463,Difference
+skin-temp-wrist-smooth,Within-session change,T2,150,Afternoon minus morning,0.8626094538,-0.4129130496,2.138131957,Difference
+skin-temp-wrist-smooth,Within-session change,T3,150,Morning,0.116736843,-0.2916777584,0.5251514443,Difference
+skin-temp-wrist-smooth,Within-session change,T3,150,Afternoon,-0.09267065091,-0.8125968808,0.6272555789,Difference
+skin-temp-wrist-smooth,Within-session change,T3,150,Pooled,0.01203309602,-0.4328376529,0.456903845,Difference
+skin-temp-wrist-smooth,Within-session change,T3,150,Afternoon minus morning,-0.2094074939,-0.9700339416,0.5512189539,Difference
+skin-temp-wrist-smooth,Within-session change,T4,150,Morning,0.8258599868,0.06853691151,1.583183062,Difference
+skin-temp-wrist-smooth,Within-session change,T4,150,Afternoon,-0.02356850182,-0.4235998881,0.3764628844,Difference
+skin-temp-wrist-smooth,Within-session change,T4,150,Pooled,0.4011457425,-0.105713723,0.908005208,Difference
+skin-temp-wrist-smooth,Within-session change,T4,150,Afternoon minus morning,-0.8494284886,-1.512376925,-0.186480052,Difference
+skin-temp-wrist-smooth,Difference in changes,T2 − T1,150,Morning,-0.7184590657,-1.518218073,0.08129994187,Difference
+skin-temp-wrist-smooth,Difference in changes,T2 − T1,150,Afternoon,-0.1377306282,-0.9835438834,0.7080826271,Difference
+skin-temp-wrist-smooth,Difference in changes,T2 − T1,150,Pooled,-0.4280948469,-1.007440088,0.1512503942,Difference
+skin-temp-wrist-smooth,Difference in changes,T2 − T1,150,Afternoon minus morning,0.5807284375,-0.5886583387,1.750115214,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T1,150,Morning,0.005009201985,-0.9413220569,0.9513404609,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T1,150,Afternoon,-0.4862793082,-1.375317284,0.402758668,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T1,150,Pooled,-0.2406350531,-0.8279201397,0.3466500335,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T1,150,Afternoon minus morning,-0.4912885102,-1.902758544,0.9201815241,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T1,150,Morning,0.7141323458,-0.3965610022,1.824825694,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T1,150,Afternoon,-0.4171771591,-1.206392684,0.3720383662,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T1,150,Pooled,0.1484775934,-0.594640818,0.8915960048,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T1,150,Afternoon minus morning,-1.131309505,-2.357727796,0.095108786,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T2,150,Morning,0.7234682676,-0.1611396461,1.608076181,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T2,150,Afternoon,-0.34854868,-1.410553293,0.7134559335,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T2,150,Pooled,0.1874597938,-0.1414128104,0.5163323981,Difference
+skin-temp-wrist-smooth,Difference in changes,T3 − T2,150,Afternoon minus morning,-1.072016948,-2.912707351,0.7686734557,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T2,150,Morning,1.432591412,0.5546220097,2.310560813,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T2,150,Afternoon,-0.2794465309,-1.027841584,0.4689485218,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T2,150,Pooled,0.5765724403,0.1437969215,1.009347959,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T2,150,Afternoon minus morning,-1.712037942,-3.095031888,-0.3290439973,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T3,150,Morning,0.7091231439,0.131034592,1.287211696,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T3,150,Afternoon,0.06910214909,-0.6202019351,0.7584062333,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T3,150,Pooled,0.3891126465,-0.05845059738,0.8366758903,Difference
+skin-temp-wrist-smooth,Difference in changes,T4 − T3,150,Afternoon minus morning,-0.6400209948,-1.544123622,0.264081632,Difference
+eda_tonic,Within-session change,T1,0,Morning,1,1,1,Ratio
+eda_tonic,Within-session change,T1,0,Afternoon,1,1,1,Ratio
+eda_tonic,Within-session change,T1,0,Pooled,1,1,1,Ratio
+eda_tonic,Within-session change,T1,0,Afternoon minus morning,1,1,1,Ratio
+eda_tonic,Within-session change,T2,0,Morning,1,1,1,Ratio
+eda_tonic,Within-session change,T2,0,Afternoon,1,1,1,Ratio
+eda_tonic,Within-session change,T2,0,Pooled,1,1,1,Ratio
+eda_tonic,Within-session change,T2,0,Afternoon minus morning,1,1,1,Ratio
+eda_tonic,Within-session change,T3,0,Morning,1,1,1,Ratio
+eda_tonic,Within-session change,T3,0,Afternoon,1,1,1,Ratio
+eda_tonic,Within-session change,T3,0,Pooled,1,1,1,Ratio
+eda_tonic,Within-session change,T3,0,Afternoon minus morning,1,1,1,Ratio
+eda_tonic,Within-session change,T4,0,Morning,1,1,1,Ratio
+eda_tonic,Within-session change,T4,0,Afternoon,1,1,1,Ratio
+eda_tonic,Within-session change,T4,0,Pooled,1,1,1,Ratio
+eda_tonic,Within-session change,T4,0,Afternoon minus morning,1,1,1,Ratio
+eda_tonic,Difference in changes,T2 − T1,0,Morning,1,1,1,Ratio
+eda_tonic,Difference in changes,T2 − T1,0,Afternoon,1,1,1,Ratio
+eda_tonic,Difference in changes,T2 − T1,0,Pooled,1,1,1,Ratio
+eda_tonic,Difference in changes,T2 − T1,0,Afternoon minus morning,1,1,1,Ratio
+eda_tonic,Difference in changes,T3 − T1,0,Morning,1,1,1,Ratio
+eda_tonic,Difference in changes,T3 − T1,0,Afternoon,1,1,1,Ratio
+eda_tonic,Difference in changes,T3 − T1,0,Pooled,1,1,1,Ratio
+eda_tonic,Difference in changes,T3 − T1,0,Afternoon minus morning,1,1,1,Ratio
+eda_tonic,Difference in changes,T4 − T1,0,Morning,1,1,1,Ratio
+eda_tonic,Difference in changes,T4 − T1,0,Afternoon,1,1,1,Ratio
+eda_tonic,Difference in changes,T4 − T1,0,Pooled,1,1,1,Ratio
+eda_tonic,Difference in changes,T4 − T1,0,Afternoon minus morning,1,1,1,Ratio
+eda_tonic,Difference in changes,T3 − T2,0,Morning,1,1,1,Ratio
+eda_tonic,Difference in changes,T3 − T2,0,Afternoon,1,1,1,Ratio
+eda_tonic,Difference in changes,T3 − T2,0,Pooled,1,1,1,Ratio
+eda_tonic,Difference in changes,T3 − T2,0,Afternoon minus morning,1,1,1,Ratio
+eda_tonic,Difference in changes,T4 − T2,0,Morning,1,1,1,Ratio
+eda_tonic,Difference in changes,T4 − T2,0,Afternoon,1,1,1,Ratio
+eda_tonic,Difference in changes,T4 − T2,0,Pooled,1,1,1,Ratio
+eda_tonic,Difference in changes,T4 − T2,0,Afternoon minus morning,1,1,1,Ratio
+eda_tonic,Difference in changes,T4 − T3,0,Morning,1,1,1,Ratio
+eda_tonic,Difference in changes,T4 − T3,0,Afternoon,1,1,1,Ratio
+eda_tonic,Difference in changes,T4 − T3,0,Pooled,1,1,1,Ratio
+eda_tonic,Difference in changes,T4 − T3,0,Afternoon minus morning,1,1,1,Ratio
+eda_tonic,Within-session change,T1,30,Morning,1.258588263,0.9911143593,1.598245854,Ratio
+eda_tonic,Within-session change,T1,30,Afternoon,1.046226194,0.7571250524,1.44571791,Ratio
+eda_tonic,Within-session change,T1,30,Pooled,1.147505123,1.019047826,1.292155259,Ratio
+eda_tonic,Within-session change,T1,30,Afternoon minus morning,0.8312696253,0.4958404036,1.393612108,Ratio
+eda_tonic,Within-session change,T2,30,Morning,1.125348257,0.6791577499,1.864675328,Ratio
+eda_tonic,Within-session change,T2,30,Afternoon,1.006056854,0.7774737087,1.30184517,Ratio
+eda_tonic,Within-session change,T2,30,Pooled,1.064032108,0.8679117498,1.304469408,Ratio
+eda_tonic,Within-session change,T2,30,Afternoon minus morning,0.8939960116,0.4481544799,1.783378064,Ratio
+eda_tonic,Within-session change,T3,30,Morning,1.058907058,0.760513771,1.474377191,Ratio
+eda_tonic,Within-session change,T3,30,Afternoon,0.8753497026,0.6873448664,1.114778242,Ratio
+eda_tonic,Within-session change,T3,30,Pooled,0.9627637189,0.7508947186,1.234412702,Ratio
+eda_tonic,Within-session change,T3,30,Afternoon minus morning,0.8266539504,0.6134777417,1.113906353,Ratio
+eda_tonic,Within-session change,T4,30,Morning,1.599558813,1.00822898,2.537705667,Ratio
+eda_tonic,Within-session change,T4,30,Afternoon,1.177256668,0.7423658354,1.866914123,Ratio
+eda_tonic,Within-session change,T4,30,Pooled,1.372257731,0.9423406188,1.998312756,Ratio
+eda_tonic,Within-session change,T4,30,Afternoon minus morning,0.7359883604,0.4310515825,1.256645118,Ratio
+eda_tonic,Difference in changes,T2 − T1,30,Morning,0.8941353501,0.5556865535,1.438721199,Ratio
+eda_tonic,Difference in changes,T2 − T1,30,Afternoon,0.9616054918,0.6254460912,1.478440964,Ratio
+eda_tonic,Difference in changes,T2 − T1,30,Pooled,0.9272569564,0.7329720746,1.173039865,Ratio
+eda_tonic,Difference in changes,T2 − T1,30,Afternoon minus morning,1.075458533,0.4952205505,2.335547373,Ratio
+eda_tonic,Difference in changes,T3 − T1,30,Morning,0.8413450922,0.5396627915,1.311673836,Ratio
+eda_tonic,Difference in changes,T3 − T1,30,Afternoon,0.8366734726,0.5851849159,1.196241531,Ratio
+eda_tonic,Difference in changes,T3 − T1,30,Pooled,0.8390060309,0.7040226557,0.9998699818,Ratio
+eda_tonic,Difference in changes,T3 − T1,30,Afternoon minus morning,0.9944474394,0.4812042776,2.055105816,Ratio
+eda_tonic,Difference in changes,T4 − T1,30,Morning,1.270915088,0.7893906662,2.046167038,Ratio
+eda_tonic,Difference in changes,T4 − T1,30,Afternoon,1.125241057,0.7723931382,1.639278464,Ratio
+eda_tonic,Difference in changes,T4 − T1,30,Pooled,1.195861964,0.9017669218,1.585870809,Ratio
+eda_tonic,Difference in changes,T4 − T1,30,Afternoon minus morning,0.8853786281,0.4638021625,1.690150194,Ratio
+eda_tonic,Difference in changes,T3 − T2,30,Morning,0.9409594331,0.5353767473,1.653797367,Ratio
+eda_tonic,Difference in changes,T3 − T2,30,Afternoon,0.8700797569,0.5546726344,1.364838891,Ratio
+eda_tonic,Difference in changes,T3 − T2,30,Pooled,0.9048258146,0.6564869978,1.247107342,Ratio
+eda_tonic,Difference in changes,T3 − T2,30,Afternoon minus morning,0.9246729735,0.4181890079,2.044578149,Ratio
+eda_tonic,Difference in changes,T4 − T2,30,Morning,1.421390048,0.7918571736,2.551406663,Ratio
+eda_tonic,Difference in changes,T4 − T2,30,Afternoon,1.170169125,0.6509391,2.103569722,Ratio
+eda_tonic,Difference in changes,T4 − T2,30,Pooled,1.289676994,0.8847878428,1.879848104,Ratio
+eda_tonic,Difference in changes,T4 − T2,30,Afternoon minus morning,0.8232568723,0.3357378772,2.018693522,Ratio
+eda_tonic,Difference in changes,T4 − T3,30,Morning,1.510575268,1.003609736,2.273630435,Ratio
+eda_tonic,Difference in changes,T4 − T3,30,Afternoon,1.34489869,0.9265871175,1.952058745,Ratio
+eda_tonic,Difference in changes,T4 − T3,30,Pooled,1.425331786,1.058031078,1.920142745,Ratio
+eda_tonic,Difference in changes,T4 − T3,30,Afternoon minus morning,0.890322196,0.5363807879,1.4778188,Ratio
+eda_tonic,Within-session change,T1,60,Morning,1.20371467,0.8295220081,1.746703514,Ratio
+eda_tonic,Within-session change,T1,60,Afternoon,1.121094051,0.7919425501,1.587049303,Ratio
+eda_tonic,Within-session change,T1,60,Pooled,1.161670072,0.9782183895,1.379525646,Ratio
+eda_tonic,Within-session change,T1,60,Afternoon minus morning,0.9313619575,0.4945530464,1.753977864,Ratio
+eda_tonic,Within-session change,T2,60,Morning,1.238623352,0.7320954139,2.095611829,Ratio
+eda_tonic,Within-session change,T2,60,Afternoon,0.9782335001,0.7105011734,1.346853202,Ratio
+eda_tonic,Within-session change,T2,60,Pooled,1.100755585,0.824016768,1.47043471,Ratio
+eda_tonic,Within-session change,T2,60,Afternoon minus morning,0.7897747917,0.4124068626,1.512448696,Ratio
+eda_tonic,Within-session change,T3,60,Morning,0.8082800705,0.3206189472,2.037673313,Ratio
+eda_tonic,Within-session change,T3,60,Afternoon,1.049814932,0.7941324687,1.387818072,Ratio
+eda_tonic,Within-session change,T3,60,Pooled,0.9211647449,0.553376903,1.533393394,Ratio
+eda_tonic,Within-session change,T3,60,Afternoon minus morning,1.298825704,0.5231184873,3.224791804,Ratio
+eda_tonic,Within-session change,T4,60,Morning,1.565268064,1.055696879,2.320802648,Ratio
+eda_tonic,Within-session change,T4,60,Afternoon,1.088040326,0.5301041624,2.233205917,Ratio
+eda_tonic,Within-session change,T4,60,Pooled,1.305019071,0.8498853936,2.003887569,Ratio
+eda_tonic,Within-session change,T4,60,Afternoon minus morning,0.6951143714,0.3186003326,1.516583443,Ratio
+eda_tonic,Difference in changes,T2 − T1,60,Morning,1.029000795,0.5603758908,1.889522111,Ratio
+eda_tonic,Difference in changes,T2 − T1,60,Afternoon,0.8725704137,0.5440658424,1.399424605,Ratio
+eda_tonic,Difference in changes,T2 − T1,60,Pooled,0.9475630055,0.6496320229,1.382129602,Ratio
+eda_tonic,Difference in changes,T2 − T1,60,Afternoon minus morning,0.8479783669,0.3870887857,1.857628888,Ratio
+eda_tonic,Difference in changes,T3 − T1,60,Morning,0.6714880949,0.2815001199,1.601762236,Ratio
+eda_tonic,Difference in changes,T3 − T1,60,Afternoon,0.936420036,0.5960541869,1.471145582,Ratio
+eda_tonic,Difference in changes,T3 − T1,60,Pooled,0.7929658921,0.4695354198,1.339185244,Ratio
+eda_tonic,Difference in changes,T3 − T1,60,Afternoon minus morning,1.39454451,0.5634580679,3.451462496,Ratio
+eda_tonic,Difference in changes,T4 − T1,60,Morning,1.300364699,0.8235249002,2.053305673,Ratio
+eda_tonic,Difference in changes,T4 − T1,60,Afternoon,0.9705165461,0.4532789319,2.077975171,Ratio
+eda_tonic,Difference in changes,T4 − T1,60,Pooled,1.123399064,0.7268578939,1.736275366,Ratio
+eda_tonic,Difference in changes,T4 − T1,60,Afternoon minus morning,0.7463418125,0.3020428006,1.844195922,Ratio
+eda_tonic,Difference in changes,T3 − T2,60,Morning,0.6525632421,0.2713619305,1.569265019,Ratio
+eda_tonic,Difference in changes,T3 − T2,60,Afternoon,1.073174178,0.7133871078,1.614414955,Ratio
+eda_tonic,Difference in changes,T3 − T2,60,Pooled,0.8368476687,0.5322023212,1.315879305,Ratio
+eda_tonic,Difference in changes,T3 − T2,60,Afternoon minus morning,1.644551989,0.5891176508,4.590850809,Ratio
+eda_tonic,Difference in changes,T4 − T2,60,Morning,1.263715932,0.6668400012,2.394844271,Ratio
+eda_tonic,Difference in changes,T4 − T2,60,Afternoon,1.112250119,0.5086293332,2.432223715,Ratio
+eda_tonic,Difference in changes,T4 − T2,60,Pooled,1.185566614,0.732612319,1.918570243,Ratio
+eda_tonic,Difference in changes,T4 − T2,60,Afternoon minus morning,0.880142515,0.3061943846,2.529931591,Ratio
+eda_tonic,Difference in changes,T4 − T3,60,Morning,1.936541703,0.7395857982,5.07066763,Ratio
+eda_tonic,Difference in changes,T4 − T3,60,Afternoon,1.036411555,0.5351904183,2.007040626,Ratio
+eda_tonic,Difference in changes,T4 − T3,60,Pooled,1.416705403,0.9426569859,2.129145838,Ratio
+eda_tonic,Difference in changes,T4 − T3,60,Afternoon minus morning,0.5351867992,0.1272780415,2.250387471,Ratio
+eda_tonic,Within-session change,T1,90,Morning,1.129616792,0.6372125902,2.002524928,Ratio
+eda_tonic,Within-session change,T1,90,Afternoon,1.47490265,0.9829965519,2.212965877,Ratio
+eda_tonic,Within-session change,T1,90,Pooled,1.290765199,0.9337741634,1.784237415,Ratio
+eda_tonic,Within-session change,T1,90,Afternoon minus morning,1.305666365,0.6154966217,2.769738445,Ratio
+eda_tonic,Within-session change,T2,90,Morning,1.076925137,0.5848747734,1.982933449,Ratio
+eda_tonic,Within-session change,T2,90,Afternoon,1.075679131,0.752730163,1.537185101,Ratio
+eda_tonic,Within-session change,T2,90,Pooled,1.076301954,0.7375132726,1.570718709,Ratio
+eda_tonic,Within-session change,T2,90,Afternoon minus morning,0.9988429959,0.5189709824,1.922433748,Ratio
+eda_tonic,Within-session change,T3,90,Morning,0.8052606316,0.2842489798,2.281255979,Ratio
+eda_tonic,Within-session change,T3,90,Afternoon,0.9469878854,0.6492766852,1.381207851,Ratio
+eda_tonic,Within-session change,T3,90,Pooled,0.8732537218,0.4917194636,1.550827492,Ratio
+eda_tonic,Within-session change,T3,90,Afternoon minus morning,1.176001717,0.405402482,3.411375362,Ratio
+eda_tonic,Within-session change,T4,90,Morning,1.652434625,1.140611523,2.393926535,Ratio
+eda_tonic,Within-session change,T4,90,Afternoon,1.368239766,1.061741279,1.763216795,Ratio
+eda_tonic,Within-session change,T4,90,Pooled,1.503637843,1.135269568,1.991532961,Ratio
+eda_tonic,Within-session change,T4,90,Afternoon minus morning,0.8280144609,0.6159113684,1.113160079,Ratio
+eda_tonic,Difference in changes,T2 − T1,90,Morning,0.9533543988,0.3855165715,2.357575982,Ratio
+eda_tonic,Difference in changes,T2 − T1,90,Afternoon,0.7293221221,0.3821965679,1.391720394,Ratio
+eda_tonic,Difference in changes,T2 − T1,90,Pooled,0.8338479797,0.4751707673,1.463268579,Ratio
+eda_tonic,Difference in changes,T2 − T1,90,Afternoon minus morning,0.765006301,0.2547023198,2.297720103,Ratio
+eda_tonic,Difference in changes,T3 − T1,90,Morning,0.7128617753,0.2826431176,1.797927772,Ratio
+eda_tonic,Difference in changes,T3 − T1,90,Afternoon,0.6420680616,0.3338131565,1.234976476,Ratio
+eda_tonic,Difference in changes,T3 − T1,90,Pooled,0.6765395615,0.3931900148,1.164082914,Ratio
+eda_tonic,Difference in changes,T3 − T1,90,Afternoon minus morning,0.9006908265,0.2771303667,2.927300875,Ratio
+eda_tonic,Difference in changes,T4 − T1,90,Morning,1.462827605,0.830174481,2.577608261,Ratio
+eda_tonic,Difference in changes,T4 − T1,90,Afternoon,0.9276814071,0.6346653767,1.355978795,Ratio
+eda_tonic,Difference in changes,T4 − T1,90,Pooled,1.164919727,0.8286902592,1.637569593,Ratio
+eda_tonic,Difference in changes,T4 − T1,90,Afternoon minus morning,0.6341700172,0.3204162615,1.255153558,Ratio
+eda_tonic,Difference in changes,T3 − T2,90,Morning,0.7477405845,0.2700477849,2.070433504,Ratio
+eda_tonic,Difference in changes,T3 − T2,90,Afternoon,0.8803627946,0.6062433652,1.278428259,Ratio
+eda_tonic,Difference in changes,T3 − T2,90,Pooled,0.811346406,0.4854752603,1.355955791,Ratio
+eda_tonic,Difference in changes,T3 − T2,90,Afternoon minus morning,1.177363932,0.3768337227,3.678507906,Ratio
+eda_tonic,Difference in changes,T4 − T2,90,Morning,1.534400645,0.9052530167,2.600803639,Ratio
+eda_tonic,Difference in changes,T4 − T2,90,Afternoon,1.271977606,0.8197081931,1.97378414,Ratio
+eda_tonic,Difference in changes,T4 − T2,90,Pooled,1.397040894,0.9886699864,1.974089723,Ratio
+eda_tonic,Difference in changes,T4 − T2,90,Afternoon minus morning,0.8289735867,0.4192240786,1.63921216,Ratio
+eda_tonic,Difference in changes,T4 − T3,90,Morning,2.052049437,0.8459589096,4.977673079,Ratio
+eda_tonic,Difference in changes,T4 − T3,90,Afternoon,1.444833441,0.9056057103,2.305135281,Ratio
+eda_tonic,Difference in changes,T4 − T3,90,Pooled,1.721879685,1.073135283,2.762810706,Ratio
+eda_tonic,Difference in changes,T4 − T3,90,Afternoon minus morning,0.7040929013,0.245209341,2.02172891,Ratio
+eda_tonic,Within-session change,T1,120,Morning,0.9707688662,0.4874801382,1.93319095,Ratio
+eda_tonic,Within-session change,T1,120,Afternoon,1.713363174,1.010644158,2.90469533,Ratio
+eda_tonic,Within-session change,T1,120,Pooled,1.289681986,0.8269088496,2.011442526,Ratio
+eda_tonic,Within-session change,T1,120,Afternoon minus morning,1.764954804,0.7572081544,4.11388261,Ratio
+eda_tonic,Within-session change,T2,120,Morning,0.987020721,0.542481473,1.795839954,Ratio
+eda_tonic,Within-session change,T2,120,Afternoon,1.058661676,0.7103884306,1.577678488,Ratio
+eda_tonic,Within-session change,T2,120,Pooled,1.02221378,0.7029610943,1.486456391,Ratio
+eda_tonic,Within-session change,T2,120,Afternoon minus morning,1.072583031,0.5387867887,2.135231194,Ratio
+eda_tonic,Within-session change,T3,120,Morning,0.9976132416,0.3359327787,2.962593242,Ratio
+eda_tonic,Within-session change,T3,120,Afternoon,1.592861403,0.8912579768,2.846771099,Ratio
+eda_tonic,Within-session change,T3,120,Pooled,1.260579084,0.6861404399,2.315939326,Ratio
+eda_tonic,Within-session change,T3,120,Afternoon minus morning,1.596672274,0.4571909668,5.576143312,Ratio
+eda_tonic,Within-session change,T4,120,Morning,1.433588561,1.042579964,1.971240802,Ratio
+eda_tonic,Within-session change,T4,120,Afternoon,1.656845528,1.254380872,2.188439863,Ratio
+eda_tonic,Within-session change,T4,120,Pooled,1.541179677,1.208831508,1.964901461,Ratio
+eda_tonic,Within-session change,T4,120,Afternoon minus morning,1.155732944,0.8153122397,1.638290918,Ratio
+eda_tonic,Difference in changes,T2 − T1,120,Morning,1.01674122,0.3939696407,2.623965404,Ratio
+eda_tonic,Difference in changes,T2 − T1,120,Afternoon,0.6178851587,0.32025421,1.192121938,Ratio
+eda_tonic,Difference in changes,T2 − T1,120,Pooled,0.7926091785,0.4366456666,1.438762268,Ratio
+eda_tonic,Difference in changes,T2 − T1,120,Afternoon minus morning,0.6077113299,0.1995968323,1.850295199,Ratio
+eda_tonic,Difference in changes,T3 − T1,120,Morning,1.027652695,0.3764043235,2.805679944,Ratio
+eda_tonic,Difference in changes,T3 − T1,120,Afternoon,0.9296694523,0.4240221631,2.038302159,Ratio
+eda_tonic,Difference in changes,T3 − T1,120,Pooled,0.977434048,0.5697406246,1.676863606,Ratio
+eda_tonic,Difference in changes,T3 − T1,120,Afternoon minus morning,0.9046533492,0.2135081416,3.833098243,Ratio
+eda_tonic,Difference in changes,T4 − T1,120,Morning,1.476755808,0.7033731304,3.100499041,Ratio
+eda_tonic,Difference in changes,T4 − T1,120,Afternoon,0.9670136219,0.5542322741,1.687226437,Ratio
+eda_tonic,Difference in changes,T4 − T1,120,Pooled,1.195007524,0.743151849,1.921603215,Ratio
+eda_tonic,Difference in changes,T4 − T1,120,Afternoon minus morning,0.6548229685,0.2651374705,1.617248287,Ratio
+eda_tonic,Difference in changes,T3 − T2,120,Morning,1.010731812,0.3426070424,2.981779908,Ratio
+eda_tonic,Difference in changes,T3 − T2,120,Afternoon,1.504599098,0.8029006166,2.819550015,Ratio
+eda_tonic,Difference in changes,T3 − T2,120,Pooled,1.233185376,0.7295182595,2.084589594,Ratio
+eda_tonic,Difference in changes,T3 − T2,120,Afternoon minus morning,1.488623471,0.3584451386,6.18225664,Ratio
+eda_tonic,Difference in changes,T4 − T2,120,Morning,1.452440188,0.8651645791,2.438359764,Ratio
+eda_tonic,Difference in changes,T4 − T2,120,Afternoon,1.565037788,0.9433417824,2.596453717,Ratio
+eda_tonic,Difference in changes,T4 − T2,120,Pooled,1.507688223,1.069190676,2.126022823,Ratio
+eda_tonic,Difference in changes,T4 − T2,120,Afternoon minus morning,1.077523055,0.504148753,2.303002688,Ratio
+eda_tonic,Difference in changes,T4 − T3,120,Morning,1.437018377,0.519105147,3.978041497,Ratio
+eda_tonic,Difference in changes,T4 − T3,120,Afternoon,1.040169298,0.5845895146,1.850789558,Ratio
+eda_tonic,Difference in changes,T4 − T3,120,Pooled,1.22259658,0.7321840286,2.04148457,Ratio
+eda_tonic,Difference in changes,T4 − T3,120,Afternoon minus morning,0.7238385499,0.197559716,2.652070255,Ratio
+eda_tonic,Within-session change,T1,150,Morning,1.118330171,0.5406313463,2.313336768,Ratio
+eda_tonic,Within-session change,T1,150,Afternoon,2.331497398,1.274483419,4.265163467,Ratio
+eda_tonic,Within-session change,T1,150,Pooled,1.614739571,1.075543714,2.424247244,Ratio
+eda_tonic,Within-session change,T1,150,Afternoon minus morning,2.084802376,0.7215700854,6.023532622,Ratio
+eda_tonic,Within-session change,T2,150,Morning,0.9861896815,0.507222554,1.917442512,Ratio
+eda_tonic,Within-session change,T2,150,Afternoon,1.141568425,0.7142871553,1.824446176,Ratio
+eda_tonic,Within-session change,T2,150,Pooled,1.061038643,0.7117054153,1.581838465,Ratio
+eda_tonic,Within-session change,T2,150,Afternoon minus morning,1.157554623,0.5056412917,2.649966937,Ratio
+eda_tonic,Within-session change,T3,150,Morning,1.178711209,0.4034058369,3.444075388,Ratio
+eda_tonic,Within-session change,T3,150,Afternoon,1.631346497,0.9703429426,2.74262972,Ratio
+eda_tonic,Within-session change,T3,150,Pooled,1.386681795,0.733572378,2.621263367,Ratio
+eda_tonic,Within-session change,T3,150,Afternoon minus morning,1.38400864,0.4591538784,4.171760285,Ratio
+eda_tonic,Within-session change,T4,150,Morning,1.731357179,1.111897369,2.695930187,Ratio
+eda_tonic,Within-session change,T4,150,Afternoon,2.230677214,1.324131008,3.757876524,Ratio
+eda_tonic,Within-session change,T4,150,Pooled,1.965222381,1.266286275,3.049941457,Ratio
+eda_tonic,Within-session change,T4,150,Afternoon minus morning,1.28839805,0.8598508647,1.930531914,Ratio
+eda_tonic,Difference in changes,T2 − T1,150,Morning,0.881841255,0.3728720957,2.085551609,Ratio
+eda_tonic,Difference in changes,T2 − T1,150,Afternoon,0.4896288651,0.2062259538,1.16249396,Ratio
+eda_tonic,Difference in changes,T2 − T1,150,Pooled,0.6570958324,0.3746211354,1.152564263,Ratio
+eda_tonic,Difference in changes,T2 − T1,150,Afternoon minus morning,0.5552347005,0.1499217722,2.056309555,Ratio
+eda_tonic,Difference in changes,T3 − T1,150,Morning,1.053992139,0.3392039381,3.275019257,Ratio
+eda_tonic,Difference in changes,T3 − T1,150,Afternoon,0.6996990425,0.3225209835,1.517974876,Ratio
+eda_tonic,Difference in changes,T3 − T1,150,Pooled,0.8587649798,0.4620791136,1.59599789,Ratio
+eda_tonic,Difference in changes,T3 − T1,150,Afternoon minus morning,0.6638560351,0.1489215074,2.959309526,Ratio
+eda_tonic,Difference in changes,T4 − T1,150,Morning,1.548162809,0.6199310814,3.866249258,Ratio
+eda_tonic,Difference in changes,T4 − T1,150,Afternoon,0.956757325,0.5183221359,1.766053416,Ratio
+eda_tonic,Difference in changes,T4 − T1,150,Pooled,1.217052221,0.7350309239,2.015175226,Ratio
+eda_tonic,Difference in changes,T4 − T1,150,Afternoon minus morning,0.6179952905,0.1885306501,2.025761747,Ratio
+eda_tonic,Difference in changes,T3 − T2,150,Morning,1.195217544,0.4393254278,3.251678339,Ratio
+eda_tonic,Difference in changes,T3 − T2,150,Afternoon,1.42903961,0.8495875948,2.403700595,Ratio
+eda_tonic,Difference in changes,T3 − T2,150,Pooled,1.306909795,0.8345732917,2.046570661,Ratio
+eda_tonic,Difference in changes,T3 − T2,150,Afternoon minus morning,1.195631387,0.3197370327,4.470969164,Ratio
+eda_tonic,Difference in changes,T4 − T2,150,Morning,1.75560261,0.9012692814,3.419777628,Ratio
+eda_tonic,Difference in changes,T4 − T2,150,Afternoon,1.954045999,1.005489171,3.797450908,Ratio
+eda_tonic,Difference in changes,T4 − T2,150,Pooled,1.852168528,1.066177084,3.217597065,Ratio
+eda_tonic,Difference in changes,T4 − T2,150,Afternoon minus morning,1.113034344,0.5294590947,2.339832223,Ratio
+eda_tonic,Difference in changes,T4 − T3,150,Morning,1.468856125,0.5656607996,3.814190973,Ratio
+eda_tonic,Difference in changes,T4 − T3,150,Afternoon,1.367384071,0.6756347152,2.767381774,Ratio
+eda_tonic,Difference in changes,T4 − T3,150,Pooled,1.417212217,0.7583501553,2.648500107,Ratio
+eda_tonic,Difference in changes,T4 − T3,150,Afternoon minus morning,0.9309176354,0.304172406,2.849067262,Ratio

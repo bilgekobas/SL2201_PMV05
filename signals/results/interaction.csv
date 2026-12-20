@@ -1,0 +1,449 @@
+signal,step,effect,contrast,period,estimate,low,high
+skin-temp-wrist-smooth,1,level,T2 − T1,pooled,-0.4278426551,-1.182778054,0.3270927436
+skin-temp-wrist-smooth,1,level,T2 − T1,morning,-0.3347704999,-1.142840364,0.473299364
+skin-temp-wrist-smooth,1,level,T2 − T1,afternoon,-0.5209148104,-1.249593378,0.2077637567
+skin-temp-wrist-smooth,1,level,T2 − T1,interaction,-0.1861443105,-0.4831104587,0.1108218376
+skin-temp-wrist-smooth,1,level,T3 − T1,pooled,0.4608495092,-0.4553068061,1.377005824
+skin-temp-wrist-smooth,1,level,T3 − T1,morning,0.6270437079,-0.1841381154,1.438225531
+skin-temp-wrist-smooth,1,level,T3 − T1,afternoon,0.2946553104,-0.7663677371,1.355678358
+skin-temp-wrist-smooth,1,level,T3 − T1,interaction,-0.3323883975,-0.7908664663,0.1260896714
+skin-temp-wrist-smooth,1,level,T4 − T1,pooled,0.4387167801,-0.4993479072,1.376781467
+skin-temp-wrist-smooth,1,level,T4 − T1,morning,0.5677965872,-0.305737368,1.441330542
+skin-temp-wrist-smooth,1,level,T4 − T1,afternoon,0.309636973,-0.7023300431,1.321603989
+skin-temp-wrist-smooth,1,level,T4 − T1,interaction,-0.2581596142,-0.4914324044,-0.02488682409
+skin-temp-wrist-smooth,1,level,T3 − T2,pooled,0.8886921643,-0.0724788084,1.849863137
+skin-temp-wrist-smooth,1,level,T3 − T2,morning,0.9618142078,0.01337938315,1.910249032
+skin-temp-wrist-smooth,1,level,T3 − T2,afternoon,0.8155701208,-0.2462207103,1.877360952
+skin-temp-wrist-smooth,1,level,T3 − T2,interaction,-0.1462440869,-0.7449578885,0.4524697146
+skin-temp-wrist-smooth,1,level,T4 − T2,pooled,0.8665594352,0.002029154957,1.731089715
+skin-temp-wrist-smooth,1,level,T4 − T2,morning,0.9025670871,0.1246523289,1.680481845
+skin-temp-wrist-smooth,1,level,T4 − T2,afternoon,0.8305517834,-0.1382359306,1.799339497
+skin-temp-wrist-smooth,1,level,T4 − T2,interaction,-0.07201530368,-0.3846678092,0.2406372018
+skin-temp-wrist-smooth,1,level,T4 − T3,pooled,-0.02213272908,-0.3879016589,0.3436362007
+skin-temp-wrist-smooth,1,level,T4 − T3,morning,-0.0592471207,-0.5102248413,0.3917305999
+skin-temp-wrist-smooth,1,level,T4 − T3,afternoon,0.01498166253,-0.3485423887,0.3785057137
+skin-temp-wrist-smooth,1,level,T4 − T3,interaction,0.07422878324,-0.2944358891,0.4428934556
+skin-temp-wrist-smooth,1,slope,T2 − T1,pooled,-0.2754529495,-0.5242167291,-0.02668916994
+skin-temp-wrist-smooth,1,slope,T2 − T1,morning,-0.418477615,-0.7436908719,-0.09326435804
+skin-temp-wrist-smooth,1,slope,T2 − T1,afternoon,-0.1324282841,-0.4605028312,0.195646263
+skin-temp-wrist-smooth,1,slope,T2 − T1,interaction,0.2860493309,-0.137341115,0.7094397767
+skin-temp-wrist-smooth,1,slope,T3 − T1,pooled,-0.07040146487,-0.3071406641,0.1663377344
+skin-temp-wrist-smooth,1,slope,T3 − T1,morning,0.03537342337,-0.3165309553,0.3872778021
+skin-temp-wrist-smooth,1,slope,T3 − T1,afternoon,-0.1761763531,-0.5543193131,0.2019666069
+skin-temp-wrist-smooth,1,slope,T3 − T1,interaction,-0.2115497765,-0.7678552555,0.3447557026
+skin-temp-wrist-smooth,1,slope,T4 − T1,pooled,0.08294460954,-0.1983646922,0.3642539112
+skin-temp-wrist-smooth,1,slope,T4 − T1,morning,0.2498516192,-0.1410118372,0.6407150755
+skin-temp-wrist-smooth,1,slope,T4 − T1,afternoon,-0.08396240009,-0.3746779978,0.2067531976
+skin-temp-wrist-smooth,1,slope,T4 − T1,interaction,-0.3338140192,-0.7313563537,0.06372831517
+skin-temp-wrist-smooth,1,slope,T3 − T2,pooled,0.2050514847,-0.01403648019,0.4241394495
+skin-temp-wrist-smooth,1,slope,T3 − T2,morning,0.4538510383,0.1161331433,0.7915689334
+skin-temp-wrist-smooth,1,slope,T3 − T2,afternoon,-0.043748069,-0.4851537963,0.3976576583
+skin-temp-wrist-smooth,1,slope,T3 − T2,interaction,-0.4975991073,-1.150122394,0.1549241796
+skin-temp-wrist-smooth,1,slope,T4 − T2,pooled,0.3583975591,0.1264118693,0.5903832489
+skin-temp-wrist-smooth,1,slope,T4 − T2,morning,0.6683292341,0.4214064577,0.9152520105
+skin-temp-wrist-smooth,1,slope,T4 − T2,afternoon,0.04846588403,-0.2906899617,0.3876217298
+skin-temp-wrist-smooth,1,slope,T4 − T2,interaction,-0.6198633501,-0.989627666,-0.2500990342
+skin-temp-wrist-smooth,1,slope,T4 − T3,pooled,0.1533460744,-0.05983231709,0.3665244659
+skin-temp-wrist-smooth,1,slope,T4 − T3,morning,0.2144781958,-0.1024089116,0.5313653032
+skin-temp-wrist-smooth,1,slope,T4 − T3,afternoon,0.09221395303,-0.1769733378,0.3614012439
+skin-temp-wrist-smooth,1,slope,T4 − T3,interaction,-0.1222642428,-0.5272066663,0.2826781808
+skin-temp-wrist-smooth,1,within,T1,afternoon minus morning level,0.6078073032,0.2740002421,0.9416143644
+skin-temp-wrist-smooth,1,within,T1,morning,0.1461282063,-0.2074639137,0.4997203264
+skin-temp-wrist-smooth,1,within,T1,afternoon,0.1863178002,-0.1950011519,0.5676367522
+skin-temp-wrist-smooth,1,within,T1,interaction,0.04018959383,-0.3363871471,0.4167663347
+skin-temp-wrist-smooth,1,within,T2,afternoon minus morning level,0.4216629927,0.09681013792,0.7465158474
+skin-temp-wrist-smooth,1,within,T2,morning,-0.2723494086,-0.5998447048,0.05514588751
+skin-temp-wrist-smooth,1,within,T2,afternoon,0.05388951605,-0.2460283002,0.3538073323
+skin-temp-wrist-smooth,1,within,T2,interaction,0.3262389247,-0.07993655738,0.7324144067
+skin-temp-wrist-smooth,1,within,T3,afternoon minus morning level,0.2754189057,-0.1808361686,0.7316739801
+skin-temp-wrist-smooth,1,within,T3,morning,0.1815016297,-0.007674958759,0.3706782182
+skin-temp-wrist-smooth,1,within,T3,afternoon,0.01014144705,-0.2534113939,0.273694288
+skin-temp-wrist-smooth,1,within,T3,interaction,-0.1713601827,-0.4842933676,0.1415730023
+skin-temp-wrist-smooth,1,within,T4,afternoon minus morning level,0.349647689,0.1074364252,0.5918589528
+skin-temp-wrist-smooth,1,within,T4,morning,0.3959798255,0.07219917628,0.7197604747
+skin-temp-wrist-smooth,1,within,T4,afternoon,0.1023554001,-0.137650387,0.3423611871
+skin-temp-wrist-smooth,1,within,T4,interaction,-0.2936244254,-0.4590913846,-0.1281574662
+eda_tonic,1,level,T2 − T1,pooled,0.5778563863,0.2447929291,1.364083531
+eda_tonic,1,level,T2 − T1,morning,0.6354221559,0.2638918537,1.530025693
+eda_tonic,1,level,T2 − T1,afternoon,0.5255057604,0.208643217,1.32358151
+eda_tonic,1,level,T2 − T1,interaction,0.8270183145,0.4782123484,1.430241805
+eda_tonic,1,level,T3 − T1,pooled,1.532930885,0.5587534173,4.205570873
+eda_tonic,1,level,T3 − T1,morning,1.611243223,0.5011531775,5.180261921
+eda_tonic,1,level,T3 − T1,afternoon,1.458424814,0.5833612067,3.646116529
+eda_tonic,1,level,T3 − T1,interaction,0.905154972,0.5083705775,1.611630491
+eda_tonic,1,level,T4 − T1,pooled,1.773872008,0.9640187059,3.264067264
+eda_tonic,1,level,T4 − T1,morning,1.593237695,0.8032062637,3.160341828
+eda_tonic,1,level,T4 − T1,afternoon,1.974985848,1.127990461,3.457980571
+eda_tonic,1,level,T4 − T1,interaction,1.239605273,0.9371816456,1.639619428
+eda_tonic,1,level,T3 − T2,pooled,2.652788688,0.7513569296,9.366104901
+eda_tonic,1,level,T3 − T2,morning,2.535705133,0.631413473,10.1831855
+eda_tonic,1,level,T3 − T2,afternoon,2.775278454,0.8154629426,9.445150837
+eda_tonic,1,level,T3 − T2,interaction,1.09447996,0.5395316503,2.220233758
+eda_tonic,1,level,T4 − T2,pooled,3.069745441,1.108575453,8.500402072
+eda_tonic,1,level,T4 − T2,morning,2.50736881,0.8283845559,7.589347608
+eda_tonic,1,level,T4 − T2,afternoon,3.758257277,1.377271986,10.25541643
+eda_tonic,1,level,T4 − T2,interaction,1.498884912,0.8520201482,2.636857806
+eda_tonic,1,level,T4 − T3,pooled,1.157176769,0.4989609868,2.683692932
+eda_tonic,1,level,T4 − T3,morning,0.9888250715,0.3375718198,2.896494804
+eda_tonic,1,level,T4 − T3,afternoon,1.354191062,0.6919505051,2.65023787
+eda_tonic,1,level,T4 − T3,interaction,1.369495072,0.7385812486,2.53935062
+eda_tonic,1,slope,T2 − T1,pooled,0.8451881473,0.6336876888,1.127279284
+eda_tonic,1,slope,T2 − T1,morning,0.9698967937,0.6080271158,1.547134603
+eda_tonic,1,slope,T2 − T1,afternoon,0.7365144508,0.5121722613,1.059123223
+eda_tonic,1,slope,T2 − T1,interaction,0.7593740443,0.4139084945,1.393179765
+eda_tonic,1,slope,T3 − T1,pooled,0.9696352399,0.7692093479,1.222284286
+eda_tonic,1,slope,T3 − T1,morning,1.106571146,0.7311574317,1.674741511
+eda_tonic,1,slope,T3 − T1,afternoon,0.8496448705,0.6334679317,1.13959424
+eda_tonic,1,slope,T3 − T1,interaction,0.767817662,0.4434435696,1.329467834
+eda_tonic,1,slope,T4 − T1,pooled,1.149505718,0.9119517564,1.44894002
+eda_tonic,1,slope,T4 − T1,morning,1.32589263,0.9434139674,1.863435699
+eda_tonic,1,slope,T4 − T1,afternoon,0.9965840115,0.7342917701,1.352568192
+eda_tonic,1,slope,T4 − T1,interaction,0.7516325146,0.4785400799,1.180572873
+eda_tonic,1,slope,T3 − T2,pooled,1.147241881,0.8869126317,1.48398375
+eda_tonic,1,slope,T3 − T2,morning,1.140916388,0.7189278715,1.810599166
+eda_tonic,1,slope,T3 − T2,afternoon,1.153602444,0.9438507019,1.409967272
+eda_tonic,1,slope,T3 − T2,interaction,1.011119181,0.6181449027,1.653919646
+eda_tonic,1,slope,T4 − T2,pooled,1.360058966,1.036056432,1.785385752
+eda_tonic,1,slope,T4 − T2,morning,1.36704507,0.9816130577,1.903817607
+eda_tonic,1,slope,T4 − T2,afternoon,1.353108565,0.9988949062,1.832928346
+eda_tonic,1,slope,T4 − T2,interaction,0.9898053802,0.7131442983,1.373795869
+eda_tonic,1,slope,T4 − T3,pooled,1.185503239,0.9314450174,1.50885764
+eda_tonic,1,slope,T4 − T3,morning,1.19819917,0.8332062783,1.723080214
+eda_tonic,1,slope,T4 − T3,afternoon,1.172941833,0.8504626711,1.617698918
+eda_tonic,1,slope,T4 − T3,interaction,0.9789205847,0.6010054036,1.594470708
+eda_tonic,1,within,T1,afternoon minus morning level,1.696139013,1.263821248,2.276340547
+eda_tonic,1,within,T1,morning,1.047370274,0.7811607582,1.404300561
+eda_tonic,1,within,T1,afternoon,1.395747268,1.086346055,1.793268753
+eda_tonic,1,within,T1,interaction,1.332620662,0.8894654042,1.996567624
+eda_tonic,1,within,T2,afternoon minus morning level,1.402738027,0.937465397,2.09892971
+eda_tonic,1,within,T2,morning,1.01584107,0.7371841276,1.399830845
+eda_tonic,1,within,T2,afternoon,1.027988032,0.8342137644,1.266772906
+eda_tonic,1,within,T2,interaction,1.011957542,0.7305957673,1.401675334
+eda_tonic,1,within,T3,afternoon minus morning level,1.535268661,0.966199872,2.439505457
+eda_tonic,1,within,T3,morning,1.158989725,0.7905593569,1.699122489
+eda_tonic,1,within,T3,afternoon,1.185889507,0.9474625846,1.484316051
+eda_tonic,1,within,T3,interaction,1.023209681,0.674384827,1.552463829
+eda_tonic,1,within,T4,afternoon minus morning level,2.102542864,1.391742621,3.176367836
+eda_tonic,1,within,T4,morning,1.388700527,1.185475362,1.626764431
+eda_tonic,1,within,T4,afternoon,1.390979411,1.17075191,1.65263341
+eda_tonic,1,within,T4,interaction,1.001641019,0.8615005954,1.164578105
+hr-clean,1,level,T2 − T1,pooled,0.09855930038,-11.99814721,12.19526581
+hr-clean,1,level,T2 − T1,morning,0.861311705,-12.73912633,14.46174974
+hr-clean,1,level,T2 − T1,afternoon,-0.6641931043,-12.63443176,11.30604556
+hr-clean,1,level,T2 − T1,interaction,-1.525504809,-9.963266542,6.912256924
+hr-clean,1,level,T3 − T1,pooled,-0.6893590129,-5.993306067,4.614588041
+hr-clean,1,level,T3 − T1,morning,0.4659888935,-5.152952666,6.084930453
+hr-clean,1,level,T3 − T1,afternoon,-1.844706919,-8.53932498,4.849911142
+hr-clean,1,level,T3 − T1,interaction,-2.310695813,-8.655253565,4.03386194
+hr-clean,1,level,T4 − T1,pooled,0.4654461121,-4.940009593,5.870901817
+hr-clean,1,level,T4 − T1,morning,0.3416968238,-5.887921852,6.5713155
+hr-clean,1,level,T4 − T1,afternoon,0.5891954005,-5.247418773,6.425809574
+hr-clean,1,level,T4 − T1,interaction,0.2474985768,-5.125826484,5.620823637
+hr-clean,1,level,T3 − T2,pooled,-0.7879183133,-14.30343178,12.72759516
+hr-clean,1,level,T3 − T2,morning,-0.3953228115,-16.18088851,15.39024288
+hr-clean,1,level,T3 − T2,afternoon,-1.180513815,-13.82861275,11.46758512
+hr-clean,1,level,T3 − T2,interaction,-0.7851910035,-10.14684493,8.576462924
+hr-clean,1,level,T4 − T2,pooled,0.3668868118,-9.673197367,10.40697099
+hr-clean,1,level,T4 − T2,morning,-0.5196148813,-11.52337574,10.48414598
+hr-clean,1,level,T4 − T2,afternoon,1.253388505,-9.54943535,12.05621236
+hr-clean,1,level,T4 − T2,interaction,1.773003386,-6.733132721,10.27913949
+hr-clean,1,level,T4 − T3,pooled,1.154805125,-4.133739235,6.443349485
+hr-clean,1,level,T4 − T3,morning,-0.1242920697,-6.665037496,6.416453356
+hr-clean,1,level,T4 − T3,afternoon,2.43390232,-2.170107251,7.03791189
+hr-clean,1,level,T4 − T3,interaction,2.55819439,-1.452005597,6.568394376
+hr-clean,1,slope,T2 − T1,pooled,0.1040654927,-4.638525379,4.846656365
+hr-clean,1,slope,T2 − T1,morning,0.6174057031,-9.955214832,11.19002624
+hr-clean,1,slope,T2 − T1,afternoon,-0.4092747178,-2.423505658,1.604956222
+hr-clean,1,slope,T2 − T1,interaction,-1.026680421,-12.93072132,10.87736048
+hr-clean,1,slope,T3 − T1,pooled,-0.2357754439,-1.665597148,1.19404626
+hr-clean,1,slope,T3 − T1,morning,-1.205372768,-3.620281772,1.209536237
+hr-clean,1,slope,T3 − T1,afternoon,0.73382188,-1.050935045,2.518578805
+hr-clean,1,slope,T3 − T1,interaction,1.939194648,-1.200347538,5.078736834
+hr-clean,1,slope,T4 − T1,pooled,0.9857930525,0.08786492677,1.883721178
+hr-clean,1,slope,T4 − T1,morning,1.632051197,0.3192854435,2.94481695
+hr-clean,1,slope,T4 − T1,afternoon,0.3395349079,-1.789396183,2.468465999
+hr-clean,1,slope,T4 − T1,interaction,-1.292516289,-4.339859944,1.754827366
+hr-clean,1,slope,T3 − T2,pooled,-0.3398409366,-5.473563273,4.7938814
+hr-clean,1,slope,T3 − T2,morning,-1.822778471,-12.70161551,9.056058564
+hr-clean,1,slope,T3 − T2,afternoon,1.143096598,-0.3407242924,2.626917488
+hr-clean,1,slope,T3 − T2,interaction,2.965875069,-8.682353088,14.61410323
+hr-clean,1,slope,T4 − T2,pooled,0.8817275598,-4.03601499,5.799470109
+hr-clean,1,slope,T4 − T2,morning,1.014645494,-8.870665603,10.89995659
+hr-clean,1,slope,T4 − T2,afternoon,0.7488096257,-0.7310632144,2.228682466
+hr-clean,1,slope,T4 − T2,interaction,-0.2658358681,-10.41876801,9.887096273
+hr-clean,1,slope,T4 − T3,pooled,1.221568496,-0.2579407776,2.70107777
+hr-clean,1,slope,T4 − T3,morning,2.837423965,0.2599389663,5.414908963
+hr-clean,1,slope,T4 − T3,afternoon,-0.394286972,-2.262353601,1.473779657
+hr-clean,1,slope,T4 − T3,interaction,-3.231710937,-6.624410883,0.1609890097
+hr-clean,1,within,T1,afternoon minus morning level,4.738385487,1.0830426,8.393728374
+hr-clean,1,within,T1,morning,-1.602513679,-2.822992845,-0.382034513
+hr-clean,1,within,T1,afternoon,-3.047083733,-4.730367164,-1.363800303
+hr-clean,1,within,T1,interaction,-1.444570054,-3.46117901,0.5720389013
+hr-clean,1,within,T2,afternoon minus morning level,3.212880678,-5.76372164,12.189483
+hr-clean,1,within,T2,morning,-0.9851079759,-11.4265255,9.456309549
+hr-clean,1,within,T2,afternoon,-3.456358451,-4.75372874,-2.158988163
+hr-clean,1,within,T2,interaction,-2.471250475,-12.79658134,7.854080391
+hr-clean,1,within,T3,afternoon minus morning level,2.427689674,-2.854806278,7.710185627
+hr-clean,1,within,T3,morning,-2.807886447,-4.822087277,-0.7936856167
+hr-clean,1,within,T3,afternoon,-2.313261853,-3.830735131,-0.7957885759
+hr-clean,1,within,T3,interaction,0.4946245934,-2.301522962,3.290772148
+hr-clean,1,within,T4,afternoon minus morning level,4.985884064,1.526890147,8.444877981
+hr-clean,1,within,T4,morning,0.02953751797,-1.273436984,1.33251202
+hr-clean,1,within,T4,afternoon,-2.707548825,-4.262482481,-1.15261517
+hr-clean,1,within,T4,interaction,-2.737086343,-4.645615673,-0.8285570138
+rmssd,1,level,T2 − T1,pooled,0.7895613895,0.6455964868,0.9656297711
+rmssd,1,level,T2 − T1,morning,0.9226831082,0.6752984444,1.260693143
+rmssd,1,level,T2 − T1,afternoon,0.6756460395,0.5148280814,0.8866990501
+rmssd,1,level,T2 − T1,interaction,0.7322622832,0.4787731074,1.119962761
+rmssd,1,level,T3 − T1,pooled,0.8289843787,0.6047687389,1.136327088
+rmssd,1,level,T3 − T1,morning,0.8736309382,0.5722614078,1.333710444
+rmssd,1,level,T3 − T1,afternoon,0.7866194637,0.5849455085,1.057825339
+rmssd,1,level,T3 − T1,interaction,0.9004024803,0.6229782711,1.301369027
+rmssd,1,level,T4 − T1,pooled,0.7996595207,0.6220011404,1.028061377
+rmssd,1,level,T4 − T1,morning,0.9053986281,0.6261075421,1.309274559
+rmssd,1,level,T4 − T1,afternoon,0.7062694036,0.5844371093,0.8534989694
+rmssd,1,level,T4 − T1,interaction,0.7800645834,0.5766246155,1.055280572
+rmssd,1,level,T3 − T2,pooled,1.049930239,0.7912446051,1.393189287
+rmssd,1,level,T3 − T2,morning,0.9468374683,0.6903429979,1.298631541
+rmssd,1,level,T3 − T2,afternoon,1.164247872,0.8105921706,1.672201085
+rmssd,1,level,T3 − T2,interaction,1.229617449,0.8438368326,1.791767094
+rmssd,1,level,T4 − T2,pooled,1.012789545,0.8619738119,1.189992839
+rmssd,1,level,T4 − T2,morning,0.9812671545,0.7974602533,1.207439775
+rmssd,1,level,T4 − T2,afternoon,1.045324567,0.7970206179,1.370985173
+rmssd,1,level,T4 − T2,interaction,1.065280298,0.7436864532,1.525941623
+rmssd,1,level,T4 − T3,pooled,0.9646255603,0.7150155119,1.301373825
+rmssd,1,level,T4 − T3,morning,1.036362826,0.7484700849,1.434991096
+rmssd,1,level,T4 − T3,afternoon,0.897853964,0.6524921103,1.235481208
+rmssd,1,level,T4 − T3,interaction,0.8663509935,0.6824004843,1.099887912
+rmssd,1,slope,T2 − T1,pooled,0.9187280894,0.6538256738,1.290957722
+rmssd,1,slope,T2 − T1,morning,0.8756961454,0.4661907429,1.644914128
+rmssd,1,slope,T2 − T1,afternoon,0.9638746348,0.7512358321,1.236701275
+rmssd,1,slope,T2 − T1,interaction,1.100695304,0.560143645,2.162891898
+rmssd,1,slope,T3 − T1,pooled,0.9940916299,0.835630261,1.18260218
+rmssd,1,slope,T3 − T1,morning,1.020775036,0.7189150216,1.449380864
+rmssd,1,slope,T3 − T1,afternoon,0.9681057368,0.7473971019,1.253990302
+rmssd,1,slope,T3 − T1,interaction,0.9484026376,0.5700738136,1.577808946
+rmssd,1,slope,T4 − T1,pooled,0.915477298,0.7737479887,1.083167511
+rmssd,1,slope,T4 − T1,morning,0.8626309793,0.6164128894,1.207197674
+rmssd,1,slope,T4 − T1,afternoon,0.9715610768,0.7667590367,1.231065929
+rmssd,1,slope,T4 − T1,interaction,1.126276589,0.7010194845,1.809505988
+rmssd,1,slope,T3 − T2,pooled,1.0820303,0.7657587545,1.528927436
+rmssd,1,slope,T3 − T2,morning,1.165672638,0.7259804755,1.871665625
+rmssd,1,slope,T3 − T2,afternoon,1.004389681,0.7823580101,1.289433505
+rmssd,1,slope,T3 − T2,interaction,0.8616395785,0.6329120271,1.17302679
+rmssd,1,slope,T4 − T2,pooled,0.9964616392,0.7285282107,1.362933904
+rmssd,1,slope,T4 − T2,morning,0.9850802516,0.6624804278,1.464772484
+rmssd,1,slope,T4 − T2,afternoon,1.007974525,0.7599487532,1.33694889
+rmssd,1,slope,T4 − T2,interaction,1.023241023,0.7684381639,1.362532785
+rmssd,1,slope,T4 − T3,pooled,0.9209184248,0.8134363321,1.04260249
+rmssd,1,slope,T4 − T3,morning,0.8450745253,0.7060475391,1.011477151
+rmssd,1,slope,T4 − T3,afternoon,1.003569176,0.8738643529,1.152525662
+rmssd,1,slope,T4 − T3,interaction,1.187551093,0.9691245903,1.455207734
+rmssd,1,within,T1,afternoon minus morning level,0.9352372665,0.6656319448,1.31404262
+rmssd,1,within,T1,morning,1.101803998,0.8464006967,1.434275817
+rmssd,1,within,T1,afternoon,1.104995494,0.8643239194,1.412682229
+rmssd,1,within,T1,interaction,1.002896609,0.6534126691,1.539305336
+rmssd,1,within,T2,afternoon minus morning level,0.6848389762,0.5231347957,0.8965269126
+rmssd,1,within,T2,morning,0.9648455142,0.6240576508,1.491732158
+rmssd,1,within,T2,afternoon,1.065077128,0.7945180462,1.427770324
+rmssd,1,within,T2,interaction,1.103883588,0.8176678335,1.490286061
+rmssd,1,within,T3,afternoon minus morning level,0.8420899545,0.6865917396,1.03280516
+rmssd,1,within,T3,morning,1.124694016,0.920825293,1.373698833
+rmssd,1,within,T3,afternoon,1.069752477,0.9863487066,1.160208711
+rmssd,1,within,T3,interaction,0.9511497892,0.7713731965,1.172825197
+rmssd,1,within,T4,afternoon minus morning level,0.7295454687,0.6229650253,0.8543603078
+rmssd,1,within,T4,morning,0.9504502619,0.8488281879,1.064238574
+rmssd,1,within,T4,afternoon,1.073570612,0.9771309645,1.179528538
+rmssd,1,within,T4,interaction,1.129538972,0.9918431403,1.286350872
+skin-temp-wrist-smooth,5,level,T2 − T1,pooled,-0.4764301124,-1.242357199,0.2894969743
+skin-temp-wrist-smooth,5,level,T2 − T1,morning,-0.4181768578,-1.208063893,0.3717101776
+skin-temp-wrist-smooth,5,level,T2 − T1,afternoon,-0.534683367,-1.290739605,0.2213728708
+skin-temp-wrist-smooth,5,level,T2 − T1,interaction,-0.1165065092,-0.3274755079,0.0944624895
+skin-temp-wrist-smooth,5,level,T3 − T1,pooled,0.4612464676,-0.4457743057,1.368267241
+skin-temp-wrist-smooth,5,level,T3 − T1,morning,0.6067425137,-0.1942606988,1.407745726
+skin-temp-wrist-smooth,5,level,T3 − T1,afternoon,0.3157504216,-0.7518345455,1.383335389
+skin-temp-wrist-smooth,5,level,T3 − T1,interaction,-0.2909920921,-0.8124716068,0.2304874226
+skin-temp-wrist-smooth,5,level,T4 − T1,pooled,0.4278179002,-0.5235487534,1.379184554
+skin-temp-wrist-smooth,5,level,T4 − T1,morning,0.5116956124,-0.3451075727,1.368498797
+skin-temp-wrist-smooth,5,level,T4 − T1,afternoon,0.343940188,-0.7203817983,1.408262174
+skin-temp-wrist-smooth,5,level,T4 − T1,interaction,-0.1677554244,-0.5044926197,0.168981771
+skin-temp-wrist-smooth,5,level,T3 − T2,pooled,0.93767658,-0.04386324294,1.919216403
+skin-temp-wrist-smooth,5,level,T3 − T2,morning,1.024919371,0.04230402983,2.007534713
+skin-temp-wrist-smooth,5,level,T3 − T2,afternoon,0.8504337886,-0.20200779,1.902875367
+skin-temp-wrist-smooth,5,level,T3 − T2,interaction,-0.1744855829,-0.7154575557,0.36648639
+skin-temp-wrist-smooth,5,level,T4 − T2,pooled,0.9042480126,0.004112576945,1.804383448
+skin-temp-wrist-smooth,5,level,T4 − T2,morning,0.9298724702,0.1153635194,1.744381421
+skin-temp-wrist-smooth,5,level,T4 − T2,afternoon,0.878623555,-0.1217281866,1.878975297
+skin-temp-wrist-smooth,5,level,T4 − T2,interaction,-0.05124891515,-0.3466836217,0.2441857914
+skin-temp-wrist-smooth,5,level,T4 − T3,pooled,-0.03342856744,-0.3640025649,0.29714543
+skin-temp-wrist-smooth,5,level,T4 − T3,morning,-0.09504690131,-0.5082115358,0.3181177332
+skin-temp-wrist-smooth,5,level,T4 − T3,afternoon,0.02818976643,-0.307080105,0.3634596379
+skin-temp-wrist-smooth,5,level,T4 − T3,interaction,0.1232366677,-0.2360753591,0.4825486945
+skin-temp-wrist-smooth,5,slope,T2 − T1,pooled,-0.271844011,-0.5473104615,0.003622439448
+skin-temp-wrist-smooth,5,slope,T2 − T1,morning,-0.4609011486,-0.83515323,-0.08664906721
+skin-temp-wrist-smooth,5,slope,T2 − T1,afternoon,-0.08278687343,-0.3953336187,0.2297598719
+skin-temp-wrist-smooth,5,slope,T2 − T1,interaction,0.3781142752,-0.03658213847,0.7928106889
+skin-temp-wrist-smooth,5,slope,T3 − T1,pooled,-0.08651639547,-0.304869339,0.1318365481
+skin-temp-wrist-smooth,5,slope,T3 − T1,morning,-0.01448666814,-0.3370046467,0.3080313105
+skin-temp-wrist-smooth,5,slope,T3 − T1,afternoon,-0.1585461228,-0.4606473506,0.143555105
+skin-temp-wrist-smooth,5,slope,T3 − T1,interaction,-0.1440594547,-0.5911097481,0.3029908387
+skin-temp-wrist-smooth,5,slope,T4 − T1,pooled,0.08188391538,-0.2074838021,0.3712516329
+skin-temp-wrist-smooth,5,slope,T4 − T1,morning,0.2144993687,-0.1882286449,0.6172273824
+skin-temp-wrist-smooth,5,slope,T4 − T1,afternoon,-0.05073153798,-0.3065573252,0.2050942492
+skin-temp-wrist-smooth,5,slope,T4 − T1,interaction,-0.2652309067,-0.6121295504,0.081667737
+skin-temp-wrist-smooth,5,slope,T3 − T2,pooled,0.1853276156,-0.03708201504,0.4077372462
+skin-temp-wrist-smooth,5,slope,T3 − T2,morning,0.4464144805,0.1124286195,0.7804003415
+skin-temp-wrist-smooth,5,slope,T3 − T2,afternoon,-0.07575924937,-0.4775239769,0.3260054782
+skin-temp-wrist-smooth,5,slope,T3 − T2,interaction,-0.5221737299,-1.112138753,0.06779129291
+skin-temp-wrist-smooth,5,slope,T4 − T2,pooled,0.3537279264,0.1352821432,0.5721737096
+skin-temp-wrist-smooth,5,slope,T4 − T2,morning,0.6754005174,0.4087409922,0.9420600425
+skin-temp-wrist-smooth,5,slope,T4 − T2,afternoon,0.03205533545,-0.2629814889,0.3270921598
+skin-temp-wrist-smooth,5,slope,T4 − T2,interaction,-0.6433451819,-0.9975115544,-0.2891788094
+skin-temp-wrist-smooth,5,slope,T4 − T3,pooled,0.1684003108,-0.0387767881,0.3755774098
+skin-temp-wrist-smooth,5,slope,T4 − T3,morning,0.2289860369,-0.06055123067,0.5185233044
+skin-temp-wrist-smooth,5,slope,T4 − T3,afternoon,0.1078145848,-0.1820090572,0.3976382269
+skin-temp-wrist-smooth,5,slope,T4 − T3,interaction,-0.1211714521,-0.5261032293,0.2837603252
+skin-temp-wrist-smooth,5,within,T1,afternoon minus morning level,0.5977377907,0.2382592159,0.9572163655
+skin-temp-wrist-smooth,5,within,T1,morning,0.156572068,-0.2111119256,0.5242560616
+skin-temp-wrist-smooth,5,within,T1,afternoon,0.1619505739,-0.1565420137,0.4804431614
+skin-temp-wrist-smooth,5,within,T1,interaction,0.00537850588,-0.2957013556,0.3064583674
+skin-temp-wrist-smooth,5,within,T2,afternoon minus morning level,0.4812312815,0.1985571773,0.7639053857
+skin-temp-wrist-smooth,5,within,T2,morning,-0.3043290806,-0.6637795361,0.05512137488
+skin-temp-wrist-smooth,5,within,T2,afternoon,0.07916370046,-0.198267814,0.356595215
+skin-temp-wrist-smooth,5,within,T2,interaction,0.3834927811,-0.02922675797,0.7962123201
+skin-temp-wrist-smooth,5,within,T3,afternoon minus morning level,0.3067456986,-0.1438344247,0.7573258219
+skin-temp-wrist-smooth,5,within,T3,morning,0.1420853999,-0.05305313904,0.3372239388
+skin-temp-wrist-smooth,5,within,T3,afternoon,0.003404451089,-0.2432458815,0.2500547837
+skin-temp-wrist-smooth,5,within,T3,interaction,-0.1386809488,-0.3878818833,0.1105199857
+skin-temp-wrist-smooth,5,within,T4,afternoon minus morning level,0.4299823664,0.2300921126,0.6298726201
+skin-temp-wrist-smooth,5,within,T4,morning,0.3710714367,0.03865711621,0.7034857573
+skin-temp-wrist-smooth,5,within,T4,afternoon,0.1112190359,-0.1055508136,0.3279888854
+skin-temp-wrist-smooth,5,within,T4,interaction,-0.2598524008,-0.5099739893,-0.009730812365
+eda_tonic,5,level,T2 − T1,pooled,0.5708220163,0.2457478408,1.325902898
+eda_tonic,5,level,T2 − T1,morning,0.6413842378,0.2670331172,1.540534541
+eda_tonic,5,level,T2 − T1,afternoon,0.5080227343,0.2070740158,1.246351927
+eda_tonic,5,level,T2 − T1,interaction,0.7920723716,0.4557746141,1.376510719
+eda_tonic,5,level,T3 − T1,pooled,1.544343626,0.5569685035,4.282104319
+eda_tonic,5,level,T3 − T1,morning,1.62893187,0.5125585932,5.176811143
+eda_tonic,5,level,T3 − T1,afternoon,1.464147936,0.5614220432,3.818391535
+eda_tonic,5,level,T3 − T1,interaction,0.8988392717,0.4969405358,1.625772055
+eda_tonic,5,level,T4 − T1,pooled,1.784918493,0.9547284516,3.337005431
+eda_tonic,5,level,T4 − T1,morning,1.60587832,0.8006191369,3.221063624
+eda_tonic,5,level,T4 − T1,afternoon,1.983919945,1.107319447,3.554474148
+eda_tonic,5,level,T4 − T1,interaction,1.235411127,0.9261333538,1.647970722
+eda_tonic,5,level,T3 − T2,pooled,2.705473128,0.7681358104,9.529024355
+eda_tonic,5,level,T3 − T2,morning,2.539712974,0.6211654011,10.38393635
+eda_tonic,5,level,T3 − T2,afternoon,2.882051996,0.8615054216,9.64152227
+eda_tonic,5,level,T3 − T2,interaction,1.134794375,0.5436306665,2.368810946
+eda_tonic,5,level,T4 − T2,pooled,3.126926507,1.114903789,8.769966946
+eda_tonic,5,level,T4 − T2,morning,2.503769543,0.8201207182,7.643828263
+eda_tonic,5,level,T4 − T2,afternoon,3.905179455,1.411992672,10.80064144
+eda_tonic,5,level,T4 − T2,interaction,1.559720009,0.8962236708,2.71441894
+eda_tonic,5,level,T4 − T3,pooled,1.155778069,0.4986226035,2.679026051
+eda_tonic,5,level,T4 − T3,morning,0.9858474438,0.339332818,2.864135536
+eda_tonic,5,level,T4 − T3,afternoon,1.354999653,0.6862114681,2.675595126
+eda_tonic,5,level,T4 − T3,interaction,1.374451657,0.7457885738,2.533046797
+eda_tonic,5,slope,T2 − T1,pooled,0.8312796469,0.6275408869,1.101164666
+eda_tonic,5,slope,T2 − T1,morning,0.9379194235,0.6016503818,1.462132946
+eda_tonic,5,slope,T2 − T1,afternoon,0.7367646239,0.5094012472,1.065608131
+eda_tonic,5,slope,T2 − T1,interaction,0.7855308307,0.4345866644,1.419874875
+eda_tonic,5,slope,T3 − T1,pooled,1.003351145,0.7857864953,1.281154011
+eda_tonic,5,slope,T3 − T1,morning,1.169814706,0.7563506572,1.80930159
+eda_tonic,5,slope,T3 − T1,afternoon,0.8605751961,0.6188537001,1.19671203
+eda_tonic,5,slope,T3 − T1,interaction,0.7356508612,0.4041214878,1.339157174
+eda_tonic,5,slope,T4 − T1,pooled,1.12275585,0.9314249789,1.353389407
+eda_tonic,5,slope,T4 − T1,morning,1.270613003,0.9230491369,1.749048171
+eda_tonic,5,slope,T4 − T1,afternoon,0.9921043593,0.7501902688,1.312028562
+eda_tonic,5,slope,T4 − T1,interaction,0.7808076548,0.4880172744,1.249260274
+eda_tonic,5,slope,T3 − T2,pooled,1.206995923,0.9272738409,1.571099167
+eda_tonic,5,slope,T3 − T2,morning,1.247244355,0.7829369153,1.986901435
+eda_tonic,5,slope,T3 − T2,afternoon,1.168046304,0.9346382714,1.459743529
+eda_tonic,5,slope,T3 − T2,interaction,0.9365015763,0.5651930872,1.55174439
+eda_tonic,5,slope,T4 − T2,pooled,1.350635559,1.040191525,1.753731279
+eda_tonic,5,slope,T4 − T2,morning,1.354714458,0.9994543158,1.836253277
+eda_tonic,5,slope,T4 − T2,afternoon,1.346568941,0.9932413588,1.825586396
+eda_tonic,5,slope,T4 − T2,interaction,0.9939872813,0.7275086098,1.358074258
+eda_tonic,5,slope,T4 − T3,pooled,1.119005899,0.8654892529,1.44678192
+eda_tonic,5,slope,T4 − T3,morning,1.086166037,0.7344808478,1.60624564
+eda_tonic,5,slope,T4 − T3,afternoon,1.152838664,0.8434957554,1.575629725
+eda_tonic,5,slope,T4 − T3,interaction,1.061383458,0.6520468337,1.727690077
+eda_tonic,5,within,T1,afternoon minus morning level,1.701741028,1.287723675,2.248869521
+eda_tonic,5,within,T1,morning,1.032819593,0.7730389467,1.379899831
+eda_tonic,5,within,T1,afternoon,1.383471557,1.07591049,1.778952401
+eda_tonic,5,within,T1,interaction,1.339509403,0.8720836525,2.057469414
+eda_tonic,5,within,T2,afternoon minus morning level,1.347902052,0.8899220215,2.041572067
+eda_tonic,5,within,T2,morning,0.9687015575,0.7112450145,1.319352246
+eda_tonic,5,within,T2,afternoon,1.019292901,0.8244626782,1.260163797
+eda_tonic,5,within,T2,interaction,1.052225934,0.7659238333,1.445547675
+eda_tonic,5,within,T3,afternoon minus morning level,1.529591666,0.9357263646,2.500357747
+eda_tonic,5,within,T3,morning,1.208207549,0.8023024863,1.819470221
+eda_tonic,5,within,T3,afternoon,1.190581306,0.9477125392,1.495689662
+eda_tonic,5,within,T3,interaction,0.9854112461,0.6428177805,1.510591887
+eda_tonic,5,within,T4,afternoon minus morning level,2.1023498,1.41857069,3.115723957
+eda_tonic,5,within,T4,morning,1.312314005,1.134525169,1.517963722
+eda_tonic,5,within,T4,afternoon,1.372548163,1.150350971,1.637664076
+eda_tonic,5,within,T4,interaction,1.045899196,0.8961946618,1.220611073
+hr-clean,5,level,T2 − T1,pooled,-0.4635636345,-14.63642314,13.70929587
+hr-clean,5,level,T2 − T1,morning,0.4995344006,-20.55520144,21.55427024
+hr-clean,5,level,T2 − T1,afternoon,-1.42666167,-13.50123879,10.64791545
+hr-clean,5,level,T2 − T1,interaction,-1.92619607,-21.28374864,17.4313565
+hr-clean,5,level,T3 − T1,pooled,-0.61558017,-6.367637974,5.136477634
+hr-clean,5,level,T3 − T1,morning,0.959287497,-4.260826911,6.179401905
+hr-clean,5,level,T3 − T1,afternoon,-2.190447837,-9.854021166,5.473125492
+hr-clean,5,level,T3 − T1,interaction,-3.149735334,-9.443798035,3.144327367
+hr-clean,5,level,T4 − T1,pooled,0.5049838859,-5.311117539,6.321085311
+hr-clean,5,level,T4 − T1,morning,0.5358233813,-5.311614822,6.383261585
+hr-clean,5,level,T4 − T1,afternoon,0.4741443905,-5.887569167,6.835857948
+hr-clean,5,level,T4 − T1,interaction,-0.06167899073,-3.805971011,3.682613029
+hr-clean,5,level,T3 − T2,pooled,-0.1520165355,-14.59637786,14.29234479
+hr-clean,5,level,T3 − T2,morning,0.4597530964,-21.40250654,22.32201273
+hr-clean,5,level,T3 − T2,afternoon,-0.7637861674,-12.83312161,11.30554927
+hr-clean,5,level,T3 − T2,interaction,-1.223539264,-21.53846513,19.0913866
+hr-clean,5,level,T4 − T2,pooled,0.9685475204,-10.95259511,12.88969015
+hr-clean,5,level,T4 − T2,morning,0.0362889807,-18.58431001,18.65688797
+hr-clean,5,level,T4 − T2,afternoon,1.90080606,-8.979051151,12.78066327
+hr-clean,5,level,T4 − T2,interaction,1.864517079,-17.1549843,20.88401846
+hr-clean,5,level,T4 − T3,pooled,1.120564056,-3.139296154,5.380424266
+hr-clean,5,level,T4 − T3,morning,-0.4234641157,-6.068797115,5.221868884
+hr-clean,5,level,T4 − T3,afternoon,2.664592228,-1.300083742,6.629268197
+hr-clean,5,level,T4 − T3,interaction,3.088056343,-1.664968422,7.841081108
+hr-clean,5,slope,T2 − T1,pooled,-0.1943416793,-7.536389498,7.147706139
+hr-clean,5,slope,T2 − T1,morning,-0.2889900872,-17.42866502,16.85068485
+hr-clean,5,slope,T2 − T1,afternoon,-0.09969327134,-3.259429695,3.060043152
+hr-clean,5,slope,T2 − T1,interaction,0.1892968159,-19.60671585,19.98530948
+hr-clean,5,slope,T3 − T1,pooled,-0.5060859486,-3.61537123,2.603199333
+hr-clean,5,slope,T3 − T1,morning,-2.30615998,-7.256531669,2.644211709
+hr-clean,5,slope,T3 − T1,afternoon,1.293988083,-2.028233978,4.616210144
+hr-clean,5,slope,T3 − T1,interaction,3.600148063,-2.093362165,9.293658291
+hr-clean,5,slope,T4 − T1,pooled,0.7890305186,-1.27029049,2.848351527
+hr-clean,5,slope,T4 − T1,morning,1.288365072,-1.622478508,4.199208651
+hr-clean,5,slope,T4 − T1,afternoon,0.2896959656,-3.086688521,3.666080453
+hr-clean,5,slope,T4 − T1,interaction,-0.998669106,-5.77179733,3.774459118
+hr-clean,5,slope,T3 − T2,pooled,-0.3117442693,-9.47607216,8.852583622
+hr-clean,5,slope,T3 − T2,morning,-2.017169893,-19.96439053,15.93005075
+hr-clean,5,slope,T3 − T2,afternoon,1.393681354,-0.7615640741,3.548926782
+hr-clean,5,slope,T3 − T2,interaction,3.410851247,-14.40924977,21.23095227
+hr-clean,5,slope,T4 − T2,pooled,0.9833721979,-7.808202963,9.774947358
+hr-clean,5,slope,T4 − T2,morning,1.577355159,-15.75955909,18.91426941
+hr-clean,5,slope,T4 − T2,afternoon,0.389389237,-2.527280249,3.306058723
+hr-clean,5,slope,T4 − T2,interaction,-1.187965922,-18.76590488,16.38997304
+hr-clean,5,slope,T4 − T3,pooled,1.295116467,-0.7544274779,3.344660412
+hr-clean,5,slope,T4 − T3,morning,3.594525052,0.01077701292,7.17827309
+hr-clean,5,slope,T4 − T3,afternoon,-1.004292117,-3.1339682,1.125383966
+hr-clean,5,slope,T4 − T3,interaction,-4.598817169,-8.836153468,-0.3614808691
+hr-clean,5,within,T1,afternoon minus morning level,5.425175664,1.34705105,9.503300277
+hr-clean,5,within,T1,morning,-1.283488392,-4.921751434,2.35477465
+hr-clean,5,within,T1,afternoon,-3.443711666,-6.59397476,-0.2934485729
+hr-clean,5,within,T1,interaction,-2.160223274,-6.496492184,2.176045635
+hr-clean,5,within,T2,afternoon minus morning level,3.498979593,-15.92399272,22.9219519
+hr-clean,5,within,T2,morning,-1.572478479,-19.20034435,16.05538739
+hr-clean,5,within,T2,afternoon,-3.543404938,-5.949623987,-1.137185889
+hr-clean,5,within,T2,interaction,-1.970926458,-19.31734656,15.37549364
+hr-clean,5,within,T3,afternoon minus morning level,2.27544033,-3.286999399,7.837880059
+hr-clean,5,within,T3,morning,-3.589648372,-6.716057832,-0.4632389123
+hr-clean,5,within,T3,afternoon,-2.149723583,-3.659284869,-0.6401622981
+hr-clean,5,within,T3,interaction,1.439924789,-2.517443975,5.397293552
+hr-clean,5,within,T4,afternoon minus morning level,5.363496673,2.034640663,8.692352683
+hr-clean,5,within,T4,morning,0.004876679557,-1.169335649,1.179089008
+hr-clean,5,within,T4,afternoon,-3.154015701,-4.808127014,-1.499904387
+hr-clean,5,within,T4,interaction,-3.15889238,-4.851580346,-1.466204414

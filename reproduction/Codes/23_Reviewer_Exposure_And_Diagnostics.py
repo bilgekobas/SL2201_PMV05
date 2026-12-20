@@ -26,7 +26,8 @@ def session_fit(d,key):
     zp=pd.get_dummies(d["part-id"],dtype=float).to_numpy()
     zv=pd.get_dummies(d.visit,dtype=float).to_numpy()
     zpz=np.column_stack([zp*sd[0],zv*sd[1]])
-    root=np.linalg.solve(np.eye(zpz.shape[1])*sd[2]**2+zpz.T@zpz,zpz.T@(y-x@beta))
+    from scipy.linalg import solve
+    root=solve(np.eye(zpz.shape[1])*sd[2]**2+zpz.T@zpz,zpz.T@(y-x@beta),assume_a="pos")
     fitted=x@beta+zpz@root
     return beta,cov,sd,fitted,y-fitted,root[:zp.shape[1]],root[zp.shape[1]:]
 

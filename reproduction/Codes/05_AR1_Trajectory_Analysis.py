@@ -50,7 +50,7 @@ def block_stats(d, x, y):
         cross = current.T @ previous
         moments.append([current.T @ current, cross + cross.T, previous.T @ previous])
         counts.append(len(pos))
-    return initial, gaps, np.asarray(moments), np.asarray(counts), [1,4,8]
+    return initial, gaps, np.asarray(moments).reshape(len(gaps),3,w.shape[1],w.shape[1]), np.asarray(counts), [1,d.scenario.nunique(),d.session.nunique()]
 
 
 def corrected_gram(block, rho, ratios):
@@ -70,6 +70,9 @@ def corrected_gram(block, rho, ratios):
 def trajectory(d, x, y):
     """Profiled REML, followed by a participant deletion covariance estimate."""
     n, p = x.shape
+    for person in d['part-id'].unique():
+        if np.linalg.matrix_rank(x[d['part-id'].to_numpy()!=person]) < p:
+            raise ValueError('Insufficient design rank after participant deletion')
     center, scale = y.mean(), y.std()
     ys = (y-center) / scale
     blocks = [block_stats(d.iloc[idx], x[idx], ys[idx])
