@@ -4,7 +4,11 @@
 
 Compare T1–T4 across 88 sessions, 83 questionnaires and 14,878 eligible minutes. Filter by configuration, period or sex, switch signal resolution, or group the trend lines. The session table reports medians and cooling requests. Each signal has its own valid count.
 
-[Within-session trajectories](https://bilgekobas.github.io/SL2201_PMV05/#trajectories) show wrist temperature, tonic EDA and heart rate in 15- or 30-minute bins. Compare observed levels or change from the first bin, split by sex, time of day or both. Hover over a bin for participant counts.
+[Within-session trajectories](https://bilgekobas.github.io/SL2201_PMV05/#trajectories) show wrist temperature, tonic EDA and heart rate in 15- or 30-minute bins. Compare observed levels or change from the first bin, split by sex, time of day or both. Hover over a bin for estimates, intervals and observed participant counts.
+
+[Match Figure 5](https://bilgekobas.github.io/SL2201_PMV05/#figure5) opens the pooled 30-minute modelled changes with pointwise 95% confidence intervals. Switch to Observed to compare participant averages on the same axes. Both 15- and 30-minute models support pooled or separate periods. Sex-specific curves and absolute levels are available as observed summaries only.
+
+Modelled changes and interval limits come directly from the within-session rows in [30-minute contrasts](contrasts_30.csv) and [15-minute contrasts](contrasts_15.csv). The pooled model averages morning and afternoon changes equally. Observed intervals use the participant-level standard error and a two-sided t critical value with n − 1 degrees of freedom. They require at least three participants and nonzero variability. The first bin defines zero change. These intervals are pointwise and do not test differences between curves.
 
 [Trajectory aggregation](../overview_curves.py) takes session medians with at least 5 or 10 valid minutes respectively. Change requires an eligible first bin in the same session. We average available periods within each participant before averaging participants. Each signal shares a scale across visible groups. The descriptive curves can differ from the fitted estimates in Figure 5. The generator checks both bin widths against the paired estimates and the 30-minute subgroup summaries against subgroups.csv.
 

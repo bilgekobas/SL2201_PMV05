@@ -4,7 +4,9 @@
 
 Compare T1–T4 across 88 sessions, 83 questionnaires and 14,878 eligible minutes. Filter by configuration, period or sex, switch signal resolution, or group the trend lines. The session table reports medians and cooling requests. Each signal has its own valid count.
 
-[Within-session trajectories](https://bilgekobas.github.io/SL2201_PMV05/#trajectories) show wrist temperature, tonic EDA and heart rate in 15- or 30-minute bins. Compare observed levels or change from the first bin, split by sex, time of day or both. Hover over a bin for participant counts.
+[Within-session trajectories](https://bilgekobas.github.io/SL2201_PMV05/#trajectories) show wrist temperature, tonic EDA and heart rate in 15- or 30-minute bins. Compare observed levels or change from the first bin, split by sex, time of day or both. Hover over a bin for estimates, intervals and observed participant counts.
+
+[Match Figure 5](https://bilgekobas.github.io/SL2201_PMV05/#figure5) opens the pooled 30-minute modelled changes with pointwise 95% confidence intervals. Switch to Observed to compare participant averages on the same axes. Both 15- and 30-minute models support pooled or separate periods. Sex-specific curves and absolute levels are available as observed summaries only.
 
 The sortable Table 5 and the AR(1) results use the full analysis samples and stay fixed when you filter the plots. Plot R² describes the displayed points and ignores repeated measurements. The page embeds selected processed observations without participant IDs, dates or absolute timestamps.
 

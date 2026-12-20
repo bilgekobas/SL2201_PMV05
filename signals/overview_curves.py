@@ -4,6 +4,7 @@ from itertools import product
 
 import numpy as np
 import pandas as pd
+from scipy.stats import t
 
 
 def trajectories(minutes, dest):
@@ -34,12 +35,19 @@ def trajectories(minutes, dest):
                     col = (metric, signal)
                     d[metric] = groups.mean()[col]
                     d[metric + "_n"] = groups.count()[col]
+                    n = d[metric + "_n"]
+                    se = groups.sem()[col]
+                    margin = se * t.ppf(0.975, n - 1)
+                    margin = margin.where((n >= 3) & (se > 0))
+                    d[metric + "_low"] = d[metric] - margin
+                    d[metric + "_high"] = d[metric] + margin
                 parts.append(
                     d.reset_index().assign(
                         period=period, sex=sex, width=width, signal=signal, index=i
                     )
                 )
     result = pd.concat(parts, ignore_index=True)
+    fits = []
     # Compare observed changes against the paired estimates, not model coefficients.
     for width in (15, 30):
         ref = pd.read_csv(dest / f"contrasts_{width}.csv")
@@ -56,6 +64,40 @@ def trajectories(minutes, dest):
         assert len(check) == 36 * 180 // width
         np.testing.assert_allclose(check.change_n, check.n)
         np.testing.assert_allclose(check.change, check.Estimate.fillna(0), atol=1e-8)
+        nonzero = check[check.start > 0]
+        for bound in ["low", "high"]:
+            np.testing.assert_allclose(
+                nonzero["change_" + bound], nonzero["95% " + bound], atol=1e-8
+            )
+        fits.append(
+            check[
+                [
+                    "scenario",
+                    "period",
+                    "width",
+                    "signal",
+                    "start",
+                    "model",
+                    "low",
+                    "high",
+                ]
+            ]
+        )
+    fits = (
+        pd.concat(fits, ignore_index=True)
+        .replace({"period": {"Pooled": ""}})
+        .assign(sex="")
+    )
+    assert (fits.low <= fits.model).all() and (fits.high >= fits.model).all()
+    result = result.merge(fits, how="left", validate="1:1")
+    assert result.model.notna().equals(result.sex.eq(""))
+    last = pd.read_csv(dest / "first_last.csv").rename(columns={"contrast": "scenario"})
+    pooled = fits[(fits.period == "") & (fits.width == 30) & (fits.start == 150)]
+    for col in ["model", "low", "high"]:
+        by = ["scenario", "signal"]
+        np.testing.assert_allclose(
+            pooled.set_index(by)[col].sort_index(), last.set_index(by)[col].sort_index()
+        )
     ref = pd.read_csv(dest / "subgroups.csv").rename(columns={"minute": "start"})
     check = ref.merge(result[result.width == 30], how="left", validate="1:1")
     for key in ["level", "change"]:
@@ -74,5 +116,12 @@ def trajectories(minutes, dest):
             "level_n",
             "change",
             "change_n",
+            "level_low",
+            "level_high",
+            "change_low",
+            "change_high",
+            "model",
+            "low",
+            "high",
         ]
     ].to_json(orient="values", double_precision=6)
