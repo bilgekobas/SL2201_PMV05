@@ -1,10 +1,16 @@
 # Physiological responses to slightly warm office cooling configurations
 
-## Current 15-minute analysis
+## Current manuscript
+
+[Reproduce the revision](signals/revision/README.md) · [PMV sensitivity analyses](signals/revision/pmv_contrasts.csv) · [Current figures](signals/revision/Figures)
+
+The main analysis retains all 88 sessions. Supplementary Section S13 examines three symmetric ranges of achieved session PMV around +0.50. The main trajectories use 30-minute intervals, with 15-minute intervals in sensitivity analyses.
+
+## Earlier 15-minute analysis
 
 [Reproduction instructions and analysis notes](signals/paper/README.md) · [Full contrast table](signals/paper/all_contrasts.csv) · [Figures](signals/paper/figures)
 
-The current manuscript uses Empatica device HR alongside separate pulse quality checks, includes thermal preference in the ordinal mixed models and pools all endpoint votes in the figures. RMSSD is supplementary. The workflow below this block preserves the earlier analysis for comparison.
+This version uses Empatica device HR alongside separate pulse quality checks, includes thermal preference in the ordinal mixed models and pools all endpoint votes in the figures. RMSSD is supplementary. The workflow below this block preserves the earlier analysis for comparison.
 
 ![Thermal votes across all sessions](signals/paper/figures/Votes.svg)
 

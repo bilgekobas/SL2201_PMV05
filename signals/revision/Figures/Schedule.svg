@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="145" viewBox="0 0 1100 145"><rect width="100%" height="100%" fill="white"/><g font-family="Arial, sans-serif">
+<rect x="20" y="62" width="220" height="10" fill="#151515"/>
+<text x="133.5" y="43" fill="#151515" font-size="21" font-weight="700" text-anchor="middle">Setup and rest</text>
+<text x="133.5" y="104" fill="#151515" font-size="20" font-weight="400" text-anchor="middle">30 min</text>
+<rect x="247" y="62" width="298" height="10" fill="#151515"/>
+<text x="399.5" y="43" fill="#151515" font-size="21" font-weight="700" text-anchor="middle">Morning exposure</text>
+<text x="399.5" y="104" fill="#151515" font-size="20" font-weight="400" text-anchor="middle">3 hours</text>
+<rect x="552" y="62" width="205" height="10" fill="#151515"/>
+<text x="658.0" y="43" fill="#151515" font-size="21" font-weight="700" text-anchor="middle">Lunch</text>
+<text x="658.0" y="104" fill="#151515" font-size="20" font-weight="400" text-anchor="middle">90 min</text>
+<rect x="764" y="62" width="303" height="10" fill="#E91858"/>
+<text x="919.0" y="43" fill="#151515" font-size="21" font-weight="700" text-anchor="middle">Afternoon exposure</text>
+<text x="919.0" y="104" fill="#151515" font-size="20" font-weight="400" text-anchor="middle">3 hours</text>
+</g></svg>
