@@ -1,0 +1,8 @@
+Outcome,sessions,participants,folds,tested,metric,model,reference,wins
+Wrist skin temperature (°C),88,11,11,88,RMSE,0.8912963661,0.897048449,6
+Tonic EDA,88,11,11,88,log RMSE,1.308600919,1.306634807,5
+Heart rate (bpm),88,11,11,88,RMSE,6.211311976,6.319274456,5
+RMSSD,57,11,11,57,log RMSE,0.3564621474,0.3723653686,7
+Thermal sensation vote,83,11,11,83,RPS,0.6049530471,0.6484893978,7
+Thermal comfort vote,83,11,11,83,RPS,0.5135169222,0.4916367973,7
+Thermal preference vote,83,11,11,83,RPS,0.4715808631,0.5136351033,7

@@ -1,0 +1,102 @@
+Family,Outcome,Comparison,Contrast,Scale,n,Estimate,95% low,95% high,Paired g,g 95% low,g 95% high
+Physiology,Wrist skin temperature (°C),Scenario,T2 − T1,Difference,11,-0.4586557484,-1.165679992,0.2483684952,-0.4021429235,-1.046350126,0.1942134421
+Physiology,Wrist skin temperature (°C),Scenario by time,T2 − T1,Difference,11,-0.01217322591,-0.281316223,0.2569697712,-0.02803822348,-0.6207344958,0.5614604617
+Physiology,Wrist skin temperature (°C),Scenario,T3 − T1,Difference,11,0.1203819205,-0.7653489437,1.006112785,0.08425339012,-0.5032027024,0.6813359684
+Physiology,Wrist skin temperature (°C),Scenario by time,T3 − T1,Difference,11,-0.1638104655,-0.6655703822,0.3379494513,-0.2023827885,-0.8125731528,0.3844589648
+Physiology,Wrist skin temperature (°C),Scenario,T4 − T1,Difference,11,0.2980129982,-0.5462825982,1.142308595,0.2188107115,-0.3683276714,0.8312414813
+Physiology,Wrist skin temperature (°C),Scenario by time,T4 − T1,Difference,11,-0.1593122255,-0.4942568222,0.1756323713,-0.2948519632,-0.918968046,0.29482308
+Physiology,Wrist skin temperature (°C),Scenario,T3 − T2,Difference,11,0.5790376689,0.02709317833,1.130982159,0.6503382686,0.02618417544,1.356014328
+Physiology,Wrist skin temperature (°C),Scenario by time,T3 − T2,Difference,11,-0.1516372395,-0.7308101259,0.4275356468,-0.1623026247,-0.7674539494,0.4242010885
+Physiology,Wrist skin temperature (°C),Scenario,T4 − T2,Difference,11,0.7566687466,0.1680030727,1.345334421,0.7968287217,0.1493729952,1.547418441
+Physiology,Wrist skin temperature (°C),Scenario by time,T4 − T2,Difference,11,-0.1471389995,-0.4497669779,0.1554889788,-0.3014023387,-0.9266253401,0.2885787152
+Physiology,Wrist skin temperature (°C),Scenario,T4 − T3,Difference,11,0.1776310777,-0.07517454748,0.4304367029,0.4355721596,-0.1635663099,1.086874781
+Physiology,Wrist skin temperature (°C),Scenario by time,T4 − T3,Difference,11,0.00449824,-0.460137542,0.469134022,0.00600147314,-0.5846144583,0.5973016835
+Physiology,Wrist skin temperature (°C),Time within scenario,T1,Difference,11,0.5401119914,0.1725992367,0.9076247461,0.9110438883,0.2424479865,1.700405296
+Physiology,Wrist skin temperature (°C),Time within scenario,T2,Difference,11,0.5279387655,0.2588213539,0.797056177,1.216101016,0.4806091746,2.121993209
+Physiology,Wrist skin temperature (°C),Time within scenario,T3,Difference,11,0.3763015259,-0.09925473539,0.8518577872,0.4905259313,-0.1138692836,1.154324143
+Physiology,Wrist skin temperature (°C),Time within scenario,T4,Difference,11,0.3807997659,0.1604930192,0.6011065127,1.071511339,0.369434205,1.920073875
+Physiology,Wrist skin temperature (°C),Time across scenarios,Afternoon − Morning,Difference,11,0.4562880122,0.2258788218,0.6866972026,1.22762905,0.4893553128,2.138234094
+Physiology,Tonic EDA,Scenario,T2 − T1,Tonic EDA ratio,11,0.5877830226,0.3150706975,1.096543996,-0.5282852775,-1.201252074,0.08019579408
+Physiology,Tonic EDA,Scenario by time,T2 − T1,Tonic EDA ratio,11,0.8438203916,0.467986354,1.521482084,-0.1785752697,-0.7856992957,0.4079991821
+Physiology,Tonic EDA,Scenario,T3 − T1,Tonic EDA ratio,11,1.427533175,0.6969454059,2.92397503,0.3077496299,-0.2825409025,0.9340602714
+Physiology,Tonic EDA,Scenario by time,T3 − T1,Tonic EDA ratio,11,0.9305209108,0.4216988554,2.05328792,-0.05640270419,-0.6511635588,0.5319212098
+Physiology,Tonic EDA,Scenario,T4 − T1,Tonic EDA ratio,11,1.909217684,1.10023935,3.31301745,0.7273511984,0.0915165278,1.45591929
+Physiology,Tonic EDA,Scenario by time,T4 − T1,Tonic EDA ratio,11,1.271978584,0.764518575,2.116272345,0.2929460678,-0.2966424987,0.9167430478
+Physiology,Tonic EDA,Scenario,T3 − T2,Tonic EDA ratio,11,2.42867371,1.051279535,5.610739859,0.6569315579,0.03182934143,1.364501965
+Physiology,Tonic EDA,Scenario by time,T3 − T2,Tonic EDA ratio,11,1.102747599,0.4588386903,2.650282753,0.06914447041,-0.5187474715,0.6649312264
+Physiology,Tonic EDA,Scenario,T4 − T2,Tonic EDA ratio,11,3.248167454,1.5222894,6.93073985,0.963626657,0.2845166953,1.771819085
+Physiology,Tonic EDA,Scenario by time,T4 − T2,Tonic EDA ratio,11,1.507404415,0.8264146025,2.749549759,0.4232673361,-0.1748097758,1.071913109
+Physiology,Tonic EDA,Scenario,T4 − T3,Tonic EDA ratio,11,1.337424389,0.578069779,3.094270038,0.214871805,-0.3721871692,0.8267561433
+Physiology,Tonic EDA,Scenario by time,T4 − T3,Tonic EDA ratio,11,1.366953251,0.6322018697,2.955640088,0.2512852767,-0.3367048769,0.8684428467
+Physiology,Tonic EDA,Time within scenario,T1,Tonic EDA ratio,11,1.550963653,1.09120893,2.204425007,0.7738082216,0.1303119302,1.516963605
+Physiology,Tonic EDA,Time within scenario,T2,Tonic EDA ratio,11,1.308734757,0.876628253,1.95383466,0.4162202157,-0.1812685354,1.06336799
+Physiology,Tonic EDA,Time within scenario,T3,Tonic EDA ratio,11,1.443204111,0.7751826109,2.686899935,0.3659133575,-0.2277961288,1.002873662
+Physiology,Tonic EDA,Time within scenario,T4,Tonic EDA ratio,11,1.972792551,1.27602006,3.05003861,0.9667044768,0.2869647575,1.776017039
+Physiology,Tonic EDA,Time across scenarios,Afternoon − Morning,Tonic EDA ratio,11,1.550478,1.303085162,1.844838771,1.564007676,0.7381381833,2.619640361
+Physiology,Heart rate (bpm),Scenario,T2 − T1,Difference,11,-0.09829545455,-3.341622168,3.145031259,-0.01878757087,-0.6108757167,0.571158243
+Physiology,Heart rate (bpm),Scenario by time,T2 − T1,Difference,11,-1.081136364,-3.423768333,1.261495606,-0.2860910719,-0.9087513962,0.3031960365
+Physiology,Heart rate (bpm),Scenario,T3 − T1,Difference,11,0.2652272727,-2.459931901,2.990386446,0.06033290005,-0.5278514666,0.6554036721
+Physiology,Heart rate (bpm),Scenario by time,T3 − T1,Difference,11,-1.173636364,-4.258485841,1.911213114,-0.2358454352,-0.8507064342,0.3516961175
+Physiology,Heart rate (bpm),Scenario,T4 − T1,Difference,11,0.7671590909,-1.579736941,3.114055122,0.2026373424,-0.384208312,0.8128616474
+Physiology,Heart rate (bpm),Scenario by time,T4 − T1,Difference,11,0.6447727273,-2.398036996,3.68758245,0.1313589776,-0.455264457,0.7330354709
+Physiology,Heart rate (bpm),Scenario,T3 − T2,Difference,11,0.3635227273,-1.073184052,1.800229506,0.1568524558,-0.4296480696,0.7613654554
+Physiology,Heart rate (bpm),Scenario by time,T3 − T2,Difference,11,-0.0925,-2.968992465,2.783992465,-0.01993454776,-0.6120963571,0.5699541109
+Physiology,Heart rate (bpm),Scenario,T4 − T2,Difference,11,0.8654545455,-1.42663858,3.157547671,0.2340668445,-0.3534280947,0.8486690175
+Physiology,Heart rate (bpm),Scenario by time,T4 − T2,Difference,11,1.725909091,-1.266293423,4.718111604,0.3575648576,-0.2355902223,0.9929214593
+Physiology,Heart rate (bpm),Scenario,T4 − T3,Difference,11,0.5019318182,-1.304748892,2.308612528,0.1722230258,-0.4143129302,0.7785650694
+Physiology,Heart rate (bpm),Scenario by time,T4 − T3,Difference,11,1.818409091,-0.2341689384,3.87098712,0.5491864503,-0.06171641644,1.227426879
+Physiology,Heart rate (bpm),Time within scenario,T1,Difference,11,4.1225,1.514391463,6.730608537,0.9798574508,0.2974090563,1.793978567
+Physiology,Heart rate (bpm),Time within scenario,T2,Difference,11,3.041363636,0.7429261664,5.339801106,0.8202826989,0.1686855708,1.578582444
+Physiology,Heart rate (bpm),Time within scenario,T3,Difference,11,2.948863636,-0.001353083369,5.899080356,0.6196246203,-0.0002456752301,1.316643569
+Physiology,Heart rate (bpm),Time within scenario,T4,Difference,11,4.767272727,1.643142662,7.891402792,0.9459513192,0.2704276243,1.747748815
+Physiology,Heart rate (bpm),Time across scenarios,Afternoon − Morning,Difference,11,3.72,1.533499142,5.906500858,1.054681149,0.3563040793,1.896801248
+Physiology,RMSSD,Scenario,T2 − T1,Ratio,5,0.8879914525,0.6288888108,1.253844569,-0.3411197537,-1.326562087,0.517407833
+Physiology,RMSSD,Scenario by time,T2 − T1,Ratio,1,0.5501729612,,,,,
+Physiology,RMSSD,Scenario,T3 − T1,Ratio,10,0.8861863495,0.7441128668,1.055385925,-0.4520624746,-1.142166155,0.1766829981
+Physiology,RMSSD,Scenario by time,T3 − T1,Ratio,2,0.8001272539,,,,,
+Physiology,RMSSD,Scenario,T4 − T1,Ratio,9,0.7590098787,0.5711538772,1.008652867,-0.6728555082,-1.473447861,0.01755186871
+Physiology,RMSSD,Scenario by time,T4 − T1,Ratio,3,0.571650745,0.3400994545,0.9608500392,-1.509311358,-5.339544803,-0.05390859639
+Physiology,RMSSD,Scenario,T3 − T2,Ratio,6,1.04666131,0.7598697263,1.441694359,0.125660374,-0.6628931035,0.9475231742
+Physiology,RMSSD,Scenario by time,T3 − T2,Ratio,1,2.46882512,,,,,
+Physiology,RMSSD,Scenario,T4 − T2,Ratio,6,0.9841538745,0.7114792323,1.36133116,-0.04343900739,-0.8499247539,0.7515908827
+Physiology,RMSSD,Scenario by time,T4 − T2,Ratio,2,1.310812042,,,,,
+Physiology,RMSSD,Scenario,T4 − T3,Ratio,10,0.8595373599,0.6764004248,1.092259032,-0.412971674,-1.093813608,0.2122543869
+Physiology,RMSSD,Scenario by time,T4 − T3,Ratio,4,0.7610167029,0.5372092892,1.078064795,-0.9028987394,-2.568851471,0.1589054502
+Physiology,RMSSD,Time within scenario,T1,Ratio,4,1.144843581,0.8547675244,1.533360578,0.5330335921,-0.4342137001,1.824502615
+Physiology,RMSSD,Time within scenario,T2,Ratio,2,0.5154586473,,,,,
+Physiology,RMSSD,Time within scenario,T3,Ratio,6,0.840378315,0.734163376,0.961959879,-1.135554196,-2.461578103,-0.1807834543
+Physiology,RMSSD,Time within scenario,T4,Ratio,7,0.6724891178,0.557472966,0.8112350575,-1.6993106,-3.242700946,-0.6261673485
+Physiology,RMSSD,Time across scenarios,Afternoon − Morning,Ratio,10,0.7904042613,0.6817320504,0.9163994797,-1.039621998,-1.926941499,-0.3121296537
+Questionnaire,Thermal sensation vote,Scenario,T2 − T1,Net higher-vote probability,11,-0.4090909091,-0.7727272727,-0.04545454545,,,
+Questionnaire,Thermal sensation vote,Scenario,T3 − T1,Net higher-vote probability,10,0.45,0.2,0.7,,,
+Questionnaire,Thermal sensation vote,Scenario,T4 − T1,Net higher-vote probability,11,0.4090909091,0,0.7727272727,,,
+Questionnaire,Thermal sensation vote,Scenario,T3 − T2,Net higher-vote probability,10,0.8,0.6,1,,,
+Questionnaire,Thermal sensation vote,Scenario,T4 − T2,Net higher-vote probability,11,0.5,0.1818181818,0.7727272727,,,
+Questionnaire,Thermal sensation vote,Scenario,T4 − T3,Net higher-vote probability,10,-0.05,-0.4,0.35,,,
+Questionnaire,Thermal sensation vote,Time within scenario,T1,Net higher-vote probability,11,0.5454545455,0.2727272727,0.8181818182,,,
+Questionnaire,Thermal sensation vote,Time within scenario,T2,Net higher-vote probability,10,0.1,-0.3,0.5,,,
+Questionnaire,Thermal sensation vote,Time within scenario,T3,Net higher-vote probability,9,-0.1111111111,-0.5555555556,0.3333333333,,,
+Questionnaire,Thermal sensation vote,Time within scenario,T4,Net higher-vote probability,10,0.4,0,0.8,,,
+Questionnaire,Thermal sensation vote,Time across scenarios,Afternoon − Morning,Net higher-vote probability,11,0.2651515152,0.04545454545,0.5,,,
+Questionnaire,Thermal comfort vote,Scenario,T2 − T1,Net higher-vote probability,11,0.04545454545,-0.2727272727,0.4090909091,,,
+Questionnaire,Thermal comfort vote,Scenario,T3 − T1,Net higher-vote probability,10,0.2,-0.2,0.6,,,
+Questionnaire,Thermal comfort vote,Scenario,T4 − T1,Net higher-vote probability,11,0.2727272727,-0.09090909091,0.5909090909,,,
+Questionnaire,Thermal comfort vote,Scenario,T3 − T2,Net higher-vote probability,10,0,-0.4,0.4,,,
+Questionnaire,Thermal comfort vote,Scenario,T4 − T2,Net higher-vote probability,11,0.04545454545,-0.3636363636,0.4090909091,,,
+Questionnaire,Thermal comfort vote,Scenario,T4 − T3,Net higher-vote probability,10,0.05,-0.25,0.35,,,
+Questionnaire,Thermal comfort vote,Time within scenario,T1,Net higher-vote probability,11,0.3636363636,0.09090909091,0.6363636364,,,
+Questionnaire,Thermal comfort vote,Time within scenario,T2,Net higher-vote probability,10,-0.2,-0.7,0.4,,,
+Questionnaire,Thermal comfort vote,Time within scenario,T3,Net higher-vote probability,9,0.5555555556,0.2222222222,0.8888888889,,,
+Questionnaire,Thermal comfort vote,Time within scenario,T4,Net higher-vote probability,10,0.5,0.1,0.9,,,
+Questionnaire,Thermal comfort vote,Time across scenarios,Afternoon − Morning,Net higher-vote probability,11,0.3106060606,0.05303030303,0.5606060606,,,
+Questionnaire,Thermal preference vote,Scenario,T2 − T1,Net higher-vote probability,11,0.5909090909,0.3181818182,0.8181818182,,,
+Questionnaire,Thermal preference vote,Scenario,T3 − T1,Net higher-vote probability,10,-0.25,-0.6,0.1,,,
+Questionnaire,Thermal preference vote,Scenario,T4 − T1,Net higher-vote probability,11,-0.2727272727,-0.6363636364,0.09090909091,,,
+Questionnaire,Thermal preference vote,Scenario,T3 − T2,Net higher-vote probability,10,-0.7,-1,-0.35,,,
+Questionnaire,Thermal preference vote,Scenario,T4 − T2,Net higher-vote probability,11,-0.6818181818,-0.9090909091,-0.4545454545,,,
+Questionnaire,Thermal preference vote,Scenario,T4 − T3,Net higher-vote probability,10,-0.05,-0.2,0.1,,,
+Questionnaire,Thermal preference vote,Time within scenario,T1,Net higher-vote probability,11,-0.2727272727,-0.6363636364,0.09090909091,,,
+Questionnaire,Thermal preference vote,Time within scenario,T2,Net higher-vote probability,10,-0.2,-0.7,0.3,,,
+Questionnaire,Thermal preference vote,Time within scenario,T3,Net higher-vote probability,9,0,-0.3333333333,0.3333333333,,,
+Questionnaire,Thermal preference vote,Time within scenario,T4,Net higher-vote probability,10,-0.5,-0.8,-0.2,,,
+Questionnaire,Thermal preference vote,Time across scenarios,Afternoon − Morning,Net higher-vote probability,11,-0.2348484848,-0.4242424242,-0.05303030303,,,

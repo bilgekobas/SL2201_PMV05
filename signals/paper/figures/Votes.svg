@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="684" viewBox="0 0 1200 684"><rect width="100%" height="100%" fill="white"/><g font-family="Arial, sans-serif">
+<text x="30" y="40" fill="#182d38" font-size="28" font-weight="700" text-anchor="start">Thermal votes across all sessions</text>
+<text x="30" y="74" fill="#526977" font-size="17" font-weight="400" text-anchor="start">All 83 responses from 11 people. Boxes show quartiles, horizontal marks show medians and whiskers show the observed range.</text>
+<text x="222" y="128" fill="#182d38" font-size="21" font-weight="700" text-anchor="middle">Thermal sensation</text>
+<text x="222" y="160" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">−3 cold   /   +3 hot</text>
+<line x1="67.00" y1="431.00" x2="375.00" y2="431.00" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="57" y="436.0" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">-3</text>
+<line x1="67.00" y1="392.33" x2="375.00" y2="392.33" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="57" y="397.3333333333333" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">-2</text>
+<line x1="67.00" y1="353.67" x2="375.00" y2="353.67" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="57" y="358.6666666666667" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">-1</text>
+<line x1="67.00" y1="315.00" x2="375.00" y2="315.00" stroke="#526977" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="57" y="320.0" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">0</text>
+<line x1="67.00" y1="276.33" x2="375.00" y2="276.33" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="57" y="281.33333333333337" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">1</text>
+<line x1="67.00" y1="237.67" x2="375.00" y2="237.67" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="57" y="242.66666666666666" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">2</text>
+<line x1="67.00" y1="199.00" x2="375.00" y2="199.00" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="57" y="204.0" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">3</text>
+<line x1="105.00" y1="392.33" x2="105.00" y2="237.67" stroke="#182d38" stroke-width="2" stroke-dasharray="none"/>
+<line x1="96.00" y1="392.33" x2="114.00" y2="392.33" stroke="#182d38" stroke-width="2" stroke-dasharray="none"/>
+<line x1="96.00" y1="237.67" x2="114.00" y2="237.67" stroke="#182d38" stroke-width="2" stroke-dasharray="none"/>
+<rect x="88" y="276.33333333333337" width="34" height="38.66666666666663" fill="#182d38"/>
+<line x1="85.00" y1="315.00" x2="125.00" y2="315.00" stroke="#e91858" stroke-width="4" stroke-dasharray="none"/>
+<text x="105" y="460" fill="#182d38" font-size="16" font-weight="700" text-anchor="middle">T1</text>
+<text x="105" y="485" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">n = 22</text>
+<line x1="182.00" y1="431.00" x2="182.00" y2="237.67" stroke="#176a91" stroke-width="2" stroke-dasharray="none"/>
+<line x1="173.00" y1="431.00" x2="191.00" y2="431.00" stroke="#176a91" stroke-width="2" stroke-dasharray="none"/>
+<line x1="173.00" y1="237.67" x2="191.00" y2="237.67" stroke="#176a91" stroke-width="2" stroke-dasharray="none"/>
+<rect x="165" y="315.0" width="34" height="38.666666666666686" fill="#176a91"/>
+<line x1="162.00" y1="315.00" x2="202.00" y2="315.00" stroke="#e91858" stroke-width="4" stroke-dasharray="none"/>
+<text x="182" y="460" fill="#176a91" font-size="16" font-weight="700" text-anchor="middle">T2</text>
+<text x="182" y="485" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">n = 21</text>
+<line x1="259.00" y1="353.67" x2="259.00" y2="237.67" stroke="#a16a08" stroke-width="2" stroke-dasharray="none"/>
+<line x1="250.00" y1="353.67" x2="268.00" y2="353.67" stroke="#a16a08" stroke-width="2" stroke-dasharray="none"/>
+<line x1="250.00" y1="237.67" x2="268.00" y2="237.67" stroke="#a16a08" stroke-width="2" stroke-dasharray="none"/>
+<rect x="242" y="237.66666666666666" width="34" height="38.666666666666714" fill="#a16a08"/>
+<line x1="239.00" y1="276.33" x2="279.00" y2="276.33" stroke="#e91858" stroke-width="4" stroke-dasharray="none"/>
+<text x="259" y="460" fill="#a16a08" font-size="16" font-weight="700" text-anchor="middle">T3</text>
+<text x="259" y="485" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">n = 19</text>
+<line x1="336.00" y1="353.67" x2="336.00" y2="199.00" stroke="#e91858" stroke-width="2" stroke-dasharray="none"/>
+<line x1="327.00" y1="353.67" x2="345.00" y2="353.67" stroke="#e91858" stroke-width="2" stroke-dasharray="none"/>
+<line x1="327.00" y1="199.00" x2="345.00" y2="199.00" stroke="#e91858" stroke-width="2" stroke-dasharray="none"/>
+<rect x="319" y="237.66666666666666" width="34" height="77.33333333333334" fill="#e91858"/>
+<line x1="316.00" y1="276.33" x2="356.00" y2="276.33" stroke="#182d38" stroke-width="4" stroke-dasharray="none"/>
+<text x="336" y="460" fill="#e91858" font-size="16" font-weight="700" text-anchor="middle">T4</text>
+<text x="336" y="485" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">n = 21</text>
+<text x="222" y="539" fill="#526977" font-size="16" font-weight="400" text-anchor="middle">No scenario pair with Holm p ≤ 0.10</text>
+<text x="222" y="606" fill="#182d38" font-size="16" font-weight="700" text-anchor="middle">PM vs AM    OR 2.80    p 0.041</text>
+<text x="615" y="128" fill="#182d38" font-size="21" font-weight="700" text-anchor="middle">Thermal comfort</text>
+<text x="615" y="160" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">0 comfortable   /   4 extremely uncomfortable</text>
+<line x1="460.00" y1="431.00" x2="768.00" y2="431.00" stroke="#526977" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="450" y="436.0" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">0</text>
+<line x1="460.00" y1="373.00" x2="768.00" y2="373.00" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="450" y="378.0" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">1</text>
+<line x1="460.00" y1="315.00" x2="768.00" y2="315.00" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="450" y="320.0" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">2</text>
+<line x1="460.00" y1="257.00" x2="768.00" y2="257.00" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="450" y="262.0" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">3</text>
+<line x1="460.00" y1="199.00" x2="768.00" y2="199.00" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="450" y="204.0" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">4</text>
+<line x1="498.00" y1="431.00" x2="498.00" y2="315.00" stroke="#182d38" stroke-width="2" stroke-dasharray="none"/>
+<line x1="489.00" y1="431.00" x2="507.00" y2="431.00" stroke="#182d38" stroke-width="2" stroke-dasharray="none"/>
+<line x1="489.00" y1="315.00" x2="507.00" y2="315.00" stroke="#182d38" stroke-width="2" stroke-dasharray="none"/>
+<rect x="481" y="373.0" width="34" height="58.0" fill="#182d38"/>
+<line x1="478.00" y1="431.00" x2="518.00" y2="431.00" stroke="#e91858" stroke-width="4" stroke-dasharray="none"/>
+<text x="498" y="460" fill="#182d38" font-size="16" font-weight="700" text-anchor="middle">T1</text>
+<text x="498" y="485" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">n = 22</text>
+<line x1="575.00" y1="431.00" x2="575.00" y2="257.00" stroke="#176a91" stroke-width="2" stroke-dasharray="none"/>
+<line x1="566.00" y1="431.00" x2="584.00" y2="431.00" stroke="#176a91" stroke-width="2" stroke-dasharray="none"/>
+<line x1="566.00" y1="257.00" x2="584.00" y2="257.00" stroke="#176a91" stroke-width="2" stroke-dasharray="none"/>
+<rect x="558" y="315.0" width="34" height="116.0" fill="#176a91"/>
+<line x1="555.00" y1="373.00" x2="595.00" y2="373.00" stroke="#e91858" stroke-width="4" stroke-dasharray="none"/>
+<text x="575" y="460" fill="#176a91" font-size="16" font-weight="700" text-anchor="middle">T2</text>
+<text x="575" y="485" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">n = 21</text>
+<line x1="652.00" y1="431.00" x2="652.00" y2="257.00" stroke="#a16a08" stroke-width="2" stroke-dasharray="none"/>
+<line x1="643.00" y1="431.00" x2="661.00" y2="431.00" stroke="#a16a08" stroke-width="2" stroke-dasharray="none"/>
+<line x1="643.00" y1="257.00" x2="661.00" y2="257.00" stroke="#a16a08" stroke-width="2" stroke-dasharray="none"/>
+<rect x="635" y="344.0" width="34" height="29.0" fill="#a16a08"/>
+<line x1="632.00" y1="373.00" x2="672.00" y2="373.00" stroke="#e91858" stroke-width="4" stroke-dasharray="none"/>
+<text x="652" y="460" fill="#a16a08" font-size="16" font-weight="700" text-anchor="middle">T3</text>
+<text x="652" y="485" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">n = 19</text>
+<line x1="729.00" y1="431.00" x2="729.00" y2="257.00" stroke="#e91858" stroke-width="2" stroke-dasharray="none"/>
+<line x1="720.00" y1="431.00" x2="738.00" y2="431.00" stroke="#e91858" stroke-width="2" stroke-dasharray="none"/>
+<line x1="720.00" y1="257.00" x2="738.00" y2="257.00" stroke="#e91858" stroke-width="2" stroke-dasharray="none"/>
+<rect x="712" y="373.0" width="34" height="58.0" fill="#e91858"/>
+<line x1="709.00" y1="373.00" x2="749.00" y2="373.00" stroke="#182d38" stroke-width="4" stroke-dasharray="none"/>
+<text x="729" y="460" fill="#e91858" font-size="16" font-weight="700" text-anchor="middle">T4</text>
+<text x="729" y="485" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">n = 21</text>
+<text x="615" y="539" fill="#526977" font-size="16" font-weight="400" text-anchor="middle">No scenario pair with Holm p ≤ 0.10</text>
+<text x="615" y="606" fill="#182d38" font-size="16" font-weight="700" text-anchor="middle">PM vs AM    OR 3.58    p 0.035</text>
+<text x="1008" y="128" fill="#182d38" font-size="21" font-weight="700" text-anchor="middle">Thermal preference</text>
+<text x="1008" y="160" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">−3 much cooler   /   +3 much warmer</text>
+<line x1="853.00" y1="431.00" x2="1161.00" y2="431.00" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="843" y="436.0" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">-3</text>
+<line x1="853.00" y1="392.33" x2="1161.00" y2="392.33" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="843" y="397.3333333333333" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">-2</text>
+<line x1="853.00" y1="353.67" x2="1161.00" y2="353.67" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="843" y="358.6666666666667" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">-1</text>
+<line x1="853.00" y1="315.00" x2="1161.00" y2="315.00" stroke="#526977" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="843" y="320.0" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">0</text>
+<line x1="853.00" y1="276.33" x2="1161.00" y2="276.33" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="843" y="281.33333333333337" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">1</text>
+<line x1="853.00" y1="237.67" x2="1161.00" y2="237.67" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="843" y="242.66666666666666" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">2</text>
+<line x1="853.00" y1="199.00" x2="1161.00" y2="199.00" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="843" y="204.0" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">3</text>
+<line x1="891.00" y1="392.33" x2="891.00" y2="276.33" stroke="#182d38" stroke-width="2" stroke-dasharray="none"/>
+<line x1="882.00" y1="392.33" x2="900.00" y2="392.33" stroke="#182d38" stroke-width="2" stroke-dasharray="none"/>
+<line x1="882.00" y1="276.33" x2="900.00" y2="276.33" stroke="#182d38" stroke-width="2" stroke-dasharray="none"/>
+<rect x="874" y="315.0" width="34" height="38.666666666666686" fill="#182d38"/>
+<line x1="871.00" y1="353.67" x2="911.00" y2="353.67" stroke="#e91858" stroke-width="4" stroke-dasharray="none"/>
+<text x="891" y="460" fill="#182d38" font-size="16" font-weight="700" text-anchor="middle">T1</text>
+<text x="891" y="485" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">n = 22</text>
+<line x1="968.00" y1="392.33" x2="968.00" y2="237.67" stroke="#176a91" stroke-width="2" stroke-dasharray="none"/>
+<line x1="959.00" y1="392.33" x2="977.00" y2="392.33" stroke="#176a91" stroke-width="2" stroke-dasharray="none"/>
+<line x1="959.00" y1="237.67" x2="977.00" y2="237.67" stroke="#176a91" stroke-width="2" stroke-dasharray="none"/>
+<rect x="951" y="315.0" width="34" height="38.666666666666686" fill="#176a91"/>
+<line x1="948.00" y1="315.00" x2="988.00" y2="315.00" stroke="#e91858" stroke-width="4" stroke-dasharray="none"/>
+<text x="968" y="460" fill="#176a91" font-size="16" font-weight="700" text-anchor="middle">T2</text>
+<text x="968" y="485" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">n = 21</text>
+<line x1="1045.00" y1="431.00" x2="1045.00" y2="315.00" stroke="#a16a08" stroke-width="2" stroke-dasharray="none"/>
+<line x1="1036.00" y1="431.00" x2="1054.00" y2="431.00" stroke="#a16a08" stroke-width="2" stroke-dasharray="none"/>
+<line x1="1036.00" y1="315.00" x2="1054.00" y2="315.00" stroke="#a16a08" stroke-width="2" stroke-dasharray="none"/>
+<rect x="1028" y="353.6666666666667" width="34" height="1" fill="#a16a08"/>
+<line x1="1025.00" y1="353.67" x2="1065.00" y2="353.67" stroke="#e91858" stroke-width="4" stroke-dasharray="none"/>
+<text x="1045" y="460" fill="#a16a08" font-size="16" font-weight="700" text-anchor="middle">T3</text>
+<text x="1045" y="485" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">n = 19</text>
+<line x1="1122.00" y1="431.00" x2="1122.00" y2="276.33" stroke="#e91858" stroke-width="2" stroke-dasharray="none"/>
+<line x1="1113.00" y1="431.00" x2="1131.00" y2="431.00" stroke="#e91858" stroke-width="2" stroke-dasharray="none"/>
+<line x1="1113.00" y1="276.33" x2="1131.00" y2="276.33" stroke="#e91858" stroke-width="2" stroke-dasharray="none"/>
+<rect x="1105" y="353.6666666666667" width="34" height="38.66666666666663" fill="#e91858"/>
+<line x1="1102.00" y1="353.67" x2="1142.00" y2="353.67" stroke="#182d38" stroke-width="4" stroke-dasharray="none"/>
+<text x="1122" y="460" fill="#e91858" font-size="16" font-weight="700" text-anchor="middle">T4</text>
+<text x="1122" y="485" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">n = 21</text>
+<text x="1008" y="531" fill="#176a91" font-size="16" font-weight="700" text-anchor="middle">T2 − T1    OR 7.818    p 0.058</text>
+<text x="1008" y="563" fill="#176a91" font-size="16" font-weight="700" text-anchor="middle">T4 − T2    OR 0.077    p 0.025</text>
+<text x="1008" y="606" fill="#182d38" font-size="16" font-weight="700" text-anchor="middle">PM vs AM    OR 0.34    p 0.041</text>
+<text x="30" y="657" fill="#526977" font-size="17" font-weight="400" text-anchor="start">Odds ratios refer to higher categories. Holm adjustment covers 18 scenario tests and three separate period tests.</text>
+</g></svg>

@@ -22,18 +22,18 @@ colors=dict(zip(ar.SCENARIOS,("#22181C","#168282","#a56800","#d00038")))
 def design(sc,period,start,order=1):
     return np.r_[1,[item==(sc,period,start) for item in cells[1:]],[order==j for j in (2,3,4)]]
 
-def paired_response(key):
+def paired_response(key, width=30, minimum=10):
     rows=frames[ar.KEY+["order","visit","session","time-elapsed",key]].copy()
-    rows["start"]=(rows["time-elapsed"]//30).astype(int)*30
+    rows["start"]=(rows["time-elapsed"]//width).astype(int)*width
     groups=rows.groupby(ar.KEY+["order","visit","session","start"],as_index=False)[key]
     d=groups.agg(["median","count"])
-    d=d.loc[d["count"].ge(10)].rename(columns={"median":key})
+    d=d.loc[d["count"].ge(minimum)].rename(columns={"median":key})
     d["unix"]=d.start*60
     d=d.sort_values(ar.KEY+["start"]).reset_index(drop=True)
     x=np.asarray([design(s,p,b,o) for s,p,b,o in zip(d.scenario,d.cluster,d.start,d.order)])
     assert np.linalg.matrix_rank(x)==x.shape[1]
     beta,cov,diag=ar.trajectory(d,x,ar.transform(key,d[key].to_numpy()))
-    diag["30-minute AR correlation"]=diag["One-minute AR correlation"]**30
+    diag[f"{width}-minute AR correlation"]=diag["One-minute AR correlation"]**width
     return beta,cov,diag,d
 
 def contrasts(key,beta,cov):

@@ -1,0 +1,859 @@
+Family,Outcome,Comparison,Contrast,Scale,Time,Bin,Start,n,Estimate,95% low,95% high,Paired g,g 95% low,g 95% high
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T1,Difference,Morning,15–29,15,8,0.4282667162,0.003129146449,0.8534042861,0.7480216611,0.004423834163,1.638172104
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T2,Difference,Morning,15–29,15,11,0.1238317495,-0.1117201442,0.3593836433,0.3258917034,-0.2653531495,0.9553923908
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T3,Difference,Morning,15–29,15,11,0.4550569759,0.1876909658,0.7224229861,1.055085068,0.3566196886,1.897359182
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T4,Difference,Morning,15–29,15,10,0.495162632,0.02139529026,0.9689299737,0.6832698575,0.0249842896,1.439088353
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T1,Difference,Afternoon,15–29,15,11,0.07799800045,-0.2565075746,0.4125035755,0.1445466412,-0.4419847696,0.7476597274
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T2,Difference,Afternoon,15–29,15,11,0.1077150018,-0.3347560005,0.5501860041,0.1509104363,-0.4355983981,0.7547403132
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T3,Difference,Afternoon,15–29,15,11,0.2010073223,-0.1101603104,0.512174955,0.4004472891,-0.1957765645,1.044304975
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T4,Difference,Afternoon,15–29,15,11,0.3093216245,-0.0451717537,0.6638150028,0.5409162778,-0.06901491048,1.217053346
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Morning,15–29,15,8,-0.3569532331,-0.9501276856,0.2362212193,-0.4468463537,-1.227308838,0.2518684403
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Afternoon,15–29,15,11,0.02971700136,-0.4236376761,0.4830716789,0.04063448678,-0.5483060616,0.634210336
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Available times averaged,15–29,15,11,-0.108687103,-0.4738255829,0.256451377,-0.1845220646,-0.7923919776,0.4021010019
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Morning,15–29,15,8,0.006034651875,-0.3058686101,0.3179379139,0.01436685278,-0.6773921068,0.708611381
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Afternoon,15–29,15,11,0.1230093218,-0.2708110816,0.5168297252,0.1936277982,-0.3930931747,0.8026656868
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Available times averaged,15–29,15,11,0.04950765591,-0.1682911651,0.267306477,0.1409109474,-0.4456397295,0.7436214062
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Morning,15–29,15,7,0.1498933543,-0.8260971598,1.125883868,0.1233784343,-0.6086152046,0.8812840244
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Afternoon,15–29,15,11,0.2313236241,-0.2359775829,0.6986248311,0.3068675603,-0.283379204,0.9330261704
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Available times averaged,15–29,15,11,0.2461619343,-0.1379149538,0.6302388225,0.3973110258,-0.1986699462,1.040524905
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Morning,15–29,15,11,0.3312252264,-0.08702408456,0.7494745373,0.4909260381,-0.1135104829,1.154818947
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Afternoon,15–29,15,11,0.09329232045,-0.2748144733,0.4613991142,0.1571085999,-0.4293918439,0.7616513474
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Available times averaged,15–29,15,11,0.2122587734,-0.1299306566,0.5544482034,0.3845271026,-0.2104937261,1.025152582
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Morning,15–29,15,10,0.3609691665,-0.1214102339,0.8433485669,0.4892049839,-0.1433048172,1.188628728
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Afternoon,15–29,15,11,0.2016066227,-0.2894160989,0.6926293444,0.2545253838,-0.3335688703,0.8721761984
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Available times averaged,15–29,15,11,0.2528184907,-0.07297578508,0.5786127664,0.4810533911,-0.1223765281,1.142625194
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Morning,15–29,15,10,0.0183590695,-0.5253767272,0.5620948662,0.02207355383,-0.5963989045,0.6433861658
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Afternoon,15–29,15,11,0.1083143023,-0.3957555514,0.6123841559,0.1332057516,-0.4534011101,0.7350794573
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Available times averaged,15–29,15,11,0.04788218818,-0.2050888627,0.3008532391,0.1173359408,-0.4694526863,0.7175570786
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T1,Difference,Morning,30–44,30,9,0.6883239761,0.108942109,1.267705843,0.8243504356,0.1065754723,1.681743736
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T2,Difference,Morning,30–44,30,11,0.008515384091,-0.4934097768,0.5104405449,0.0105170314,-0.579855322,0.6020885474
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T3,Difference,Morning,30–44,30,11,0.6962500886,0.2780464058,1.114453771,1.032060855,0.3385902798,1.865603946
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T4,Difference,Morning,30–44,30,10,0.711175534,0.07941791436,1.342933154,0.7359288669,0.06904312431,1.509099825
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T1,Difference,Afternoon,30–44,30,11,0.2008833273,-0.2419939393,0.6437605938,0.2811825731,-0.3078979151,0.9030396592
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T2,Difference,Afternoon,30–44,30,11,0.3242117273,-0.2174378354,0.86586129,0.3710549407,-0.223006425,1.009015323
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T3,Difference,Afternoon,30–44,30,11,0.2977228477,-0.1332530336,0.728698729,0.4282398652,-0.1702609616,1.077953006
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T4,Difference,Afternoon,30–44,30,11,0.5580314059,0.07345520919,1.042607603,0.7138787596,0.08018124262,1.43832368
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Morning,30–44,30,9,-0.7614223733,-1.592916362,0.07007161563,-0.6354046565,-1.423078287,0.04909693635
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Afternoon,30–44,30,11,0.1233284,-0.4215271259,0.6681839259,0.1403167875,-0.446237479,0.742961923
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Available times averaged,30–44,30,11,-0.2646348305,-0.7313553866,0.2020857257,-0.3514940441,-0.985700181,0.2412711297
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Morning,30–44,30,9,-0.08151300444,-0.6891436496,0.5261176407,-0.0930831572,-0.755177907,0.5552378496
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Afternoon,30–44,30,11,0.09683952045,-0.3158565088,0.5095355497,0.1454622281,-0.4410650616,0.7486774979
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Available times averaged,30–44,30,11,0.01885174659,-0.1067699797,0.1444734728,0.09302822443,-0.4942125846,0.690902948
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Morning,30–44,30,8,0.1510305369,-0.7931691604,1.095230234,0.118776424,-0.5672524336,0.8254470227
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Afternoon,30–44,30,11,0.3571480786,-0.2933157311,1.007611888,0.3403714112,-0.2517085316,0.9725041741
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Available times averaged,30–44,30,11,0.2475198336,-0.2444097763,0.7394494435,0.3119140488,-0.2785864284,0.9389463097
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Morning,30–44,30,11,0.6877347045,0.06569435113,1.309775058,0.6853781841,0.05607230547,1.401264288
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Afternoon,30–44,30,11,-0.02648887955,-0.5819688405,0.5289910814,-0.02956126998,-0.6223607347,0.5598668259
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Available times averaged,30–44,30,11,0.3306229125,-0.1580271343,0.8192729593,0.4194332912,-0.1783219489,1.067261926
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Morning,30–44,30,10,0.6939515925,-0.0590995134,1.447002698,0.6024406185,-0.04392503338,1.333265135
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Afternoon,30–44,30,11,0.2338196786,-0.4529417392,0.9205810965,0.2110586065,-0.3759284633,0.8224195091
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Available times averaged,30–44,30,11,0.4141645782,-0.1824848234,1.01081398,0.4303101984,-0.1683691237,1.080470263
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Morning,30–44,30,10,-0.0348318015,-0.7018065852,0.6321429822,-0.03414098459,-0.6563661171,0.5836903999
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Afternoon,30–44,30,11,0.2603085582,-0.424637551,0.9452546673,0.2355916747,-0.3519431632,0.8504156732
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Available times averaged,30–44,30,11,0.09920792659,-0.3613951025,0.5598109557,0.1335203552,-0.4530838031,0.7354277854
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T1,Difference,Morning,45–59,45,9,0.7514336683,-0.08140693268,1.584274269,0.6260552104,-0.0570291132,1.410578134
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T2,Difference,Morning,45–59,45,11,-0.1070434741,-0.6876859792,0.473599031,-0.1142823775,-0.7141964772,0.47255147
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T3,Difference,Morning,45–59,45,11,0.6194210118,0.04467563305,1.194166391,0.6680951837,0.04136501688,1.378901575
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T4,Difference,Morning,45–59,45,9,0.9505043672,0.09990118715,1.801107547,0.7753735606,0.06702551732,1.613647014
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T1,Difference,Afternoon,45–59,45,11,0.5042470823,0.04136532596,0.9671288386,0.6753069595,0.0475101426,1.388222725
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T2,Difference,Afternoon,45–59,45,11,0.4439882232,-0.08879757389,0.9767740203,0.5165908473,-0.09058457171,1.186668288
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T3,Difference,Afternoon,45–59,45,11,0.3937737268,-0.01707608798,0.8046235416,0.5941437543,-0.02234220563,1.284193789
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T4,Difference,Afternoon,45–59,45,11,0.5807476464,-0.02054906541,1.182044358,0.5987238041,-0.01835893394,1.290011983
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Morning,45–59,45,9,-0.9507238111,-1.915927604,0.0144799814,-0.6834696352,-1.487808421,0.008676723391
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Afternoon,45–59,45,11,-0.06025885909,-0.5899966806,0.4694789624,-0.07051602437,-0.6664168579,0.5173329389
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Available times averaged,45–59,45,11,-0.4361802439,-0.8359888676,-0.03637162013,-0.6763036467,-1.389512093,-0.04835849695
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Morning,45–59,45,9,-0.269523045,-1.159817148,0.6207710583,-0.2100614123,-0.888643092,0.4371032854
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Afternoon,45–59,45,11,-0.1104733555,-0.6173404307,0.3963937198,-0.1351112025,-0.7371897403,0.45147982
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Available times averaged,45–59,45,11,-0.1597322375,-0.4356273398,0.1161628648,-0.3589024971,-0.9945143716,0.2343399967
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Morning,45–59,45,7,0.7345050657,-0.3996586944,1.868668826,0.5202612764,-0.2325991106,1.390333737
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Afternoon,45–59,45,11,0.07650056409,-0.4628663291,0.6158674572,0.087924164,-0.4994384948,0.6853345806
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Available times averaged,45–59,45,11,0.2884144125,-0.2783324588,0.8551612838,0.3154682984,-0.2752156697,0.9431214684
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Morning,45–59,45,11,0.7264644859,-0.006677712997,1.459606685,0.6142625892,-0.004882593183,1.3097988
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Afternoon,45–59,45,11,-0.05021449636,-0.5958955232,0.4954665305,-0.05704507469,-0.6518561862,0.5312556458
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Available times averaged,45–59,45,11,0.3381249948,-0.1781675765,0.854417566,0.4059843525,-0.190675316,1.050987107
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Morning,45–59,45,9,1.137063407,0.2561037737,2.01802304,0.89559683,0.1631991269,1.781987114
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Afternoon,45–59,45,11,0.1367594232,-0.6746578719,0.9481767182,0.1044818601,-0.4825195672,0.7034343493
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Available times averaged,45–59,45,11,0.4372340127,-0.3743547746,1.2488228,0.333968723,-0.2577339737,0.9649282426
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Morning,45–59,45,9,0.2599055222,-0.5769418371,1.096752882,0.2155029057,-0.4317414505,0.8949998964
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Afternoon,45–59,45,11,0.1869739195,-0.5529021999,0.9268500389,0.1566570405,-0.4298435623,0.7611473618
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Available times averaged,45–59,45,11,0.1698579425,-0.4222686575,0.7619845425,0.1778276067,-0.4087415927,0.7848588011
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T1,Difference,Morning,60–74,60,9,0.623791945,-0.3303623586,1.577946249,0.4536333991,-0.2077349245,1.185758638
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T2,Difference,Morning,60–74,60,11,-0.05528739818,-0.7055483108,0.5949735144,-0.05270676959,-0.6471814829,0.5357535169
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T3,Difference,Morning,60–74,60,11,0.5282868786,-0.0887148167,1.145288574,0.530776104,-0.07798766497,1.204364021
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T4,Difference,Morning,60–74,60,10,1.223784109,0.2416983753,2.205869842,0.8146384921,0.1337599769,1.615206803
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T1,Difference,Afternoon,60–74,60,11,0.6295567414,0.1857168138,1.073396669,0.8792986491,0.2168189311,1.657581153
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T2,Difference,Afternoon,60–74,60,11,0.5557746027,0.1135705169,0.9979786885,0.7791190829,0.1347187495,1.52397769
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T3,Difference,Afternoon,60–74,60,11,0.4804040595,0.01794213617,0.9428659829,0.6439595426,0.02071320349,1.347814895
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T4,Difference,Afternoon,60–74,60,11,0.5980518641,-0.07743709799,1.273540826,0.5488434521,-0.06201876806,1.226996214
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Morning,60–74,60,9,-0.7346570667,-1.809979211,0.3406650773,-0.474056324,-1.211796243,0.1894213871
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Afternoon,60–74,60,11,-0.07378213864,-0.5215420751,0.3739777978,-0.1021489491,-0.7008778921,0.4848974239
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Available times averaged,60–74,60,11,-0.3235038825,-0.8488069355,0.2017991705,-0.3817661937,-1.021840251,0.2130536104
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Morning,60–74,60,9,-0.1984963467,-1.070946551,0.6739538579,-0.1578685945,-0.8283401559,0.4891263682
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Afternoon,60–74,60,11,-0.1491526818,-0.675780957,0.3774755934,-0.1755718111,-0.7823242008,0.4109827068
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Available times averaged,60–74,60,11,-0.1530051509,-0.5331727768,0.2271624749,-0.2494932593,-0.8663797106,0.3384407984
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Morning,60–74,60,8,0.8052285819,-0.5816643285,2.192121492,0.4311273655,-0.266028935,1.206892585
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Afternoon,60–74,60,11,-0.03150487727,-0.6020235131,0.5390137585,-0.03423228213,-0.6273536442,0.5549846524
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Available times averaged,60–74,60,11,0.2823367175,-0.4172461259,0.9819195609,0.2501820268,-0.3377734668,0.8671725416
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Morning,60–74,60,11,0.5835742768,-0.2538999401,1.421048494,0.4319690097,-0.1668542082,1.082488231
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Afternoon,60–74,60,11,-0.07537054318,-0.4941143456,0.3433732592,-0.1115786618,-0.7112238468,0.4752979953
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Available times averaged,60–74,60,11,0.2541018668,-0.2208722278,0.7290759615,0.3316391763,-0.2599293991,0.9621755121
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Morning,60–74,60,10,1.255286267,0.1966773907,2.313895142,0.7752053586,0.1015020111,1.561836236
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Afternoon,60–74,60,11,0.04227726136,-0.6920181595,0.7765726823,0.03569142786,-0.5534611892,0.6289150211
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Available times averaged,60–74,60,11,0.5249884759,-0.3681015275,1.418078479,0.3644034145,-0.2292042429,1.001071818
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Morning,60–74,60,10,0.607810657,-0.3245536656,1.54017498,0.4261791348,-0.2001842726,1.110086669
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Afternoon,60–74,60,11,0.1176478045,-0.6432158877,0.8785114968,0.09585281293,-0.4913245908,0.6939887166
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Available times averaged,60–74,60,11,0.2906318952,-0.4374658814,1.018729672,0.2474465852,-0.340424696,0.8640248562
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T1,Difference,Morning,75–89,75,9,0.4875036844,-0.6495517184,1.624559087,0.2974953279,-0.3523195147,0.9923659963
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T2,Difference,Morning,75–89,75,11,-0.07080001227,-0.7079143966,0.5663143721,-0.06888803839,-0.6646535446,0.5190120148
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T3,Difference,Morning,75–89,75,10,0.48115549,-0.1518041963,1.114115176,0.4969571172,-0.1363886625,1.198388776
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T4,Difference,Morning,75–89,75,10,1.305990497,0.2122532209,2.399727773,0.7806143357,0.1059460546,1.569132275
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T1,Difference,Afternoon,75–89,75,11,0.6039441541,0.04447541321,1.163412895,0.669189089,0.04229788275,1.380314486
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T2,Difference,Afternoon,75–89,75,11,0.6730969823,0.2255488375,1.120645127,0.9323216685,0.2595276785,1.729232533
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T3,Difference,Afternoon,75–89,75,11,0.4390948077,-0.08173321606,0.9599228315,0.5226270131,-0.08521786696,1.194190285
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T4,Difference,Afternoon,75–89,75,11,0.5442275918,-0.1742698758,1.262725059,0.4695514762,-0.1327391353,1.128460178
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Morning,75–89,75,9,-0.6054892306,-1.755079832,0.5441013706,-0.3654660943,-1.075296232,0.2883505658
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Afternoon,75–89,75,11,0.06915282818,-0.5960753516,0.7343810079,0.06444173193,-0.5236027626,0.6598427267
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Available times averaged,75–89,75,11,-0.1802243377,-0.8774634658,0.5170147903,-0.160235811,-0.7651437471,0.426265478
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Morning,75–89,75,8,-0.2253952656,-1.386082411,0.9352918797,-0.1441979052,-0.8547084552,0.5411996983
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Afternoon,75–89,75,11,-0.1648493464,-0.7690755163,0.4393768236,-0.1691280314,-0.775094597,0.4173942109
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Available times averaged,75–89,75,11,-0.107280288,-0.6160269663,0.4014663904,-0.1307212643,-0.7323299576,0.4559081727
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Morning,75–89,75,8,1.079181904,-0.5972571311,2.755620939,0.4780091679,-0.2240475788,1.268108475
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Afternoon,75–89,75,11,-0.05971656227,-0.812831759,0.6933986344,-0.04915427368,-0.6433587931,0.5394417978
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Available times averaged,75–89,75,11,0.3620313893,-0.5418396374,1.265902416,0.2482948188,-0.3396023127,0.8650006238
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Morning,75–89,75,10,0.5259872085,-0.3562558458,1.408230263,0.389759271,-0.2335982763,1.065372683
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Afternoon,75–89,75,11,-0.2340021745,-0.7838619866,0.3158576375,-0.2638127674,-0.8828990821,0.3245989009
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Available times averaged,75–89,75,11,0.1585969552,-0.3442663398,0.6614602502,0.1955117236,-0.3912330385,0.8047951653
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Morning,75–89,75,10,1.319691348,0.05381796188,2.585564733,0.6815404235,0.02352644799,1.436802955
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Afternoon,75–89,75,11,-0.1288693905,-0.8927081013,0.6349693204,-0.1045865906,-0.7035491637,0.4824128647
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Available times averaged,75–89,75,11,0.4764049136,-0.5004495007,1.453259328,0.3023251552,-0.2877001023,0.927705367
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Morning,75–89,75,9,0.8856441744,-0.4672648953,2.238553244,0.4542286625,-0.2071992805,1.186515201
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Afternoon,75–89,75,11,0.1051327841,-0.7600377486,0.9703033168,0.07532937115,-0.512374162,0.6716361636
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Available times averaged,75–89,75,11,0.3291457109,-0.6221066355,1.280398057,0.2144965715,-0.3725551099,0.8263291592
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T1,Difference,Morning,90–104,90,9,0.31873265,-0.7975764782,1.435041778,0.1981189195,-0.4489115962,0.8747378708
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T2,Difference,Morning,90–104,90,11,-0.01498919864,-0.7483708042,0.7183924069,-0.01266999075,-0.6043735371,0.577588889
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T3,Difference,Morning,90–104,90,10,0.4040728435,-0.2155814938,1.023727181,0.4263042767,-0.2000701618,1.110241169
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T4,Difference,Morning,90–104,90,10,1.274216268,0.1348054593,2.413627077,0.7310925024,0.06502285092,1.502636098
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T1,Difference,Afternoon,90–104,90,11,0.4717944623,-0.2494524489,1.193041373,0.4055055181,-0.1911161094,1.050408825
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T2,Difference,Afternoon,90–104,90,11,0.5813756523,0.147385602,1.015365703,0.8304336951,0.1770112103,1.592111958
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T3,Difference,Afternoon,90–104,90,11,0.4154845986,-0.1612560715,0.9922252688,0.4465830626,-0.153541521,1.100307322
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T4,Difference,Afternoon,90–104,90,11,0.4951899782,-0.1824566743,1.172836631,0.4529981674,-0.1477166343,1.108152422
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Morning,90–104,90,9,-0.3564174506,-1.5219916,0.8091566987,-0.2121792578,-0.8911156169,0.4350150697
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Afternoon,90–104,90,11,0.10958119,-0.6523255228,0.8714879028,0.08915836754,-0.4981739674,0.6866801549
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Available times averaged,90–104,90,11,-0.05289208795,-0.7598385957,0.6540544198,-0.04638013983,-0.6403769641,0.5423251767
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Morning,90–104,90,8,-0.1005400006,-0.9660870769,0.7650070756,-0.08625365877,-0.7884782718,0.601013317
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Afternoon,90–104,90,11,-0.05630986364,-0.8232482855,0.7106285582,-0.04551472005,-0.6394473433,0.5432252534
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Available times averaged,90–104,90,11,0.03975392068,-0.5141781744,0.5936860158,0.04448886575,-0.5442925448,0.6383457506
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Morning,90–104,90,8,1.135180786,-0.7390907953,3.009452367,0.4497403441,-0.2492707703,1.231079677
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Afternoon,90–104,90,11,0.02339551591,-0.8944406626,0.9412316944,0.0158013921,-0.5742955087,0.607700058
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Available times averaged,90–104,90,11,0.4741756259,-0.5684882426,1.516839494,0.2819179947,-0.3071929582,0.9038948597
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Morning,90–104,90,10,0.309788189,-0.4438684375,1.063444815,0.2687205337,-0.3477129798,0.9204508885
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Afternoon,90–104,90,11,-0.1658910536,-0.8250293223,0.493247215,-0.1560178663,-0.760434111,0.4304830831
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Available times averaged,90–104,90,11,0.09618532136,-0.2906240466,0.4829946893,0.1541486454,-0.4323541343,0.7583491453
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Morning,90–104,90,10,1.237283335,0.02375880464,2.450807864,0.6665459952,0.01085710242,1.417026269
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Afternoon,90–104,90,11,-0.08618567409,-0.8035014705,0.6311301223,-0.07448221503,-0.6707169243,0.513246305
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Available times averaged,90–104,90,11,0.4688422423,-0.419300238,1.356984723,0.3272442218,-0.2640758895,0.9569875413
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Morning,90–104,90,9,1.047423931,-0.3647766187,2.459624481,0.5146476445,-0.1534057212,1.26403304
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Afternoon,90–104,90,11,0.07970537955,-0.8686176728,1.028028432,0.05210257916,-0.5363804753,0.6465310044
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Available times averaged,90–104,90,11,0.3905577227,-0.6309183784,1.412033824,0.2370199572,-0.3505529528,0.8520525256
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T1,Difference,Morning,105–119,105,9,0.4506972556,-0.5798894548,1.481283966,0.3034479788,-0.3466511837,0.9995493497
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T2,Difference,Morning,105–119,105,10,-0.2579625825,-1.064700423,0.5487752583,-0.209042123,-0.8511421862,0.405817012
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T3,Difference,Morning,105–119,105,10,0.531348185,-0.0289129476,1.091609318,0.6200093318,-0.02880978591,1.356090823
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T4,Difference,Morning,105–119,105,10,1.221054038,0.08268731177,2.359420764,0.7012327819,0.04008496575,1.462878854
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T1,Difference,Afternoon,105–119,105,10,0.6551034955,-0.106797098,1.417004089,0.5621097579,-0.07892469967,1.281249433
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T2,Difference,Afternoon,105–119,105,11,0.4873309409,-0.005484921718,0.9801468035,0.6130094975,-0.005967215645,1.308200438
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T3,Difference,Afternoon,105–119,105,11,0.3801838309,-0.2489266689,1.009294331,0.3746231443,-0.2196870768,1.013283114
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T4,Difference,Afternoon,105–119,105,11,0.4554451927,-0.1867004121,1.097590798,0.4396737157,-0.1598280863,1.091873536
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Morning,105–119,105,9,-0.6886890394,-1.663275204,0.285897125,-0.4903281227,-1.232659385,0.1749233453
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Afternoon,105–119,105,10,-0.2111392995,-1.073914271,0.6516356718,-0.1599856603,-0.7952519313,0.4545409344
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Available times averaged,105–119,105,11,-0.3989664045,-1.055486642,0.257553833,-0.3767177683,-1.015790525,0.2177403083
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Morning,105–119,105,8,-0.09357850437,-0.9862400894,0.7990830807,-0.07784282536,-0.779002698,0.6098239972
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Afternoon,105–119,105,10,-0.1381675845,-0.994304438,0.717969269,-0.1055048666,-0.7343329497,0.5097045071
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Available times averaged,105–119,105,11,0.02961154864,-0.5317047843,0.5909278816,0.03270252883,-0.5565826764,0.6257175696
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Morning,105–119,105,8,0.8678046238,-0.8527902611,2.588399509,0.374517977,-0.3177575207,1.134297439
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Afternoon,105–119,105,10,-0.449525531,-1.060260744,0.1612096823,-0.4811837157,-1.178552469,0.150479205
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Available times averaged,105–119,105,11,0.3693268545,-0.7730522078,1.511705917,0.2004142271,-0.3863980996,0.8103429394
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Morning,105–119,105,9,0.6751513067,-0.2194377239,1.569740337,0.5236744886,-0.1454641231,1.275736017
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Afternoon,105–119,105,11,-0.10714711,-0.7714638183,0.5571695983,-0.09998461571,-0.698508007,0.4871051972
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Available times averaged,105–119,105,11,0.2661708886,-0.08351779401,0.6158595713,0.4718531658,-0.1306625417,1.131291239
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Morning,105–119,105,9,1.492424467,0.1732585529,2.811590382,0.7850129345,0.07485147709,1.626994732
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Afternoon,105–119,105,11,-0.03188574818,-0.7840402467,0.7202687504,-0.02627952132,-0.6188577148,0.5633017391
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Available times averaged,105–119,105,11,0.5926008784,-0.31071836,1.495920117,0.4066763592,-0.1900384035,1.051822976
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Morning,105–119,105,9,0.8880781711,-0.2904596557,2.066615998,0.5228673725,-0.1461732179,1.274688357
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Afternoon,105–119,105,11,0.07526136182,-0.9717072403,1.122229964,0.04456216788,-0.544216269,0.6384244515
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Available times averaged,105–119,105,11,0.3118962357,-0.6423247712,1.266117243,0.2026231468,-0.3842222894,0.8128455584
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T1,Difference,Morning,120–134,120,8,0.7865200575,-0.3507944806,1.923834596,0.5135214017,-0.1927411891,1.315117953
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T2,Difference,Morning,120–134,120,11,-0.396950135,-1.165401261,0.3715009913,-0.3202193696,-0.9487097372,0.2707160518
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T3,Difference,Morning,120–134,120,10,0.507030052,-0.04760555012,1.061665654,0.5976342479,-0.04807388953,1.32703804
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T4,Difference,Morning,120–134,120,10,1.29537001,0.2652661845,2.325473836,0.8220956643,0.1398241897,1.625345895
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T1,Difference,Afternoon,120–134,120,10,0.6903615125,-0.04856121221,1.429284237,0.6107831792,-0.03673775238,1.344091545
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T2,Difference,Afternoon,120–134,120,10,0.6168682035,0.1189320579,1.114804349,0.8098941305,0.1298959406,1.608763716
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T3,Difference,Afternoon,120–134,120,11,0.1476674986,-0.6947070024,0.9900419997,0.1086694833,-0.4782561464,0.7080284078
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T4,Difference,Afternoon,120–134,120,11,0.3716215582,-0.2847081349,1.027951251,0.3509996981,-0.2417342187,0.9851127364
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Morning,120–134,120,8,-0.9845581881,-2.200965489,0.2318491125,-0.6010238509,-1.433196498,0.1173139426
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Afternoon,120–134,120,9,0.04097615111,-0.4915307336,0.5734830359,0.05339367442,-0.5966057304,0.711279592
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Available times averaged,120–134,120,10,-0.4426466862,-1.074317888,0.189024515,-0.4581162106,-1.149704725,0.1712152527
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Morning,120–134,120,7,-0.5328502121,-1.517058727,0.4513583026,-0.4349311348,-1.273838093,0.307874098
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Afternoon,120–134,120,10,-0.39626571,-1.268438164,0.475906744,-0.2970254392,-0.9538238616,0.3205896681
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Available times averaged,120–134,120,10,-0.3375072615,-0.9121226142,0.2371080912,-0.3839860221,-1.058330821,0.2389329378
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Morning,120–134,120,7,0.3027378443,-1.160747738,1.766223427,0.1661807592,-0.5646103411,0.9320174621
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Afternoon,120–134,120,10,-0.561530292,-1.257231818,0.1341712343,-0.5276667794,-1.237261563,0.1091573344
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Available times averaged,120–134,120,10,-0.1632310402,-0.8826759708,0.5562138903,-0.148325121,-0.7821114403,0.4662533889
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Morning,120–134,120,10,0.8089536055,-0.0570746529,1.674981864,0.610662247,-0.03684181146,1.343934446
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Afternoon,120–134,120,10,-0.506586184,-1.434468223,0.4212958547,-0.3569193495,-1.025487095,0.2640845166
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Available times averaged,120–134,120,11,0.2459084989,-0.2689772979,0.7607942956,0.2960673541,-0.2936634388,0.9203876275
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Morning,120–134,120,10,1.683335411,0.6697811877,2.696889633,1.085758384,0.3476427818,1.992207209
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Afternoon,120–134,120,10,-0.2889515905,-1.095950291,0.5180471097,-0.2340786336,-0.8800435985,0.3812872294
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Available times averaged,120–134,120,11,0.6765651086,-0.2269567,1.580086917,0.4641932841,-0.1375789578,1.121876554
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Morning,120–134,120,9,0.90368062,-0.1265218254,1.933883065,0.6086621077,-0.07184771172,1.387404434
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Afternoon,120–134,120,11,0.2239540595,-0.8839001822,1.331808301,0.1253153323,-0.4613707586,0.7263554675
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Available times averaged,120–134,120,11,0.3815907668,-0.4947814776,1.257963011,0.2699212888,-0.3187144593,0.8899692537
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T1,Difference,Morning,135–149,135,8,0.6851296925,-0.534861698,1.905121083,0.4170089348,-0.2788218045,1.188650073
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T2,Difference,Morning,135–149,135,11,-0.524366325,-1.392920701,0.3441880512,-0.3742533326,-1.012840586,0.2200309202
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T3,Difference,Morning,135–149,135,10,0.4883906695,-0.1164309043,1.093212243,0.5278974985,-0.1089537423,1.237554861
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T4,Difference,Morning,135–149,135,10,1.177228216,0.1530731813,2.20138325,0.7514575948,0.08191653648,1.52989865
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T1,Difference,Afternoon,135–149,135,11,0.5803329805,-0.1581410382,1.318806999,0.4871580996,-0.1168911384,1.150161323
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T2,Difference,Afternoon,135–149,135,11,0.3344359536,-0.2571888723,0.9260607796,0.3504245031,-0.2422731384,0.9844293275
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T3,Difference,Afternoon,135–149,135,11,0.1664744932,-0.5857569353,0.9187059217,0.1371905264,-0.4493846708,0.7394941559
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T4,Difference,Afternoon,135–149,135,10,0.1113191285,-0.3199799378,0.5426181948,0.1687332996,-0.4457876389,0.8051462691
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Morning,135–149,135,8,-0.9765454506,-2.14763286,0.1945419583,-0.6192021933,-1.458111315,0.1019345849
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Afternoon,135–149,135,11,-0.2458970268,-1.030843458,0.5390494044,-0.1941963908,-0.8033082494,0.3925316347
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Available times averaged,135–149,135,11,-0.468619612,-1.165734258,0.2284950339,-0.4167198123,-1.063973217,0.1808101798
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Morning,135–149,135,7,-0.4844267164,-1.384274927,0.4154214942,-0.4324752937,-1.270539161,0.3100811011
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Afternoon,135–149,135,11,-0.4138584873,-1.227962019,0.4002450442,-0.3151375273,-0.9427327183,0.2755291974
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Available times averaged,135–149,135,11,-0.4244971827,-1.045976442,0.1969820769,-0.4234245828,-1.072103979,0.17466582
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Morning,135–149,135,7,0.4024554586,-0.8975452201,1.702456137,0.248700533,-0.4823165266,1.032743019
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Afternoon,135–149,135,10,-0.4553683985,-1.168433214,0.2576964168,-0.4174874265,-1.099370159,0.2081214999
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Available times averaged,135–149,135,10,-0.06124058125,-0.7156764936,0.5931953311,-0.06117608778,-0.6856592303,0.5554278925
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Morning,135–149,135,10,0.89240819,-0.06262983032,1.84744621,0.6108750754,-0.03665868055,1.344210927
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Afternoon,135–149,135,11,-0.1679614605,-1.134700658,0.7987777372,-0.1077031016,-0.7069676438,0.4792394641
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Available times averaged,135–149,135,11,0.3516824968,-0.1267332565,0.8300982501,0.4556938612,-0.1452723834,1.111453196
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Morning,135–149,135,10,1.705956272,0.7260686771,2.685843867,1.13815433,0.3875852216,2.066808883
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Afternoon,135–149,135,10,-0.1438067805,-0.9824507453,0.6948371843,-0.112101457,-0.7416445763,0.5029652503
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Available times averaged,135–149,135,11,0.9032119168,-0.1959468478,2.002370681,0.5093978732,-0.09699228952,1.17772021
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Morning,135–149,135,9,0.8319710233,-0.1074084659,1.771350513,0.6145411949,-0.06682973572,1.395225601
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Afternoon,135–149,135,10,-0.219084136,-0.8472105098,0.4090422378,-0.2280202523,-0.8730266834,0.3872024145
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Available times averaged,135–149,135,11,0.2258473536,-0.4836462474,0.9353409547,0.197330592,-0.3894382838,0.8068523772
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T1,Difference,Morning,150–164,150,9,0.4953308811,-0.7223353629,1.712997125,0.282261088,-0.3668852952,0.9740522628
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T2,Difference,Morning,150–164,150,11,-0.4958146618,-1.467578803,0.4759494791,-0.3162906777,-0.9440881711,0.2744363103
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T3,Difference,Morning,150–164,150,10,0.4139845535,-0.1511012858,0.9790703928,0.4789379296,-0.1524912039,1.175735471
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T4,Difference,Morning,150–164,150,10,1.21238354,0.3436800539,2.081087026,0.9123846852,0.2123817572,1.749213067
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T1,Difference,Afternoon,150–164,150,11,0.5626427191,-0.2259814328,1.351266871,0.4422731001,-0.1574614243,1.095044516
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T2,Difference,Afternoon,150–164,150,11,0.349076465,-0.2616226994,0.9597756294,0.354340782,-0.2386058344,0.9890847473
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T3,Difference,Afternoon,150–164,150,11,0.07040302273,-0.6876886899,0.8284947353,0.05757016213,-0.5307117114,0.6524224701
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T4,Difference,Afternoon,150–164,150,10,0.067538394,-0.3948474063,0.5299241943,0.09548953102,-0.5199683989,0.7232659485
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Morning,150–164,150,9,-0.9194780644,-2.012118778,0.1731626493,-0.5839126274,-1.354613597,0.09307561194
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Afternoon,150–164,150,11,-0.2135662541,-1.010033305,0.5829007966,-0.1662236108,-0.7718411127,0.4202887744
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Available times averaged,150–164,150,11,-0.4705872807,-1.120747003,0.1795724416,-0.4486916826,-1.102884427,0.1516256336
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Morning,150–164,150,8,-0.2655153919,-1.485425559,0.9543947749,-0.1616185432,-0.8749455557,0.5235143933
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Afternoon,150–164,150,11,-0.4922396964,-1.376523866,0.3920444733,-0.3450743507,-0.9780783413,0.2472907105
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Available times averaged,150–164,150,11,-0.3340103202,-0.9150214287,0.2470007882,-0.3563718123,-0.9915012773,0.2367057599
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Morning,150–164,150,8,0.9605883188,-0.5563062094,2.477482847,0.4702309959,-0.2309606177,1.257884946
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Afternoon,150–164,150,10,-0.4183131215,-1.153364308,0.3167380649,-0.3720432455,-1.043804237,0.2500018815
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Available times averaged,150–164,150,11,0.3589581602,-0.6430240999,1.36094042,0.222081148,-0.3651271219,0.8349700439
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Morning,150–164,150,10,0.8272262805,-0.2707694782,1.925222039,0.4925305578,-0.1403357676,1.192813047
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Afternoon,150–164,150,11,-0.2786734423,-1.316382707,0.7590358225,-0.1664745247,-0.7721220565,0.4200385968
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Available times averaged,150–164,150,11,0.2604863248,-0.1636745429,0.6846471924,0.3806994288,-0.2140433087,1.02056115
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Morning,150–164,150,10,1.723802664,0.8298429256,2.617762402,1.260605238,0.4794446094,2.242969462
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Afternoon,150–164,150,10,-0.1156305615,-0.8869669308,0.6557058078,-0.09800276864,-0.7260392446,0.5173891595
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Available times averaged,150–164,150,11,0.8989789127,-0.07826463501,1.87622246,0.5702622045,-0.04319529129,1.253960564
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Morning,150–164,150,9,0.881126065,0.08970924094,1.672542889,0.7725322946,0.06471476811,1.609717911
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Afternoon,150–164,150,10,-0.130580013,-0.8379962653,0.5768362393,-0.1206733013,-0.7511721061,0.4942328864
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Available times averaged,150–164,150,11,0.2712449327,-0.316303354,0.8587932194,0.2861844057,-0.3031067064,0.9088600896
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T1,Difference,Morning,165–179,165,6,0.6085891242,-1.515667051,2.732845299,0.2527780168,-0.533576776,1.107265234
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T2,Difference,Morning,165–179,165,9,-0.8382901272,-1.747054159,0.07047390418,-0.6400694442,-1.429326317,0.04514790645
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T3,Difference,Morning,165–179,165,10,0.4217623155,-0.07403309943,0.9175577304,0.5561280318,-0.08415221598,1.273580969
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T4,Difference,Morning,165–179,165,10,1.235373904,0.2820470677,2.18870074,0.8471613311,0.1601258211,1.659531068
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T1,Difference,Afternoon,165–179,165,11,0.4718406286,-0.3966249307,1.340306188,0.3367988727,-0.2550690201,0.9682751637
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T2,Difference,Afternoon,165–179,165,11,0.294258805,-0.4688241993,1.057341809,0.2390482572,-0.3485798805,0.8543783272
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T3,Difference,Afternoon,165–179,165,11,-0.1309428273,-0.9992359921,0.7373503376,-0.09348527872,-0.69140206,0.4937450761
+Physiology,Wrist skin temperature (°C),Change from first 15 minutes,T4,Difference,Afternoon,165–179,165,11,0.1628156568,-0.4421452727,0.7677765864,0.1668386757,-0.4196755532,0.7725298321
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Morning,165–179,165,4,-1.671928478,-3.905311285,0.5614543303,-0.8619556619,-2.482285535,0.186786931
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Afternoon,165–179,165,11,-0.1775818236,-1.006949316,0.6517856692,-0.1327331491,-0.7345562638,0.4538778392
+Physiology,Wrist skin temperature (°C),Difference in change,T2 − T1,Difference,Available times averaged,165–179,165,11,-0.5112918384,-1.353367991,0.330784314,-0.3763963364,-1.015405647,0.2180389659
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Morning,165–179,165,6,-0.2472263217,-2.35047932,1.856026677,-0.1037110891,-0.9210309373,0.686168028
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Afternoon,165–179,165,11,-0.6027834559,-1.618481517,0.4129146056,-0.3678956021,-1.005240351,0.2259486052
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T1,Difference,Available times averaged,165–179,165,11,-0.3200440532,-1.116031284,0.4759431781,-0.2492479278,-0.8660973555,0.3386785324
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Morning,165–179,165,5,0.706018489,-2.136924178,3.548961156,0.2460322982,-0.609545332,1.191370079
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Afternoon,165–179,165,11,-0.3090249718,-0.9628190182,0.3447690745,-0.293008696,-0.9168161406,0.2965826937
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T1,Difference,Available times averaged,165–179,165,11,0.01815499682,-0.7097372472,0.7460472408,0.01546169069,-0.5746526064,0.6073390126
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Morning,165–179,165,8,0.9244653194,0.01956700052,1.829363638,0.7586128217,0.01297529397,1.653234157
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Afternoon,165–179,165,11,-0.4252016323,-1.7547984,0.9043951351,-0.1982452855,-0.8078874029,0.3885361421
+Physiology,Wrist skin temperature (°C),Difference in change,T3 − T2,Difference,Available times averaged,165–179,165,11,-0.01126653727,-1.027661571,1.005128496,-0.006871567535,-0.5982234645,0.583696841
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Morning,165–179,165,8,1.854436131,1.250441734,2.458430527,2.279860672,1.065608484,4.0362623
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Afternoon,165–179,165,11,-0.1314431482,-0.9190687248,0.6561824284,-0.1034537023,-0.7023074168,0.4835672934
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T2,Difference,Available times averaged,165–179,165,11,0.5415941568,-0.1431106734,1.226298987,0.4903413001,-0.1140348684,1.154095832
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Morning,165–179,165,9,0.9279693294,0.1267393265,1.729199332,0.8036376819,0.08991375485,1.652861155
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Afternoon,165–179,165,11,0.2937584841,-0.762856661,1.350373629,0.1723461089,-0.4141904609,0.7787031596
+Physiology,Wrist skin temperature (°C),Difference in change,T4 − T3,Difference,Available times averaged,165–179,165,11,0.4392444893,-0.3056481049,1.184137083,0.3655447584,-0.2281398067,1.002433731
+Physiology,Tonic EDA,Change from first 15 minutes,T1,Tonic EDA ratio,Morning,15–29,15,8,1.09747753,0.6403078751,1.881059057,0.1281844462,-0.5575766631,0.8362387978
+Physiology,Tonic EDA,Change from first 15 minutes,T2,Tonic EDA ratio,Morning,15–29,15,11,1.02487143,0.6805548875,1.543389765,0.03719806741,-0.5518889602,0.630528057
+Physiology,Tonic EDA,Change from first 15 minutes,T3,Tonic EDA ratio,Morning,15–29,15,10,1.487966367,0.8379211018,2.642305945,0.4524326863,-0.1763483107,1.142626785
+Physiology,Tonic EDA,Change from first 15 minutes,T4,Tonic EDA ratio,Morning,15–29,15,10,1.176142073,0.8066391633,1.714905796,0.2812475148,-0.3356750358,0.9351813998
+Physiology,Tonic EDA,Change from first 15 minutes,T1,Tonic EDA ratio,Afternoon,15–29,15,11,0.9855546539,0.7517756416,1.292031721,-0.03331321018,-0.6263705895,0.555944638
+Physiology,Tonic EDA,Change from first 15 minutes,T2,Tonic EDA ratio,Afternoon,15–29,15,11,0.937176938,0.6887414903,1.275225358,-0.130587231,-0.7321816939,0.4560434857
+Physiology,Tonic EDA,Change from first 15 minutes,T3,Tonic EDA ratio,Afternoon,15–29,15,11,0.9498896159,0.822588983,1.096890794,-0.2214844661,-0.8342894787,0.3657107859
+Physiology,Tonic EDA,Change from first 15 minutes,T4,Tonic EDA ratio,Afternoon,15–29,15,11,1.055744689,0.8294845244,1.343722295,0.1394204283,-0.4471394881,0.7419672691
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Morning,15–29,15,8,1.133003111,0.5759273469,2.228920118,0.137035241,-0.5485106459,0.8464314397
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Afternoon,15–29,15,11,0.9509132085,0.702040881,1.288010363,-0.1028291122,-0.7016230178,0.4842039557
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Available times averaged,15–29,15,11,1.055758164,0.8222515172,1.355577067,0.1345600926,-0.4520353795,0.7365792459
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Morning,15–29,15,8,1.211208742,0.5646144528,2.598280311,0.1864281571,-0.4985601238,0.9040259681
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Afternoon,15–29,15,11,0.963812217,0.7395094894,1.256148843,-0.08625251407,-0.6835130037,0.5011520915
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Available times averaged,15–29,15,11,1.05229612,0.7690358832,1.439890061,0.1007664837,-0.4863074429,0.6993639263
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Morning,15–29,15,7,1.069731844,0.6149435868,1.860863731,0.09781200617,-0.6353459,0.851473145
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Afternoon,15–29,15,11,1.071218816,0.7317307096,1.568213191,0.1118957538,-0.4749757478,0.7115723339
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Available times averaged,15–29,15,11,1.086047354,0.8351349397,1.412345237,0.1947809366,-0.391954454,0.8039689678
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Morning,15–29,15,10,1.448901402,0.7831177275,2.680714787,0.3939893998,-0.2296961524,1.070540408
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Afternoon,15–29,15,11,1.013564864,0.7299849647,1.407308073,0.02544890258,-0.5641717539,0.6179717309
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Available times averaged,15–29,15,11,1.193157208,0.8463717106,1.68203179,0.318805663,-0.2720542,0.9470460567
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Morning,15–29,15,10,1.185862215,0.65755793,2.138624033,0.1889870968,-0.4256293972,0.8281748997
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Afternoon,15–29,15,11,1.126515865,0.7324321838,1.732635489,0.1715378969,-0.4149947382,0.77779651
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Available times averaged,15–29,15,11,1.161518728,0.8430461461,1.600298824,0.2896380137,-0.2998032031,0.912884307
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Morning,15–29,15,9,0.8056108016,0.3858389548,1.68207164,-0.2037341335,-0.8812680398,0.4433524981
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Afternoon,15–29,15,11,1.111439342,0.8630919134,1.43124665,0.2589941547,-0.3292493139,0.8773316743
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Available times averaged,15–29,15,11,0.9638735423,0.713669454,1.301796231,-0.07589552596,-0.6722506425,0.5117914533
+Physiology,Tonic EDA,Change from first 15 minutes,T1,Tonic EDA ratio,Morning,30–44,30,9,1.414554725,0.9424306427,2.123196107,0.5925707591,-0.08563027058,1.366059989
+Physiology,Tonic EDA,Change from first 15 minutes,T2,Tonic EDA ratio,Morning,30–44,30,11,1.004264934,0.5553807493,1.815957896,0.004453813344,-0.5862473426,0.595662784
+Physiology,Tonic EDA,Change from first 15 minutes,T3,Tonic EDA ratio,Morning,30–44,30,10,1.503398361,0.9026822602,2.503878419,0.5225333104,-0.113691036,1.230740514
+Physiology,Tonic EDA,Change from first 15 minutes,T4,Tonic EDA ratio,Morning,30–44,30,10,1.674401682,0.8813690685,3.180984098,0.5251042058,-0.1114195994,1.234005177
+Physiology,Tonic EDA,Change from first 15 minutes,T1,Tonic EDA ratio,Afternoon,30–44,30,11,0.9691539087,0.6765745375,1.388256942,-0.05404543464,-0.6486231946,0.5343648816
+Physiology,Tonic EDA,Change from first 15 minutes,T2,Tonic EDA ratio,Afternoon,30–44,30,11,0.9799970073,0.6731812159,1.426650227,-0.03335436973,-0.6264146077,0.5559016395
+Physiology,Tonic EDA,Change from first 15 minutes,T3,Tonic EDA ratio,Afternoon,30–44,30,11,0.8280016927,0.6181235939,1.109141942,-0.4002427201,-1.044058307,0.1959652034
+Physiology,Tonic EDA,Change from first 15 minutes,T4,Tonic EDA ratio,Afternoon,30–44,30,11,1.240528491,0.7589584205,2.02766172,0.271933988,-0.3167782422,0.8923018421
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Morning,30–44,30,9,0.7189113569,0.3369513801,1.533851972,-0.3021803381,-0.998018338,0.3478571943
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Afternoon,30–44,30,11,1.011188211,0.5785916154,1.767225053,0.01235420403,-0.5779212121,0.6040382766
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Available times averaged,30–44,30,11,0.9197922895,0.6395308785,1.322872569,-0.1426173062,-0.7455161089,0.443923751
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Morning,30–44,30,9,0.9451486343,0.4802469404,1.8600971,-0.05781602283,-0.7161363253,0.5919632512
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Afternoon,30–44,30,11,0.8543552116,0.624553736,1.16871101,-0.3114451236,-0.9383958109,0.2790314409
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Available times averaged,30–44,30,11,0.8629137952,0.6436743116,1.156827614,-0.3118145198,-0.9388294602,0.2786808761
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Morning,30–44,30,8,1.459398437,0.537557548,3.962075884,0.2810573785,-0.4058042183,1.017733184
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Afternoon,30–44,30,11,1.280011853,0.8162821988,2.007186175,0.3401835703,-0.2518851254,0.9722817013
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Available times averaged,30–44,30,11,1.263534005,0.839989323,1.900641043,0.3551605829,-0.2378387417,0.990059972
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Morning,30–44,30,10,1.490174044,0.6595769615,3.366731724,0.3199498002,-0.2988217445,0.9810863269
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Afternoon,30–44,30,11,0.8449022666,0.4789827581,1.490366465,-0.1840802743,-0.7918943157,0.4025387634
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Available times averaged,30–44,30,11,1.05964939,0.6720661202,1.67075351,0.07887864933,-0.5087230224,0.6754903881
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Morning,30–44,30,10,1.741824042,0.6731020564,4.507416023,0.3815617396,-0.2411761831,1.055377625
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Afternoon,30–44,30,11,1.265849264,0.6312928295,2.538242611,0.2100522047,-0.3769167046,0.8212758714
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Available times averaged,30–44,30,11,1.471228843,0.8493450656,2.54845103,0.4356587947,-0.1634873,1.086980307
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Morning,30–44,30,9,1.158158497,0.4353628987,3.0809495,0.1041317042,-0.5438402476,0.7675226635
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Afternoon,30–44,30,11,1.498219752,1.019683611,2.201332256,0.6513121954,0.02701867813,1.357267287
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Available times averaged,30–44,30,11,1.358239907,0.8168113776,2.258557724,0.3732467958,-0.2209669844,1.011636379
+Physiology,Tonic EDA,Change from first 15 minutes,T1,Tonic EDA ratio,Morning,45–59,45,9,1.336982273,0.8122897418,2.200596052,0.4043901511,-0.2524422613,1.12366827
+Physiology,Tonic EDA,Change from first 15 minutes,T2,Tonic EDA ratio,Morning,45–59,45,11,1.162196307,0.5479488523,2.46501156,0.1239278663,-0.4627744324,0.7248238619
+Physiology,Tonic EDA,Change from first 15 minutes,T3,Tonic EDA ratio,Morning,45–59,45,10,1.86272988,1.144310286,3.032186852,0.8346149504,0.1499796988,1.642399966
+Physiology,Tonic EDA,Change from first 15 minutes,T4,Tonic EDA ratio,Morning,45–59,45,9,1.560724138,0.9045382961,2.692931682,0.5662534957,-0.108326032,1.331351522
+Physiology,Tonic EDA,Change from first 15 minutes,T1,Tonic EDA ratio,Afternoon,45–59,45,11,1.038964269,0.7074228195,1.52588625,0.06165092512,-0.5264879038,0.6568269328
+Physiology,Tonic EDA,Change from first 15 minutes,T2,Tonic EDA ratio,Afternoon,45–59,45,11,0.961095831,0.6218133716,1.485502304,-0.05649236295,-0.6512602228,0.5318283048
+Physiology,Tonic EDA,Change from first 15 minutes,T3,Tonic EDA ratio,Afternoon,45–59,45,11,0.9284732499,0.7444265664,1.158022315,-0.2082392214,-0.8192166258,0.3786978351
+Physiology,Tonic EDA,Change from first 15 minutes,T4,Tonic EDA ratio,Afternoon,45–59,45,11,1.173052207,0.6162443589,2.232964018,0.1537049831,-0.4327984099,0.7578544698
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Morning,45–59,45,9,0.9147208548,0.2999722253,2.789305715,-0.05547424796,-0.7135634519,0.5944205519
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Afternoon,45–59,45,11,0.925051861,0.5165473591,1.656616631,-0.08288265793,-0.6798441207,0.5046095708
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Available times averaged,45–59,45,11,0.9656681834,0.6030399335,1.54635703,-0.04599580009,-0.6399640774,0.542724874
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Morning,45–59,45,9,1.359417266,0.5934500568,3.114019929,0.2570522008,-0.391177327,0.9439703296
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Afternoon,45–59,45,11,0.8936527244,0.6349424376,1.257775736,-0.2039345422,-0.8143321874,0.3829313329
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Available times averaged,45–59,45,11,1.044615733,0.7371057552,1.480414476,0.07760413343,-0.5100335913,0.6741058215
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Morning,45–59,45,7,1.374856782,0.4034364035,4.685326249,0.2085863138,-0.5219115279,0.98330026
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Afternoon,45–59,45,11,1.129059238,0.6384927091,1.996537698,0.1320062503,-0.4546112388,0.7337517172
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Available times averaged,45–59,45,11,1.067073212,0.6330532504,1.798656338,0.07707846105,-0.5105743048,0.6735349374
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Morning,45–59,45,10,1.558661384,0.7196301205,3.375936113,0.3754317813,-0.2468566779,1.047920317
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Afternoon,45–59,45,11,0.9660568905,0.5574898245,1.674050134,-0.03893757132,-0.6323914605,0.550074767
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Available times averaged,45–59,45,11,1.164385202,0.7506702201,1.806109878,0.2149198025,-0.3721401079,0.8268107643
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Morning,45–59,45,9,1.395793234,0.4978249012,3.913502009,0.2244323455,-0.4229676986,0.9054598155
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Afternoon,45–59,45,11,1.220536152,0.5159297671,2.88742498,0.1434739298,-0.4430626833,0.7464677003
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Available times averaged,45–59,45,11,1.249699036,0.7097680151,2.200363565,0.2442541237,-0.3435219895,0.8603548095
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Morning,45–59,45,8,0.8122733489,0.3940088006,1.674551412,-0.2134054199,-0.9359929876,0.4717303713
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Afternoon,45–59,45,11,1.263420574,0.7072351483,2.257002571,0.2498192393,-0.3381249442,0.8667549197
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Available times averaged,45–59,45,11,1.04004623,0.6593933212,1.640441487,0.0534141168,-0.5350196839,0.6479431957
+Physiology,Tonic EDA,Change from first 15 minutes,T1,Tonic EDA ratio,Morning,60–74,60,9,1.389776107,0.7927526917,2.436418884,0.4068234541,-0.2502144328,1.126713127
+Physiology,Tonic EDA,Change from first 15 minutes,T2,Tonic EDA ratio,Morning,60–74,60,11,1.130732681,0.5289301545,2.417249962,0.100248952,-0.4868354654,0.698797353
+Physiology,Tonic EDA,Change from first 15 minutes,T3,Tonic EDA ratio,Morning,60–74,60,10,1.368954272,0.7058627053,2.654957948,0.309953154,-0.3082923888,0.9691723963
+Physiology,Tonic EDA,Change from first 15 minutes,T4,Tonic EDA ratio,Morning,60–74,60,10,2.03903704,1.208521552,3.440296155,0.8904565551,0.1949030266,1.718947602
+Physiology,Tonic EDA,Change from first 15 minutes,T1,Tonic EDA ratio,Afternoon,60–74,60,11,1.084141879,0.777098316,1.512503102,0.1504057592,-0.4361043486,0.7541782318
+Physiology,Tonic EDA,Change from first 15 minutes,T2,Tonic EDA ratio,Afternoon,60–74,60,11,0.9570286674,0.6064368262,1.510303845,-0.05967917979,-0.6546979992,0.5285280076
+Physiology,Tonic EDA,Change from first 15 minutes,T3,Tonic EDA ratio,Afternoon,60–74,60,11,1.037282482,0.805386178,1.33594911,0.08967569221,-0.4976440955,0.6872443325
+Physiology,Tonic EDA,Change from first 15 minutes,T4,Tonic EDA ratio,Afternoon,60–74,60,11,1.150742746,0.5225347975,2.534202263,0.1102509053,-0.4766477285,0.709765043
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Morning,60–74,60,9,0.8576867235,0.2895412056,2.540662612,-0.09809169093,-0.7607673035,0.5500647518
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Afternoon,60–74,60,11,0.8827522356,0.5052154257,1.542414324,-0.1385322972,-0.7409820455,0.4480334959
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Available times averaged,60–74,60,11,0.8828291597,0.542727949,1.436055259,-0.158790404,-0.7635290889,0.4277100716
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Morning,60–74,60,9,1.108374775,0.5628709337,2.182551216,0.1053668487,-0.5425692522,0.7689060935
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Afternoon,60–74,60,11,0.9567774314,0.687093499,1.332312203,-0.08272522458,-0.6796728223,0.504771198
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Available times averaged,60–74,60,11,0.9858656223,0.7005234215,1.387435445,-0.02582598657,-0.6183739175,0.5637767533
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Morning,60–74,60,8,1.460464372,0.5949349367,3.585192345,0.313171944,-0.3751648792,1.057315801
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Afternoon,60–74,60,11,1.061431873,0.4475583985,2.517297464,0.04279718472,-0.5460534002,0.6365300367
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Available times averaged,60–74,60,11,0.9945342908,0.4532638845,2.182169128,-0.004323663783,-0.5955250023,0.5863846996
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Morning,60–74,60,10,1.165274369,0.499000698,2.721167248,0.1179039518,-0.4970510291,0.7480907173
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Afternoon,60–74,60,11,1.083857274,0.6368841253,1.8445217,0.09388661397,-0.4933346231,0.6918403909
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Available times averaged,60–74,60,11,1.108000679,0.6957725199,1.764463915,0.1366377196,-0.4499415365,0.7388813466
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Morning,60–74,60,10,1.883209271,0.6811723602,5.206431388,0.4069228526,-0.2178001941,1.086382668
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Afternoon,60–74,60,11,1.202411991,0.4732816019,3.054829494,0.122552798,-0.4641662364,0.7233066611
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Available times averaged,60–74,60,11,1.479562546,0.7894709965,2.772876189,0.3866139031,-0.2085603653,1.02765796
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Morning,60–74,60,9,1.445963893,0.5785352323,3.613974507,0.2793418888,-0.3696861839,0.9705545195
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Afternoon,60–74,60,11,1.109382222,0.5583091929,2.204385905,0.09371441328,-0.4935107289,0.6916523091
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Available times averaged,60–74,60,11,1.199436796,0.7637273927,1.883720084,0.2497399804,-0.338201738,0.8666636875
+Physiology,Tonic EDA,Change from first 15 minutes,T1,Tonic EDA ratio,Morning,75–89,75,9,1.158656387,0.6446460962,2.082514159,0.1742773166,-0.4726539304,0.8471677725
+Physiology,Tonic EDA,Change from first 15 minutes,T2,Tonic EDA ratio,Morning,75–89,75,11,1.301341174,0.63915787,2.649562698,0.2296502784,-0.3577334565,0.8436148643
+Physiology,Tonic EDA,Change from first 15 minutes,T3,Tonic EDA ratio,Morning,75–89,75,9,1.529977714,0.5421023453,4.318062492,0.284394292,-0.3648405427,0.9766105903
+Physiology,Tonic EDA,Change from first 15 minutes,T4,Tonic EDA ratio,Morning,75–89,75,10,1.796598149,1.137508793,2.837573589,0.8380335927,0.1527474119,1.647063899
+Physiology,Tonic EDA,Change from first 15 minutes,T1,Tonic EDA ratio,Afternoon,75–89,75,11,1.179692084,0.8745013553,1.591390801,0.3422095234,-0.249981049,0.9746818481
+Physiology,Tonic EDA,Change from first 15 minutes,T2,Tonic EDA ratio,Afternoon,75–89,75,11,0.9072822119,0.5617597943,1.465325608,-0.1258256727,-0.726919009,0.460854628
+Physiology,Tonic EDA,Change from first 15 minutes,T3,Tonic EDA ratio,Afternoon,75–89,75,11,1.003617553,0.678678549,1.484131469,0.005721880294,-0.5849093816,0.5970055417
+Physiology,Tonic EDA,Change from first 15 minutes,T4,Tonic EDA ratio,Afternoon,75–89,75,11,1.212211133,0.5631551569,2.60932678,0.1556116045,-0.4308896391,0.7599808461
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Morning,75–89,75,9,1.226924392,0.3924706036,3.835557239,0.124499994,-0.5229617516,0.7904231398
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Afternoon,75–89,75,11,0.7690839198,0.4046653694,1.461677031,-0.2534656053,-0.8709546579,0.3345942208
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Available times averaged,75–89,75,11,0.9210759455,0.5058995,1.676975165,-0.08505350709,-0.6822071103,0.5023818056
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Morning,75–89,75,8,1.785149574,0.7077144446,4.502888174,0.4650941966,-0.2355373046,1.251147738
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Afternoon,75–89,75,11,0.8507453482,0.5147184914,1.406142697,-0.1994130186,-0.809209215,0.3873848463
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Available times averaged,75–89,75,11,1.068828666,0.6392838206,1.786991444,0.08028329197,-0.5072793264,0.6770170279
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Morning,75–89,75,8,1.508683623,0.6592217039,3.452747777,0.3688305762,-0.3230195218,1.127085808
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Afternoon,75–89,75,11,1.02756571,0.5051526684,2.090241929,0.02373926192,-0.5659632837,0.6161489458
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Available times averaged,75–89,75,11,0.9997524337,0.484462617,2.063120855,-0.0002118626437,-0.5911753253,0.590727444
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Morning,75–89,75,9,0.9575464836,0.3925330459,2.335842238,-0.0337550467,-0.6898163307,0.6173231189
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Afternoon,75–89,75,11,1.106180127,0.6367647422,1.921642944,0.11327244,-0.4735770939,0.7130857664
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Available times averaged,75–89,75,11,1.012441791,0.6031428195,1.699495288,0.01479862958,-0.5753497463,0.6066344145
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Morning,75–89,75,10,1.42244702,0.5426414554,3.728715352,0.2390473552,-0.3764456873,0.8858095323
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Afternoon,75–89,75,11,1.336090488,0.5265459196,3.390279416,0.1928952884,-0.3938167613,0.8018380622
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Available times averaged,75–89,75,11,1.391940299,0.7444864903,2.602461995,0.3276069242,-0.2637334655,0.957415423
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Morning,75–89,75,8,1.217281819,0.2660042431,5.57049395,0.09599919978,-0.5908455851,0.7995011839
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Afternoon,75–89,75,11,1.207841703,0.5721319529,2.549904041,0.1566612625,-0.4298393386,0.7611520735
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Available times averaged,75–89,75,11,1.224804243,0.6813348276,2.201774182,0.2143385045,-0.372710119,0.8261493081
+Physiology,Tonic EDA,Change from first 15 minutes,T1,Tonic EDA ratio,Morning,90–104,90,9,1.291441942,0.6508626279,2.562479727,0.2589929314,-0.3892987126,0.9462763119
+Physiology,Tonic EDA,Change from first 15 minutes,T2,Tonic EDA ratio,Morning,90–104,90,11,1.177560163,0.6119129271,2.266087013,0.1547804103,-0.4317216146,0.7590536803
+Physiology,Tonic EDA,Change from first 15 minutes,T3,Tonic EDA ratio,Morning,90–104,90,9,1.481938176,0.6377680887,3.443478586,0.3237193606,-0.3274444067,1.024126795
+Physiology,Tonic EDA,Change from first 15 minutes,T4,Tonic EDA ratio,Morning,90–104,90,10,1.899289923,1.233774773,2.923793134,0.9720997903,0.2595400434,1.832190668
+Physiology,Tonic EDA,Change from first 15 minutes,T1,Tonic EDA ratio,Afternoon,90–104,90,11,1.447723575,1.015084405,2.064757907,0.6460514502,0.02250844754,1.350502601
+Physiology,Tonic EDA,Change from first 15 minutes,T2,Tonic EDA ratio,Afternoon,90–104,90,11,1.141821149,0.6909862289,1.886803937,0.1636903705,-0.4228158024,0.7690060234
+Physiology,Tonic EDA,Change from first 15 minutes,T3,Tonic EDA ratio,Afternoon,90–104,90,11,0.9358350166,0.640010742,1.368394498,-0.1081970618,-0.7075098029,0.4787368054
+Physiology,Tonic EDA,Change from first 15 minutes,T4,Tonic EDA ratio,Afternoon,90–104,90,11,1.111263763,0.6004875607,2.056507465,0.1062516516,-0.4807169774,0.7053751008
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Morning,90–104,90,9,0.9740403256,0.3149288332,3.012599851,-0.01616394653,-0.6707350218,0.6360215693
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Afternoon,90–104,90,11,0.7887010812,0.3966339059,1.568321281,-0.214070566,-0.825844465,0.3729728933
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Available times averaged,90–104,90,11,0.9059776931,0.5210316023,1.575327824,-0.1106466659,-0.7101997947,0.4762453517
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Morning,90–104,90,8,1.56214425,0.7432615559,3.283224645,0.445933012,-0.2526888665,1.226119538
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Afternoon,90–104,90,11,0.6464183028,0.3784256513,1.104197405,-0.5051508623,-1.172444858,0.1007820746
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Available times averaged,90–104,90,11,0.8892723852,0.5855166779,1.350611187,-0.1740746886,-0.7806431033,0.412471053
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Morning,90–104,90,8,1.437364057,0.6295663722,3.281648327,0.3263429544,-0.3627171603,1.073693138
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Afternoon,90–104,90,11,0.7675938846,0.4226398774,1.394095548,-0.2747635495,-0.8955836624,0.3140584186
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Available times averaged,90–104,90,11,0.890114119,0.4862642051,1.629367608,-0.1193535595,-0.7197795068,0.467407007
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Morning,90–104,90,9,1.030769733,0.4817526321,2.205460172,0.02764626763,-0.6238012841,0.6831746439
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Afternoon,90–104,90,11,0.819598601,0.4622737986,1.453125548,-0.2153557187,-0.8273068745,0.3717127304
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Available times averaged,90–104,90,11,0.8581266304,0.5526967964,1.332342287,-0.2155926819,-0.8275765892,0.3714804355
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Morning,90–104,90,10,1.676603129,0.7716255901,3.642955974,0.43534201,-0.1918416333,1.121414636
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Afternoon,90–104,90,11,0.9732380275,0.4407491978,2.149050442,-0.02122825364,-0.61347374,0.5685965216
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Available times averaged,90–104,90,11,1.298732475,0.7996326157,2.109351231,0.3341031364,-0.2576073502,0.9650871335
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Morning,90–104,90,8,1.325958407,0.4307180324,4.081941234,0.1863167608,-0.4986715656,0.903894714
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Afternoon,90–104,90,11,1.187456916,0.6196746942,2.275474441,0.1637656487,-0.4227406768,0.7690902364
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Available times averaged,90–104,90,11,1.257254951,0.7608515166,2.077527581,0.2825621337,-0.3065756453,0.9046440745
+Physiology,Tonic EDA,Change from first 15 minutes,T1,Tonic EDA ratio,Morning,105–119,105,9,1.205620779,0.5223511195,2.782652143,0.1551292858,-0.4918868963,0.8252087328
+Physiology,Tonic EDA,Change from first 15 minutes,T2,Tonic EDA ratio,Morning,105–119,105,10,1.083218728,0.4293960488,2.732588752,0.05647658881,-0.5603201066,0.6805459584
+Physiology,Tonic EDA,Change from first 15 minutes,T3,Tonic EDA ratio,Morning,105–119,105,9,1.802555846,0.8725422699,3.723839738,0.563486507,-0.1107235754,1.327716919
+Physiology,Tonic EDA,Change from first 15 minutes,T4,Tonic EDA ratio,Morning,105–119,105,10,1.768342597,1.107863706,2.822581446,0.7969552277,0.119334358,1.591222154
+Physiology,Tonic EDA,Change from first 15 minutes,T1,Tonic EDA ratio,Afternoon,105–119,105,10,1.427442504,0.8641859456,2.357816755,0.4635995969,-0.1662719818,1.15654462
+Physiology,Tonic EDA,Change from first 15 minutes,T2,Tonic EDA ratio,Afternoon,105–119,105,11,1.020695161,0.6281147556,1.658643747,0.02615394757,-0.5634332524,0.6187237543
+Physiology,Tonic EDA,Change from first 15 minutes,T3,Tonic EDA ratio,Afternoon,105–119,105,11,0.9327001512,0.564998623,1.53970211,-0.08616277258,-0.6834152433,0.5012441133
+Physiology,Tonic EDA,Change from first 15 minutes,T4,Tonic EDA ratio,Afternoon,105–119,105,11,1.567313027,1.232764745,1.99265118,1.160183795,0.4379469116,2.043502362
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Morning,105–119,105,9,0.9666840226,0.2252269537,4.149050477,-0.01613929103,-0.670708373,0.6360478709
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Afternoon,105–119,105,10,0.6875677649,0.2729036467,1.732294299,-0.2650207269,-0.9161123005,0.3512787327
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Available times averaged,105–119,105,11,0.8428162942,0.3992279061,1.779282698,-0.1418709319,-0.7446872159,0.4446742073
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Morning,105–119,105,8,2.21899566,1.084034141,4.54223862,0.8261956838,0.06690445787,1.750197879
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Afternoon,105–119,105,10,0.6867343168,0.3281974354,1.436952185,-0.3327541917,-0.9964039929,0.2867396787
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Available times averaged,105–119,105,11,1.113600103,0.6213449596,1.995840106,0.1143184272,-0.4725148672,0.7142361311
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Morning,105–119,105,8,1.570412308,0.5669953971,4.349585253,0.3289781799,-0.3602347918,1.076979835
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Afternoon,105–119,105,10,1.042677039,0.6279721043,1.731247934,0.05388223922,-0.5630245562,0.6777270243
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Available times averaged,105–119,105,11,1.331232025,0.7287075809,2.431947673,0.2943289106,-0.2953222849,0.9183572858
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Morning,105–119,105,8,1.47799304,0.5104241844,4.279702048,0.2728612946,-0.4136903337,1.007711146
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Afternoon,105–119,105,11,0.9137891379,0.5068073556,1.647589719,-0.09481104525,-0.6928502692,0.4923894101
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Available times averaged,105–119,105,11,0.9879180129,0.584010885,1.671170907,-0.01433446896,-0.6061412745,0.5758378599
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Morning,105–119,105,9,1.912283153,0.7353957401,4.972597279,0.4707194752,-0.1924046396,1.207530716
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Afternoon,105–119,105,11,1.535534885,0.8974620413,2.627261405,0.4950362843,-0.109827061,1.159905072
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Available times averaged,105–119,105,11,1.698298053,1.063139184,2.712924442,0.7009390659,0.06925741031,1.421470362
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Morning,105–119,105,8,1.007449707,0.4631304554,2.191509758,0.007091540882,-0.6852591005,0.700669007
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Afternoon,105–119,105,11,1.680403959,0.9588819459,2.944843709,0.5735144397,-0.04034718793,1.25806741
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Available times averaged,105–119,105,11,1.345751677,0.8167512712,2.217379563,0.368629263,-0.225265106,1.006116656
+Physiology,Tonic EDA,Change from first 15 minutes,T1,Tonic EDA ratio,Morning,120–134,120,8,1.282222608,0.5163238631,3.184231708,0.2029380966,-0.4821031277,0.9235468951
+Physiology,Tonic EDA,Change from first 15 minutes,T2,Tonic EDA ratio,Morning,120–134,120,11,0.9535281637,0.4314273157,2.107460344,-0.03719619512,-0.6305260519,0.5518909135
+Physiology,Tonic EDA,Change from first 15 minutes,T3,Tonic EDA ratio,Morning,120–134,120,9,2.010581785,0.9307488094,4.343211695,0.6292239531,-0.05433812042,1.414811345
+Physiology,Tonic EDA,Change from first 15 minutes,T4,Tonic EDA ratio,Morning,120–134,120,10,1.671124622,1.057987343,2.639594435,0.7343600225,0.06773957835,1.507002356
+Physiology,Tonic EDA,Change from first 15 minutes,T1,Tonic EDA ratio,Afternoon,120–134,120,10,1.653384712,0.8526743221,3.206008359,0.4964041427,-0.1368814377,1.197691864
+Physiology,Tonic EDA,Change from first 15 minutes,T2,Tonic EDA ratio,Afternoon,120–134,120,10,0.9836260415,0.5741469568,1.685143809,-0.02004795864,-0.6412131501,0.5985377748
+Physiology,Tonic EDA,Change from first 15 minutes,T3,Tonic EDA ratio,Afternoon,120–134,120,11,1.121825164,0.6326002095,1.989395008,0.1243954196,-0.4623013412,0.7253399065
+Physiology,Tonic EDA,Change from first 15 minutes,T4,Tonic EDA ratio,Afternoon,120–134,120,11,1.749201032,1.355145181,2.257842402,1.35799025,0.5871682583,2.323179852
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Morning,120–134,120,8,0.9481986601,0.177355754,5.069363011,-0.02356080642,-0.7186850551,0.6674867888
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Afternoon,120–134,120,9,0.5523228799,0.2054097995,1.4851315,-0.4164306446,-1.138758679,0.2414376742
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Available times averaged,120–134,120,10,0.7599799604,0.3542674035,1.630320867,-0.2350891075,-0.8812153905,0.3803019099
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Morning,120–134,120,7,2.251554554,0.780208613,6.497618489,0.6152132725,-0.1518475475,1.52402892
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Afternoon,120–134,120,10,0.7301582242,0.3604040572,1.479259242,-0.2912026977,-0.9469324365,0.3261469396
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Available times averaged,120–134,120,10,1.094618779,0.6080768704,1.970458554,0.1005387577,-0.514789038,0.7288402575
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Morning,120–134,120,7,1.163937183,0.3260532139,4.154995896,0.09583836298,-0.6374235032,0.8491871384
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Afternoon,120–134,120,10,1.06100061,0.5616121217,2.004448002,0.06084972545,-0.5557673585,0.6853038434
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Available times averaged,120–134,120,10,1.062066987,0.5954334111,1.894395348,0.06802806264,-0.548310431,0.6931305625
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Morning,120–134,120,9,1.537308607,0.5214259557,4.532412951,0.2759760064,-0.3729195793,0.9665261888
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Afternoon,120–134,120,10,1.145562005,0.5702004006,2.301493135,0.1273410957,-0.4874595893,0.7586040516
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Available times averaged,120–134,120,11,1.153981401,0.6820077119,1.952577735,0.1688090623,-0.4177119548,0.7747371371
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Morning,120–134,120,10,1.875760653,0.764761773,4.600750392,0.4583299601,-0.1710223916,1.149971147
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Afternoon,120–134,120,10,1.822673412,0.9451303192,3.515005601,0.5975711907,-0.04812835988,1.326956394
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Available times averaged,120–134,120,11,1.836982267,1.130044874,2.986168008,0.7758949329,0.1320441087,1.519718679
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Morning,120–134,120,8,0.8030445933,0.3168424955,2.035334994,-0.1751344752,-0.8907503347,0.509886051
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Afternoon,120–134,120,11,1.559245672,0.8864623814,2.742639864,0.4876142117,-0.1164817035,1.150724881
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Available times averaged,120–134,120,11,1.156875374,0.730317756,1.83257304,0.1963807772,-0.3903753659,0.8057779437
+Physiology,Tonic EDA,Change from first 15 minutes,T1,Tonic EDA ratio,Morning,135–149,135,8,1.418789592,0.6104614888,3.297446182,0.3079990602,-0.3800723582,1.050906389
+Physiology,Tonic EDA,Change from first 15 minutes,T2,Tonic EDA ratio,Morning,135–149,135,11,1.02476928,0.5190885475,2.023069249,0.02230045847,-0.5674718396,0.6146157691
+Physiology,Tonic EDA,Change from first 15 minutes,T3,Tonic EDA ratio,Morning,135–149,135,9,2.019103829,0.9174476079,4.443610989,0.6180888062,-0.06380625404,1.399950981
+Physiology,Tonic EDA,Change from first 15 minutes,T4,Tonic EDA ratio,Morning,135–149,135,10,1.595842466,1.019186279,2.498771059,0.6814546409,0.0234541185,1.43668962
+Physiology,Tonic EDA,Change from first 15 minutes,T1,Tonic EDA ratio,Afternoon,135–149,135,11,1.629964188,0.8811537106,3.015118953,0.4923926745,-0.112195627,1.156633159
+Physiology,Tonic EDA,Change from first 15 minutes,T2,Tonic EDA ratio,Afternoon,135–149,135,11,1.014591955,0.5962165704,1.726548517,0.01689180308,-0.5731495456,0.6088592721
+Physiology,Tonic EDA,Change from first 15 minutes,T3,Tonic EDA ratio,Afternoon,135–149,135,11,1.863373843,1.018659832,3.40855894,0.63888688,0.01635570837,1.341302789
+Physiology,Tonic EDA,Change from first 15 minutes,T4,Tonic EDA ratio,Afternoon,135–149,135,10,2.095003435,1.276629177,3.437990822,0.9760761163,0.262658083,1.837743989
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Morning,135–149,135,8,0.9536416735,0.239205115,3.801893792,-0.02548660662,-0.720800331,0.6654171129
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Afternoon,135–149,135,11,0.6224627282,0.296184451,1.308170793,-0.3956922609,-1.038575196,0.2001644756
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Available times averaged,135–149,135,11,0.8041459726,0.4313531447,1.499121435,-0.2169439171,-0.8291149859,0.3701561815
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Morning,135–149,135,7,1.986128918,0.7297306237,5.405704446,0.5505480496,-0.2065121162,1.432529629
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Afternoon,135–149,135,11,1.143199253,0.5739139632,2.277178491,0.1203919073,-0.4663547815,0.7209238586
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Available times averaged,135–149,135,11,1.457144532,0.837781366,2.53439653,0.4216662897,-0.1762759002,1.069970217
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Morning,135–149,135,7,1.008382626,0.2970862143,3.422695069,0.005487427441,-0.7347443084,0.7468656763
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Afternoon,135–149,135,10,1.249746823,0.5092782781,3.066824542,0.1623556485,-0.4521666029,0.7979295078
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Available times averaged,135–149,135,10,1.10960553,0.5216495827,2.360251925,0.09008467201,-0.5255234566,0.7173105435
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Morning,135–149,135,9,1.570225029,0.5084815219,4.848960158,0.2776752545,-0.3712866902,0.9685592515
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Afternoon,135–149,135,11,1.836574628,0.947221721,3.560947019,0.569143914,-0.04417522891,1.252549174
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Available times averaged,135–149,135,11,1.605067584,1.000329993,2.575392087,0.6203414987,0.0003737410412,1.317559333
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Morning,135–149,135,10,1.66460934,0.7632741379,3.6303133,0.4272552533,-0.1992031672,1.111415442
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Afternoon,135–149,135,10,2.162404641,0.9939419178,4.704494045,0.648636063,-0.004346222649,1.393494622
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Available times averaged,135–149,135,11,2.103243851,1.147089758,3.856398042,0.7602281627,0.1190175478,1.499061204
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Morning,135–149,135,8,0.7521239618,0.3028322163,1.867999583,-0.2325107502,-0.9588493819,0.4529183116
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Afternoon,135–149,135,10,1.055521796,0.4415380593,2.523284772,0.04053275193,-0.5769824399,0.6632650314
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Available times averaged,135–149,135,11,0.9056508969,0.5369092198,1.527639155,-0.1175036378,-0.7177417398,0.4692826019
+Physiology,Tonic EDA,Change from first 15 minutes,T1,Tonic EDA ratio,Morning,150–164,150,9,1.282937523,0.57222772,2.876352597,0.2141292393,-0.4330939178,0.8933939261
+Physiology,Tonic EDA,Change from first 15 minutes,T2,Tonic EDA ratio,Morning,150–164,150,11,1.011827893,0.4930679156,2.076378632,0.01013983728,-0.5802525733,0.6016883997
+Physiology,Tonic EDA,Change from first 15 minutes,T3,Tonic EDA ratio,Morning,150–164,150,9,2.193771083,0.9446922936,5.094390623,0.6470209043,-0.03927364691,1.438650907
+Physiology,Tonic EDA,Change from first 15 minutes,T4,Tonic EDA ratio,Morning,150–164,150,10,1.827398404,1.046360122,3.191429852,0.7068807105,0.04481750147,1.470378908
+Physiology,Tonic EDA,Change from first 15 minutes,T1,Tonic EDA ratio,Afternoon,150–164,150,11,1.915464341,1.018402583,3.60270457,0.637803165,0.01542400529,1.33991253
+Physiology,Tonic EDA,Change from first 15 minutes,T2,Tonic EDA ratio,Afternoon,150–164,150,11,1.123000191,0.626414846,2.013249586,0.1231901993,-0.4635209941,0.7240098577
+Physiology,Tonic EDA,Change from first 15 minutes,T3,Tonic EDA ratio,Afternoon,150–164,150,11,1.779426585,1.080705698,2.929899395,0.7163917806,0.08229856728,1.441602071
+Physiology,Tonic EDA,Change from first 15 minutes,T4,Tonic EDA ratio,Afternoon,150–164,150,10,2.227678418,1.258541145,3.943098048,0.9170206062,0.2160656672,1.755626036
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Morning,150–164,150,9,0.890437238,0.2711614016,2.924009355,-0.0677205181,-0.7270451041,0.5815959884
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Afternoon,150–164,150,11,0.5862809174,0.2231884189,1.540067875,-0.3427315779,-0.9753005666,0.2494906041
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Available times averaged,150–164,150,11,0.7184037129,0.3707771018,1.391951909,-0.309962237,-0.9366554929,0.2804391627
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Morning,150–164,150,8,2.504715413,0.8133437069,7.713343385,0.6061618204,-0.1129572959,1.440225465
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Afternoon,150–164,150,11,0.9289792281,0.4560093974,1.892510135,-0.06417895515,-0.6595586405,0.5238743008
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Available times averaged,150–164,150,11,1.374266233,0.8663232057,2.180026655,0.4271219776,-0.1712829775,1.076594415
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Morning,150–164,150,8,1.585297032,0.4565086449,5.505189676,0.2748362244,-0.4117875928,1.01012307
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Afternoon,150–164,150,10,1.125429822,0.5622428823,2.252749343,0.1113134217,-0.5037694519,0.7407701878
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Available times averaged,150–164,150,11,1.277055962,0.6384309329,2.554500174,0.2186694014,-0.3684660426,0.8310804669
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Morning,150–164,150,9,1.652883277,0.5353314605,5.10342345,0.3092886207,-0.3411020487,1.006612462
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Afternoon,150–164,150,11,1.584529192,0.8351250108,3.006415479,0.4455168169,-0.1545107839,1.09900476
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Available times averaged,150–164,150,11,1.513137911,0.9403531552,2.434815394,0.539762971,-0.07003410444,1.215608448
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Morning,150–164,150,10,1.952280371,0.8080501512,4.716784768,0.4957950435,-0.1374243282,1.196924344
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Afternoon,150–164,150,10,2.184122361,0.9378002359,5.086787468,0.6040886748,-0.04250379408,1.335402078
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Available times averaged,150–164,150,11,2.248545241,1.121921608,4.506514239,0.7224865938,0.08742807553,1.449560242
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Morning,150–164,150,8,0.8054098419,0.3897188603,1.664494793,-0.2213617063,-0.9454895245,0.4638773594
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Afternoon,150–164,150,10,1.182694093,0.5261076951,2.6587053,0.1354190213,-0.4792764516,0.7676320641
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Available times averaged,150–164,150,11,0.9659967293,0.5756073324,1.621156696,-0.04142207032,-0.6350548915,0.5474855176
+Physiology,Tonic EDA,Change from first 15 minutes,T1,Tonic EDA ratio,Morning,165–179,165,6,1.457566088,0.6340040099,3.350923443,0.3993267968,-0.3950972884,1.304569116
+Physiology,Tonic EDA,Change from first 15 minutes,T2,Tonic EDA ratio,Morning,165–179,165,9,1.275061724,0.5018507387,3.239573594,0.1808240788,-0.4661119036,0.8547131371
+Physiology,Tonic EDA,Change from first 15 minutes,T3,Tonic EDA ratio,Morning,165–179,165,9,2.391552183,1.013198579,5.645015661,0.7044730432,0.008802798376,1.516333449
+Physiology,Tonic EDA,Change from first 15 minutes,T4,Tonic EDA ratio,Morning,165–179,165,10,2.05049567,1.156048346,3.636986729,0.8191673103,0.1374441825,1.621362655
+Physiology,Tonic EDA,Change from first 15 minutes,T1,Tonic EDA ratio,Afternoon,165–179,165,11,2.563496229,1.39074443,4.725176511,0.9542658489,0.2770616248,1.759063481
+Physiology,Tonic EDA,Change from first 15 minutes,T2,Tonic EDA ratio,Afternoon,165–179,165,11,1.11439435,0.6383371056,1.945484223,0.1205007587,-0.4662444974,0.7210438462
+Physiology,Tonic EDA,Change from first 15 minutes,T3,Tonic EDA ratio,Afternoon,165–179,165,11,1.590314663,0.8580563967,2.947476106,0.4661060647,-0.1358503188,1.124225682
+Physiology,Tonic EDA,Change from first 15 minutes,T4,Tonic EDA ratio,Afternoon,165–179,165,11,2.370753103,1.40517009,3.999850491,1.023058692,0.3315191506,1.85321504
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Morning,165–179,165,4,1.598808124,0.1970289046,12.9736671,0.2580688873,-0.6861117609,1.347854528
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Afternoon,165–179,165,11,0.4347165944,0.166954228,1.131918129,-0.5396401591,-1.215454611,0.07014265517
+Physiology,Tonic EDA,Difference in change,T2 − T1,Tonic EDA ratio,Available times averaged,165–179,165,11,0.5167249255,0.2096110454,1.273810014,-0.4536307484,-1.108926771,0.1471428761
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Morning,165–179,165,6,2.213678681,1.255739743,3.902379714,1.236718644,0.2494468436,2.634993947
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Afternoon,165–179,165,11,0.6203694177,0.2781229684,1.38376998,-0.368923342,-1.006467967,0.224991179
+Physiology,Tonic EDA,Difference in change,T3 − T1,Tonic EDA ratio,Available times averaged,165–179,165,11,0.8359183305,0.4225105457,1.653827253,-0.1628317374,-0.7680456304,0.4236728348
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Morning,165–179,165,5,1.309838877,0.2666504728,6.434182792,0.1679913125,-0.6895033257,1.08601888
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Afternoon,165–179,165,11,0.9248124011,0.4819620456,1.774575374,-0.07434846325,-0.6705718166,0.5133840256
+Physiology,Tonic EDA,Difference in change,T4 − T1,Tonic EDA ratio,Available times averaged,165–179,165,11,1.002225068,0.5226047581,1.922016729,0.002115952399,-0.5887156284,0.5931887886
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Morning,165–179,165,7,0.9885768528,0.3652437078,2.675704394,-0.009269396323,-0.7510580237,0.7305824967
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Afternoon,165–179,165,11,1.427066336,0.8280026957,2.459555191,0.404975844,-0.1916037812,1.049769238
+Physiology,Tonic EDA,Difference in change,T3 − T2,Tonic EDA ratio,Available times averaged,165–179,165,11,1.204827908,0.8056687531,1.801745795,0.2870433897,-0.3022847002,0.9098605846
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Morning,165–179,165,8,1.449906071,0.5915510857,3.553754979,0.3077042671,-0.3803523451,1.050541516
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Afternoon,165–179,165,11,2.127391531,1.023667797,4.421155707,0.6397323869,0.01708242684,1.342387698
+Physiology,Tonic EDA,Difference in change,T4 − T2,Tonic EDA ratio,Available times averaged,165–179,165,11,1.989306623,1.075288952,3.680258069,0.6930543634,0.06258317286,1.411223527
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Morning,165–179,165,8,0.9194751522,0.3277025209,2.579884199,-0.06042402463,-0.7594896401,0.6281760492
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Afternoon,165–179,165,11,1.490744667,0.7402123834,3.002273013,0.3535448857,-0.2393507547,0.9881381903
+Physiology,Tonic EDA,Difference in change,T4 − T3,Tonic EDA ratio,Available times averaged,165–179,165,11,1.155317306,0.6478859078,2.060174581,0.1547319199,-0.431770158,0.7589995992
+Physiology,Heart rate (bpm),Change from first 15 minutes,T1,Difference,Morning,15–29,15,8,-2.5565625,-6.350395719,1.237270719,-0.5003887256,-1.297670419,0.2042700906
+Physiology,Heart rate (bpm),Change from first 15 minutes,T2,Difference,Morning,15–29,15,11,-0.2284090909,-3.933679081,3.476860899,-0.0382139052,-0.631616112,0.5508293702
+Physiology,Heart rate (bpm),Change from first 15 minutes,T3,Difference,Morning,15–29,15,11,-2.378409091,-5.715287553,0.9584693709,-0.4418491899,-1.094527231,0.157847252
+Physiology,Heart rate (bpm),Change from first 15 minutes,T4,Difference,Morning,15–29,15,10,-2.524,-4.565943235,-0.4820567645,-0.8080815764,-1.606303733,-0.1284184928
+Physiology,Heart rate (bpm),Change from first 15 minutes,T1,Difference,Afternoon,15–29,15,11,-1.428863636,-3.934548206,1.076820934,-0.3535023302,-0.9880875857,0.2393905899
+Physiology,Heart rate (bpm),Change from first 15 minutes,T2,Difference,Afternoon,15–29,15,11,-3.547045455,-6.744383668,-0.3497072416,-0.687711159,-1.404289399,-0.05805249181
+Physiology,Heart rate (bpm),Change from first 15 minutes,T3,Difference,Afternoon,15–29,15,11,-0.66,-3.484730564,2.164730564,-0.1448420964,-0.747988122,0.4416879525
+Physiology,Heart rate (bpm),Change from first 15 minutes,T4,Difference,Afternoon,15–29,15,11,0.6102272727,-1.314032112,2.534486657,0.1965874982,-0.39017139,0.8060117582
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Morning,15–29,15,8,2.896875,-3.067010968,8.860760968,0.3606863951,-0.3305756667,1.116785334
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Afternoon,15–29,15,11,-2.118181818,-5.875718965,1.639355329,-0.3494522563,-0.9832744387,0.2431842984
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Available times averaged,15–29,15,11,-0.8242045455,-4.806826356,3.158417265,-0.1282903037,-0.7296419564,0.4583633314
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Morning,15–29,15,8,-1.490625,-6.857371866,3.876121866,-0.2062465183,-0.9274748998,0.4788195042
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Afternoon,15–29,15,11,0.7688636364,-3.112483906,4.650211179,0.122798959,-0.4639170302,0.7235782136
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Available times averaged,15–29,15,11,-0.1813636364,-3.690658726,3.327931453,-0.03203747069,-0.6250065619,0.5572776838
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Morning,15–29,15,7,0.8175,-3.878047761,5.513047761,0.1398633647,-0.5915574847,0.9007010997
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Afternoon,15–29,15,11,2.039090909,-1.167729902,5.24591172,0.3941756485,-0.2015653897,1.036749362
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Available times averaged,15–29,15,11,1.260113636,-0.9165955234,3.436822796,0.3588700393,-0.234370327,0.994475712
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Morning,15–29,15,11,-2.15,-7.368177986,3.068177986,-0.2554156284,-0.8732026511,0.3327078305
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Afternoon,15–29,15,11,2.887045455,0.3453540052,5.428736904,0.7041394706,0.07196260924,1.425634457
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Available times averaged,15–29,15,11,0.3685227273,-2.860130578,3.597176033,0.07075721968,-0.5170842562,0.6666781877
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Morning,15–29,15,10,-2.27825,-6.336253005,1.779753005,-0.3670274398,-1.037719612,0.2546642247
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Afternoon,15–29,15,11,4.157272727,-0.5542901579,8.868835612,0.546979966,-0.06366194787,1.22465709
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Available times averaged,15–29,15,11,0.9105681818,-2.127473265,3.948609629,0.1858004116,-0.4008346891,0.7938324075
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Morning,15–29,15,10,-0.31425,-3.911700313,3.283200313,-0.05710708622,-0.6812314482,0.559663251
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Afternoon,15–29,15,11,1.270227273,-3.061606682,5.602061227,0.1817764124,-0.4048227002,0.7893002874
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Available times averaged,15–29,15,11,0.4890909091,-2.074142211,3.052324029,0.1182849199,-0.4684903289,0.7186021971
+Physiology,Heart rate (bpm),Change from first 15 minutes,T1,Difference,Morning,30–44,30,9,-2.237777778,-6.42388928,1.948333725,-0.3709283588,-1.082046094,0.2832803867
+Physiology,Heart rate (bpm),Change from first 15 minutes,T2,Difference,Morning,30–44,30,11,0.1511363636,-3.637888586,3.940161313,0.02472688446,-0.564928224,0.6172017961
+Physiology,Heart rate (bpm),Change from first 15 minutes,T3,Difference,Morning,30–44,30,11,-2.1625,-5.257535267,0.9325352673,-0.4331301439,-1.083901331,0.1657942633
+Physiology,Heart rate (bpm),Change from first 15 minutes,T4,Difference,Morning,30–44,30,10,-2.0995,-4.306647824,0.1076478236,-0.6218619404,-1.358503573,0.02722043703
+Physiology,Heart rate (bpm),Change from first 15 minutes,T1,Difference,Afternoon,30–44,30,11,-1.751590909,-3.887372477,0.3841906591,-0.5083978953,-1.176477573,0.09788418138
+Physiology,Heart rate (bpm),Change from first 15 minutes,T2,Difference,Afternoon,30–44,30,11,-3.288409091,-6.477053028,-0.09976515389,-0.639304424,-1.341838533,-0.01671461088
+Physiology,Heart rate (bpm),Change from first 15 minutes,T3,Difference,Afternoon,30–44,30,11,-2.800909091,-6.736015528,1.134197346,-0.4412354781,-1.093778447,0.1584059199
+Physiology,Heart rate (bpm),Change from first 15 minutes,T4,Difference,Afternoon,30–44,30,11,-1.256590909,-3.120839982,0.6076581643,-0.4178475627,-1.065339728,0.1797757877
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Morning,30–44,30,9,3.186388889,-1.879418482,8.25219626,0.4364494804,-0.2232465705,1.163979726
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Afternoon,30–44,30,11,-1.536818182,-5.254001365,2.180365001,-0.2562928096,-0.8742143308,0.3318596792
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Available times averaged,30–44,30,11,0.1260227273,-3.897641264,4.149686718,0.01941578988,-0.5704986589,0.6115442216
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Morning,30–44,30,9,-0.2658333333,-6.613341266,6.081674599,-0.02905962851,-0.6847098416,0.6223010282
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Afternoon,30–44,30,11,-1.049318182,-5.062411016,2.963774652,-0.162089875,-0.7672160717,0.4244135201
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Available times averaged,30–44,30,11,-0.3804545455,-3.770608727,3.009699636,-0.06956827308,-0.6653902027,0.5183103158
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Morning,30–44,30,8,0.24125,-4.381500641,4.864000641,0.03875218466,-0.6512085797,0.7354201934
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Afternoon,30–44,30,11,0.495,-2.114694146,3.104694146,0.1175827148,-0.4692024026,0.71782882
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Available times averaged,30–44,30,11,0.6342045455,-2.067860533,3.336269624,0.1454994801,-0.4410276482,0.748718914
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Morning,30–44,30,11,-2.313636364,-6.12691053,1.499637803,-0.3761187342,-1.01507328,0.2182969241
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Afternoon,30–44,30,11,0.4875,-3.05603571,4.03103571,0.08528363484,-0.5021457439,0.6824577109
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Available times averaged,30–44,30,11,-0.9130681818,-3.687530066,1.861393703,-0.2040104162,-0.8144182197,0.3828566593
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Morning,30–44,30,10,-2.53425,-6.144189281,1.075689281,-0.4589433461,-1.150735778,0.1704690233
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Afternoon,30–44,30,11,2.031818182,-1.767813781,5.831450144,0.3314905908,-0.2600694868,0.9620000016
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Available times averaged,30–44,30,11,-0.05806818182,-2.708367307,2.592230943,-0.01358223469,-0.6053422459,0.5766290824
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Morning,30–44,30,10,0.07425,-3.351142015,3.499642015,0.01417084333,-0.6047527903,0.6349176481
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Afternoon,30–44,30,11,1.544318182,-3.298958832,6.387595195,0.1976629947,-0.3891104096,0.8072284725
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Available times averaged,30–44,30,11,0.9704545455,-0.9667748983,2.907683989,0.3105432065,-0.2798875591,0.9373372237
+Physiology,Heart rate (bpm),Change from first 15 minutes,T1,Difference,Morning,45–59,45,9,-2.801666667,-7.866652504,2.263319171,-0.3838151392,-1.09802029,0.271359139
+Physiology,Heart rate (bpm),Change from first 15 minutes,T2,Difference,Morning,45–59,45,11,2.3675,-3.104742638,7.839742638,0.2681961491,-0.3203750885,0.8879711248
+Physiology,Heart rate (bpm),Change from first 15 minutes,T3,Difference,Morning,45–59,45,11,-1.530681818,-4.98558403,1.924220394,-0.2746483914,-0.8954500402,0.3141690601
+Physiology,Heart rate (bpm),Change from first 15 minutes,T4,Difference,Morning,45–59,45,9,-1.201666667,-3.48717963,1.083846297,-0.3648246704,-1.074504433,0.2889466223
+Physiology,Heart rate (bpm),Change from first 15 minutes,T1,Difference,Afternoon,45–59,45,11,-1.978863636,-4.445001626,0.4872743537,-0.4974236045,-1.162861769,0.1076897305
+Physiology,Heart rate (bpm),Change from first 15 minutes,T2,Difference,Afternoon,45–59,45,11,-2.321136364,-7.966599319,3.324326591,-0.2548760272,-0.8725804553,0.3332296988
+Physiology,Heart rate (bpm),Change from first 15 minutes,T3,Difference,Afternoon,45–59,45,11,-2.490227273,-6.01016632,1.029711774,-0.4385627463,-1.090518976,0.1608401721
+Physiology,Heart rate (bpm),Change from first 15 minutes,T4,Difference,Afternoon,45–59,45,11,-1.486590909,-3.566960658,0.5937788399,-0.4429746139,-1.095900686,0.156823043
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Morning,45–59,45,9,6.499722222,0.1401386587,12.85930579,0.7091694063,0.01269637639,1.522731045
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Afternoon,45–59,45,11,-0.3422727273,-7.695065432,7.010519977,-0.02885678003,-0.6216084048,0.5606038609
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Available times averaged,45–59,45,11,1.955340909,-2.334444009,6.245125827,0.2825627211,-0.3065750824,0.9046447578
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Morning,45–59,45,9,1.6175,-5.250186576,8.485186576,0.1634246998,-0.4835365439,0.8347018655
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Afternoon,45–59,45,11,-0.5113636364,-4.518512243,3.495784971,-0.07910834312,-0.6757399805,0.5084868937
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Available times averaged,45–59,45,11,0.5328409091,-2.251898289,3.317580107,0.1186153592,-0.4681553063,0.7189661926
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Morning,45–59,45,7,2.879285714,-5.29193776,11.05050919,0.2830741078,-0.4489842669,1.075825007
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Afternoon,45–59,45,11,0.4922727273,-2.146707019,3.131252473,0.1156372126,-0.4711761619,0.7156871063
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Available times averaged,45–59,45,11,1.335,-1.551508618,4.221508618,0.286705684,-0.3026078401,0.909467212
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Morning,45–59,45,11,-3.898181818,-11.63979309,3.84342945,-0.3121466131,-0.9392193606,0.2783657492
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Afternoon,45–59,45,11,-0.1690909091,-6.672426964,6.334245146,-0.01611802995,-0.6080366294,0.5739626941
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Available times averaged,45–59,45,11,-2.033636364,-6.175101924,2.107829196,-0.3044017469,-0.9301368692,0.2857239656
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Morning,45–59,45,9,-2.758055556,-9.146172885,3.630061774,-0.2995808158,-0.9948809064,0.3503321653
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Afternoon,45–59,45,11,0.8345454545,-5.171007236,6.840098145,0.08614397544,-0.5012633885,0.6833947669
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Available times averaged,45–59,45,11,-0.8077272727,-4.653157728,3.037703183,-0.1302110021,-0.7317655567,0.456423341
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Morning,45–59,45,9,0.3463888889,-3.668118317,4.360896095,0.0598708721,-0.5898089583,0.7183959571
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Afternoon,45–59,45,11,1.003636364,-3.569807575,5.577080303,0.1360382148,-0.4505455645,0.7382169016
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Available times averaged,45–59,45,11,0.3351136364,-3.353728424,4.023955697,0.05631575813,-0.5320113067,0.6510698223
+Physiology,Heart rate (bpm),Change from first 15 minutes,T1,Difference,Morning,60–74,60,9,-4.239166667,-8.632055683,0.1537223493,-0.6695979783,-1.469047979,0.02028139948
+Physiology,Heart rate (bpm),Change from first 15 minutes,T2,Difference,Morning,60–74,60,11,-1.105909091,-5.265041875,3.053223693,-0.1648331423,-0.770284662,0.4216755577
+Physiology,Heart rate (bpm),Change from first 15 minutes,T3,Difference,Morning,60–74,60,11,-1.494772727,-4.569431361,1.579885907,-0.3013742593,-0.9265924821,0.2886054537
+Physiology,Heart rate (bpm),Change from first 15 minutes,T4,Difference,Morning,60–74,60,10,-2.71475,-4.648928631,-0.7805713685,-0.9175775524,-1.756396807,-0.2165079778
+Physiology,Heart rate (bpm),Change from first 15 minutes,T1,Difference,Afternoon,60–74,60,11,-2.257727273,-4.368041215,-0.1474133304,-0.6632118946,-1.372598381,-0.03719732187
+Physiology,Heart rate (bpm),Change from first 15 minutes,T2,Difference,Afternoon,60–74,60,11,-2.996590909,-6.094922326,0.1017405076,-0.599552865,-1.29106585,0.01763844342
+Physiology,Heart rate (bpm),Change from first 15 minutes,T3,Difference,Afternoon,60–74,60,11,-2.846136364,-6.401358445,0.7090857173,-0.4962686775,-1.161431156,0.108723528
+Physiology,Heart rate (bpm),Change from first 15 minutes,T4,Difference,Afternoon,60–74,60,11,-2.215909091,-4.883355846,0.4515376642,-0.5149725447,-1.184653645,0.09202501596
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Morning,60–74,60,9,3.831666667,-2.188229741,9.851563074,0.4416544152,-0.2185381594,1.170563906
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Afternoon,60–74,60,11,-0.7388636364,-4.855096437,3.377369164,-0.111273631,-0.7108886509,0.4756080194
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Available times averaged,60–74,60,11,0.7698863636,-2.605373277,4.145146005,0.1413993251,-0.4451484941,0.7441635773
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Morning,60–74,60,9,3.258333333,-1.679032202,8.195698869,0.4579141918,-0.203885383,1.191202559
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Afternoon,60–74,60,11,-0.5884090909,-4.907136015,3.730317833,-0.0844600872,-0.6815609905,0.5029906151
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Available times averaged,60–74,60,11,1.275340909,-1.065280068,3.615961886,0.3377715708,-0.2541536681,0.9694261421
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Morning,60–74,60,8,1.5734375,-2.732796042,5.879671042,0.2713196534,-0.4151767303,1.005829703
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Afternoon,60–74,60,11,0.04181818182,-3.267354189,3.350990553,0.007833821158,-0.5826823581,0.5992432076
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Available times averaged,60–74,60,11,0.5173863636,-2.442009049,3.476781776,0.1083776869,-0.4785530214,0.7077080757
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Morning,60–74,60,11,-0.3888636364,-5.771519122,4.99379185,-0.04478459435,-0.6386632722,0.5439848313
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Afternoon,60–74,60,11,0.1504545455,-3.747163071,4.048072162,0.02392951955,-0.5657638596,0.6163517407
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Available times averaged,60–74,60,11,-0.1192045455,-3.339160277,3.100751186,-0.02294937226,-0.6153071503,0.5667913722
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Morning,60–74,60,10,-1.88425,-6.40919549,2.64069549,-0.2722291905,-0.9245703942,0.3443358346
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Afternoon,60–74,60,11,0.7806818182,-3.144476212,4.705839848,0.1232948152,-0.463415105,0.7241252873
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Available times averaged,60–74,60,11,-0.5715909091,-3.286379854,2.143198036,-0.1305200215,-0.7321073512,0.4561113394
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Morning,60–74,60,10,-1.403,-5.349010234,2.543010234,-0.232438992,-0.8781430732,0.3828868267
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Afternoon,60–74,60,11,0.6302272727,-5.027337807,6.287792352,0.06905506373,-0.5188397036,0.664834408
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Available times averaged,60–74,60,11,-0.4117045455,-3.180751458,2.357342367,-0.09216865376,-0.6899644943,0.4950920196
+Physiology,Heart rate (bpm),Change from first 15 minutes,T1,Difference,Morning,75–89,75,9,-4.328055556,-8.192568407,-0.4635427043,-0.7771090099,-1.616048088,-0.06843602806
+Physiology,Heart rate (bpm),Change from first 15 minutes,T2,Difference,Morning,75–89,75,11,-1.315227273,-5.668045225,3.03759068,-0.1873088069,-0.7955328472,0.3993412134
+Physiology,Heart rate (bpm),Change from first 15 minutes,T3,Difference,Morning,75–89,75,10,-3.74775,-7.61987403,0.1243740303,-0.6327481331,-1.372703364,0.01789852422
+Physiology,Heart rate (bpm),Change from first 15 minutes,T4,Difference,Morning,75–89,75,10,-3.33425,-6.805972218,0.1374722185,-0.6278598481,-1.366322489,0.02208073862
+Physiology,Heart rate (bpm),Change from first 15 minutes,T1,Difference,Afternoon,75–89,75,11,-1.544318182,-6.622526773,3.53389041,-0.1885185733,-0.7968972581,0.3981439752
+Physiology,Heart rate (bpm),Change from first 15 minutes,T2,Difference,Afternoon,75–89,75,11,-5.12,-8.646672069,-1.593327931,-0.8999798344,-1.685454554,-0.2335358203
+Physiology,Heart rate (bpm),Change from first 15 minutes,T3,Difference,Afternoon,75–89,75,11,-4.278181818,-7.887950329,-0.6684133073,-0.7346961791,-1.465532728,-0.09768010084
+Physiology,Heart rate (bpm),Change from first 15 minutes,T4,Difference,Afternoon,75–89,75,11,-3.008181818,-5.268204346,-0.7481592901,-0.825123981,-1.585031932,-0.1726587483
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Morning,75–89,75,9,4.304444444,-0.9378851635,9.546774052,0.5697399286,-0.1053081945,1.335935149
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Afternoon,75–89,75,11,-3.575681818,-10.00942802,2.858064386,-0.3445266623,-0.9774287816,0.2478048464
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Available times averaged,75–89,75,11,-0.4621590909,-3.405472579,2.481154397,-0.09733810238,-0.6956125559,0.4898071094
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Morning,75–89,75,8,1.639375,-4.763566983,8.042316983,0.1901201191,-0.4948697201,0.9083795405
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Afternoon,75–89,75,11,-2.733863636,-8.527479871,3.059752599,-0.2925196328,-0.9162453984,0.2970497432
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Available times averaged,75–89,75,11,-0.3157954545,-3.087618888,2.456027979,-0.07062658515,-0.6665366453,0.5172189434
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Morning,75–89,75,8,0.7396875,-3.194531355,4.673906355,0.1396108273,-0.5458790788,0.8494048005
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Afternoon,75–89,75,11,-1.463863636,-7.870300357,4.942573084,-0.1416484993,-0.744440232,0.4448978943
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Available times averaged,75–89,75,11,-0.1190909091,-2.777526671,2.539344853,-0.02777028492,-0.6204484932,0.561740907
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Morning,75–89,75,10,-2.7605,-6.720557596,1.199557596,-0.4557175655,-1.146716145,0.1733804166
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Afternoon,75–89,75,11,0.8418181818,-3.961589465,5.645225828,0.1086417499,-0.4782843611,0.7079979609
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Available times averaged,75–89,75,11,-1.153409091,-4.515423094,2.208604912,-0.2126727015,-0.8242545026,0.3743442072
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Morning,75–89,75,10,-2.146,-6.963838493,2.671838493,-0.2911970695,-0.9469257819,0.3261523168
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Afternoon,75–89,75,11,2.111818182,-2.067848821,6.291485185,0.3132151336,-0.2773520534,0.9404741513
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Available times averaged,75–89,75,11,0.2045454545,-2.983820853,3.392911762,0.03976944383,-0.5492075691,0.633282986
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Morning,75–89,75,9,0.9472222222,-4.520982641,6.415427086,0.1201962656,-0.5273589532,0.7855689554
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Afternoon,75–89,75,11,1.27,-3.60906673,6.14906673,0.1613596186,-0.4251428045,0.7663996942
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Available times averaged,75–89,75,11,2.148863636,-2.228422639,6.526149912,0.3043209156,-0.2858008612,0.9300421934
+Physiology,Heart rate (bpm),Change from first 15 minutes,T1,Difference,Morning,90–104,90,9,-4.066388889,-8.155222681,0.02244490345,-0.6900702841,-1.496757473,0.003171737047
+Physiology,Heart rate (bpm),Change from first 15 minutes,T2,Difference,Morning,90–104,90,11,-0.9190909091,-5.381539341,3.543357523,-0.1276771429,-0.7289643157,0.4589829254
+Physiology,Heart rate (bpm),Change from first 15 minutes,T3,Difference,Morning,90–104,90,10,-5.8725,-10.20135445,-1.543645552,-0.8868691777,-1.714007108,-0.1920350314
+Physiology,Heart rate (bpm),Change from first 15 minutes,T4,Difference,Morning,90–104,90,10,-1.9585,-6.30255878,2.38555878,-0.2947388621,-0.951116007,0.3227706215
+Physiology,Heart rate (bpm),Change from first 15 minutes,T1,Difference,Afternoon,90–104,90,11,-2.278181818,-6.188560965,1.632197329,-0.361158141,-0.9972019325,0.232232983
+Physiology,Heart rate (bpm),Change from first 15 minutes,T2,Difference,Afternoon,90–104,90,11,-3.282727273,-7.90948166,1.344027114,-0.439831423,-1.092065857,0.1596844443
+Physiology,Heart rate (bpm),Change from first 15 minutes,T3,Difference,Afternoon,90–104,90,11,-4.398636364,-8.449963298,-0.3473094293,-0.6730520705,-1.385306716,-0.04559001726
+Physiology,Heart rate (bpm),Change from first 15 minutes,T4,Difference,Afternoon,90–104,90,11,-1.941363636,-4.691569294,0.808842021,-0.4375922433,-1.089336028,0.1617245791
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Morning,90–104,90,9,3.716944444,-2.143600026,9.577488915,0.4400803502,-0.2199611461,1.168571578
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Afternoon,90–104,90,11,-1.004545455,-5.998184461,3.989093552,-0.1247039887,-0.7256805235,0.4619891596
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Available times averaged,90–104,90,11,0.5206818182,-2.854856671,3.896220307,0.09562187253,-0.4915606077,0.6937363087
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Morning,90–104,90,8,-1.405625,-8.641072808,5.829822808,-0.1442558367,-0.8547755033,0.5411406615
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Afternoon,90–104,90,11,-2.120454545,-6.16013806,1.919228969,-0.3253939852,-0.954805553,0.2658233161
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Available times averaged,90–104,90,11,-1.588636364,-4.639658416,1.462385689,-0.3227803203,-0.9517253762,0.2682935634
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Morning,90–104,90,8,2.2640625,-2.51454397,7.04266897,0.3518167247,-0.3388334176,1.105602733
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Afternoon,90–104,90,11,0.3368181818,-4.653841463,5.327477826,0.04183747542,-0.5470528195,0.6355004399
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Available times averaged,90–104,90,11,1.417386364,-2.690009679,5.524782406,0.2139191014,-0.3731214493,0.8256721502
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Morning,90–104,90,10,-4.752,-11.55018333,2.046183326,-0.4569756714,-1.148283413,0.1722445612
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Afternoon,90–104,90,11,-1.115909091,-5.808908187,3.577090005,-0.1474029723,-0.7508358871,0.4391165526
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Available times averaged,90–104,90,11,-3.269090909,-7.278478139,0.7402963208,-0.5054484753,-1.17281434,0.1005163463
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Morning,90–104,90,10,-1.404,-6.552664664,3.744664664,-0.1782715418,-0.8159704392,0.4362755615
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Afternoon,90–104,90,11,1.341363636,-3.801250285,6.483977558,0.1616927335,-0.42481011,0.7667720692
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Available times averaged,90–104,90,11,-0.004090909091,-3.233953533,3.225771715,-0.0007851699564,-0.5917814223,0.5901215595
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Morning,90–104,90,9,3.76,-3.581374606,11.10137461,0.3553811047,-0.2977387383,1.062867043
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Afternoon,90–104,90,11,2.457272727,-2.848475349,7.763020803,0.2871009509,-0.3022296253,0.9099276384
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Available times averaged,90–104,90,11,3.245909091,-1.240488899,7.73230708,0.4485041342,-0.1517959892,1.102655148
+Physiology,Heart rate (bpm),Change from first 15 minutes,T1,Difference,Morning,105–119,105,9,-5.854722222,-10.24325043,-1.466194016,-0.9257021536,-1.824741729,-0.1868193642
+Physiology,Heart rate (bpm),Change from first 15 minutes,T2,Difference,Morning,105–119,105,10,-3.35325,-8.359122916,1.652622916,-0.43792086,-1.124608469,0.1894982067
+Physiology,Heart rate (bpm),Change from first 15 minutes,T3,Difference,Morning,105–119,105,10,-5.18775,-8.523498433,-1.852001567,-1.016705723,-1.894678851,-0.2943653415
+Physiology,Heart rate (bpm),Change from first 15 minutes,T4,Difference,Morning,105–119,105,10,-4.7895,-8.298622542,-1.280377458,-0.8922800084,-1.72146002,-0.1963598941
+Physiology,Heart rate (bpm),Change from first 15 minutes,T1,Difference,Afternoon,105–119,105,10,-4.90275,-8.268543356,-1.536956644,-0.9522737637,-1.804553003,-0.2439527844
+Physiology,Heart rate (bpm),Change from first 15 minutes,T2,Difference,Afternoon,105–119,105,11,-6.764318182,-11.03686324,-2.491773127,-0.9814434308,-1.796146718,-0.2986665299
+Physiology,Heart rate (bpm),Change from first 15 minutes,T3,Difference,Afternoon,105–119,105,11,-5.169318182,-8.438422339,-1.900214024,-0.9802399592,-1.794501438,-0.2977123723
+Physiology,Heart rate (bpm),Change from first 15 minutes,T4,Difference,Afternoon,105–119,105,11,-0.6677272727,-4.632013505,3.296558959,-0.1044147869,-0.7033608203,0.4825879055
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Morning,105–119,105,9,2.91,-1.479917312,7.299917312,0.459960484,-0.2020472863,1.193807431
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Afternoon,105–119,105,10,-2.301,-7.953729922,3.351729922,-0.2661141098,-0.9173938871,0.3502244713
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Available times averaged,105–119,105,11,-0.3468181818,-4.524412975,3.830776611,-0.0514639883,-0.6458436392,0.5370432755
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Morning,105–119,105,8,0.9884375,-6.837623496,8.814498496,0.0937854187,-0.5931514078,0.7969931191
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Afternoon,105–119,105,10,-0.782,-5.830418733,4.266418733,-0.1012653582,-0.7296432749,0.5140445188
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Available times averaged,105–119,105,11,0.7478409091,-2.863476536,4.359158354,0.1283723373,-0.4582804472,0.7297326275
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Morning,105–119,105,8,1.0203125,-4.136795308,6.177420308,0.1469116828,-0.5384357652,0.8578510826
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Afternoon,105–119,105,10,3.7115,-1.078367192,8.501367192,0.5065653881,-0.127840229,1.210515384
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Available times averaged,105–119,105,11,2.466477273,-0.7027593388,5.635713884,0.4824478212,-0.121122672,1.144345492
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Morning,105–119,105,9,-1.481944444,-9.74996867,6.786079781,-0.124369548,-0.790275888,0.5230949184
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Afternoon,105–119,105,11,1.595,-2.684848505,5.874848505,0.2310256424,-0.356392027,0.8451879958
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Available times averaged,105–119,105,11,0.5532954545,-4.062865106,5.169456015,0.07430261387,-0.513431237,0.670522076
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Morning,105–119,105,9,-1.9775,-6.478062071,2.523062071,-0.3048832812,-1.001283698,0.3452863688
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Afternoon,105–119,105,11,6.096590909,0.01132349441,12.18185832,0.6210624639,0.0009965656022,1.318480473
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Available times averaged,105–119,105,11,2.979772727,-1.77184869,7.731394144,0.3887489289,-0.2065836572,1.030222831
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Morning,105–119,105,9,1.263333333,-4.318885572,6.845552239,0.15703446,-0.4899666424,0.8273862657
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Afternoon,105–119,105,11,4.501590909,-1.882143348,10.88532517,0.4371385636,-0.162138103,1.088783147
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Available times averaged,105–119,105,11,3.566704545,-1.077564183,8.210973273,0.4760775364,-0.1268550723,1.136491811
+Physiology,Heart rate (bpm),Change from first 15 minutes,T1,Difference,Morning,120–134,120,8,-5.4190625,-12.26230311,1.424178109,-0.5880194429,-1.415452197,0.1283756576
+Physiology,Heart rate (bpm),Change from first 15 minutes,T2,Difference,Morning,120–134,120,11,-4.365909091,-7.417052479,-1.314765703,-0.8870333867,-1.66799455,-0.2230799603
+Physiology,Heart rate (bpm),Change from first 15 minutes,T3,Difference,Morning,120–134,120,10,-3.2495,-6.09113004,-0.40786996,-0.7475814658,-1.524700674,-0.07870816899
+Physiology,Heart rate (bpm),Change from first 15 minutes,T4,Difference,Morning,120–134,120,10,-2.9215,-5.379598049,-0.463401951,-0.7769913933,-1.564244494,-0.1029701134
+Physiology,Heart rate (bpm),Change from first 15 minutes,T1,Difference,Afternoon,120–134,120,10,-6.393,-8.849902525,-3.936097475,-1.701086106,-2.892910977,-0.7960124583
+Physiology,Heart rate (bpm),Change from first 15 minutes,T2,Difference,Afternoon,120–134,120,10,-3.616,-7.841789253,0.6097892534,-0.5594098474,-1.277786697,0.08128300594
+Physiology,Heart rate (bpm),Change from first 15 minutes,T3,Difference,Afternoon,120–134,120,11,-2.675,-8.038412377,2.688412377,-0.3091793588,-0.9357370307,0.281182637
+Physiology,Heart rate (bpm),Change from first 15 minutes,T4,Difference,Afternoon,120–134,120,11,-4.075454545,-7.031103544,-1.119805547,-0.8547735831,-1.624652911,-0.1968949023
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Morning,120–134,120,8,1.5734375,-5.002198641,8.149073641,0.1776810284,-0.5073273414,0.8937382699
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Afternoon,120–134,120,9,2.600555556,-2.827260339,8.02837145,0.3324489004,-0.3192187707,1.03476518
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Available times averaged,120–134,120,10,1.894875,-1.467846263,5.257596263,0.3683826906,-0.253403685,1.039362698
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Morning,120–134,120,7,2.703571429,-5.452524326,10.85966718,0.2662919299,-0.4651904291,1.054709106
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Afternoon,120–134,120,10,3.544,-1.960038762,9.048038762,0.4209415047,-0.2049644913,1.103625506
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Available times averaged,120–134,120,10,3.293,0.8978827108,5.688117289,0.8988235951,0.2015828475,1.730482509
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Morning,120–134,120,7,2.8725,-6.232662169,11.97766217,0.2534398046,-0.4776885374,1.038643899
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Afternoon,120–134,120,10,1.87775,-2.020355201,5.775855201,0.3149152808,-0.3035871809,0.9750812926
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Available times averaged,120–134,120,10,1.90475,-1.222415257,5.031915257,0.3981957949,-0.2258214726,1.075685886
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Morning,120–134,120,10,0.751,-4.464113359,5.966113359,0.09414249494,-0.5213518132,0.7217805874
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Afternoon,120–134,120,10,0.6605,-4.757772854,6.078772854,0.07969323748,-0.5362354295,0.7058940654
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Available times averaged,120–134,120,11,-0.1293181818,-4.200819189,3.942182825,-0.01968942072,-0.6118354457,0.5702114121
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Morning,120–134,120,10,1.3455,-2.470633326,5.161633326,0.2304993379,-0.3847803444,0.8758962049
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Afternoon,120–134,120,10,-0.0485,-3.602881343,3.505881343,-0.008920459741,-0.6293052333,0.610316681
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Available times averaged,120–134,120,11,0.2711363636,-2.880074525,3.422347253,0.05333818021,-0.5350984551,0.6478614138
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Morning,120–134,120,9,0.495,-3.932395844,4.922395844,0.0775783823,-0.571318912,0.7379457159
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Afternoon,120–134,120,11,-1.400454545,-7.615226835,4.814317744,-0.1396920506,-0.7422686453,0.4468661239
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Available times averaged,120–134,120,11,-0.1070454545,-4.562861829,4.34877092,-0.01489254226,-0.6067342003,0.575250997
+Physiology,Heart rate (bpm),Change from first 15 minutes,T1,Difference,Morning,135–149,135,8,-7.2209375,-11.77007847,-2.671796532,-1.178673522,-2.275930242,-0.3329232132
+Physiology,Heart rate (bpm),Change from first 15 minutes,T2,Difference,Morning,135–149,135,11,-4.927045455,-8.562328718,-1.291762191,-0.8401874838,-1.605135344,-0.1849926126
+Physiology,Heart rate (bpm),Change from first 15 minutes,T3,Difference,Morning,135–149,135,10,-5.79625,-10.52300555,-1.069494453,-0.801666039,-1.597603577,-0.1231836347
+Physiology,Heart rate (bpm),Change from first 15 minutes,T4,Difference,Morning,135–149,135,10,-3.982,-7.198007443,-0.7659925566,-0.8094569012,-1.608170233,-0.1295396082
+Physiology,Heart rate (bpm),Change from first 15 minutes,T1,Difference,Afternoon,135–149,135,11,-4.919772727,-8.425774849,-1.413770606,-0.8698828362,-1.644922807,-0.2091825589
+Physiology,Heart rate (bpm),Change from first 15 minutes,T2,Difference,Afternoon,135–149,135,11,-5.698636364,-8.543072555,-2.854200172,-1.241945805,-2.158430893,-0.5001944781
+Physiology,Heart rate (bpm),Change from first 15 minutes,T3,Difference,Afternoon,135–149,135,11,-3.974090909,-7.259043486,-0.6891383323,-0.74995739,-1.4855531,-0.1104503848
+Physiology,Heart rate (bpm),Change from first 15 minutes,T4,Difference,Afternoon,135–149,135,10,-4.74925,-8.273651661,-1.224848339,-0.8809457277,-1.705856164,-0.1872941112
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Morning,135–149,135,8,2.870625,-1.040008118,6.781258118,0.5450780899,-0.1652651723,1.357340137
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Afternoon,135–149,135,11,-0.7788636364,-5.555944299,3.998217026,-0.1010710434,-0.6996973938,0.4859967543
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Available times averaged,135–149,135,11,0.7634090909,-2.11037856,3.637196742,0.1646760908,-0.4218322351,0.770108909
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Morning,135–149,135,7,1.405,-7.108612853,9.918612853,0.1325759964,-0.5990809907,0.892098631
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Afternoon,135–149,135,11,0.9456818182,-3.823507439,5.714871075,0.1229216491,-0.4637928304,0.7237135678
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Available times averaged,135–149,135,11,2.067272727,-1.136815043,5.271360497,0.3999643348,-0.19622193,1.043722656
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Morning,135–149,135,7,3.759642857,-2.008143742,9.527429456,0.5236485206,-0.2296656883,1.395031397
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Afternoon,135–149,135,10,0.10525,-5.52651057,5.73701057,0.01221764329,-0.6068213342,0.6328284754
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Available times averaged,135–149,135,10,1.48975,-0.9447590638,3.924259064,0.4000474606,-0.2241175782,1.077953068
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Morning,135–149,135,10,-0.9875,-8.129167394,6.154167394,-0.09039554008,-0.7176527543,0.5252036437
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Afternoon,135–149,135,11,1.724545455,-2.895213181,6.34430409,0.2314106038,-0.3560166766,0.8456284388
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Available times averaged,135–149,135,11,-0.003409090909,-3.617738214,3.610920032,-0.000584707657,-0.5915694809,0.5903333988
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Morning,135–149,135,10,0.75575,-2.72476012,4.23626012,0.1419530652,-0.472675352,0.7749541144
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Afternoon,135–149,135,10,1.36675,-2.249809285,4.983309285,0.2470603279,-0.3686562213,0.8951291629
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Available times averaged,135–149,135,11,0.9040909091,-1.346153875,3.154335693,0.2490635846,-0.3388571798,0.8658852074
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Morning,135–149,135,9,2.215277778,-3.181612944,7.612168499,0.2848186607,-0.3644339708,0.9771197677
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Afternoon,135–149,135,10,-0.68925,-6.131306214,4.752806214,-0.08279865286,-0.7093012012,0.5330298362
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Available times averaged,135–149,135,11,0.8252272727,-3.36883469,5.019289235,0.1219738201,-0.4647524615,0.7226680519
+Physiology,Heart rate (bpm),Change from first 15 minutes,T1,Difference,Morning,150–164,150,9,-5.679166667,-11.27349072,-0.08484261359,-0.7044024666,-1.51623736,-0.008744244891
+Physiology,Heart rate (bpm),Change from first 15 minutes,T2,Difference,Morning,150–164,150,11,-2.158863636,-6.631136331,2.313409058,-0.2992435721,-0.9241000297,0.2906351282
+Physiology,Heart rate (bpm),Change from first 15 minutes,T3,Difference,Morning,150–164,150,10,-4.40725,-9.383836694,0.5693366941,-0.5789560972,-1.302910865,0.06425350437
+Physiology,Heart rate (bpm),Change from first 15 minutes,T4,Difference,Morning,150–164,150,10,-2.1305,-6.801155347,2.540155347,-0.2982038435,-0.9552201857,0.3194663904
+Physiology,Heart rate (bpm),Change from first 15 minutes,T1,Difference,Afternoon,150–164,150,11,-4.919090909,-8.699984342,-1.138197477,-0.8065258803,-1.56028694,-0.1573708634
+Physiology,Heart rate (bpm),Change from first 15 minutes,T2,Difference,Afternoon,150–164,150,11,-8.032272727,-10.70051504,-5.364030416,-1.866126479,-3.061501716,-0.9531330445
+Physiology,Heart rate (bpm),Change from first 15 minutes,T3,Difference,Afternoon,150–164,150,11,-6.904545455,-9.655677078,-4.153413831,-1.555792307,-2.60773331,-0.7321931013
+Physiology,Heart rate (bpm),Change from first 15 minutes,T4,Difference,Afternoon,150–164,150,10,-3.3095,-7.731861426,1.112861426,-0.4892351721,-1.188666694,0.1432778512
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Morning,150–164,150,9,4.588333333,1.231662974,7.945003692,0.9484842875,0.2045785333,1.857244855
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Afternoon,150–164,150,11,-3.113181818,-7.344374984,1.118011348,-0.4561099311,-1.111962878,0.1448953029
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Available times averaged,150–164,150,11,0.1071590909,-2.863656923,3.077975105,0.02236048195,-0.567408891,0.6146797141
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Morning,150–164,150,8,2.89125,-5.592108667,11.37460867,0.2530737809,-0.4328429064,0.9836502267
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Afternoon,150–164,150,11,-1.985454545,-5.716975379,1.746066288,-0.3298389763,-0.960049639,0.2616271034
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Available times averaged,150–164,150,11,0.2120454545,-3.617274997,4.041365907,0.0343269448,-0.5548857933,0.6274549149
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Morning,150–164,150,8,2.5678125,-6.673616214,11.80924121,0.2063257951,-0.4787408795,0.9275690894
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Afternoon,150–164,150,10,1.91625,-4.613733868,8.446233868,0.1918445999,-0.4227975119,0.83143735
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Available times averaged,150–164,150,11,2.044772727,-2.063823071,6.153368525,0.3085173,-0.2818115236,0.9349604874
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Morning,150–164,150,10,-1.266,-9.700501308,7.168501308,-0.09812593667,-0.7261752237,0.5172628195
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Afternoon,150–164,150,11,1.127727273,-2.16843553,4.423890076,0.21209153,-0.3749145338,0.8235936814
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Available times averaged,150–164,150,11,-0.16,-3.750493347,3.430493347,-0.02762445712,-0.6202928451,0.5618935528
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Morning,150–164,150,10,-0.26575,-8.088753526,7.557253526,-0.0222079907,-0.6435304453,0.5962570074
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Afternoon,150–164,150,10,4.8045,-0.8545227431,10.46352274,0.5550297701,-0.08511304339,1.272174335
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Available times averaged,150–164,150,11,1.687613636,-2.469853304,5.845080577,0.25163562,-0.3363656238,0.8688463342
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Morning,150–164,150,9,2.905277778,-3.431913201,9.242468757,0.3181081092,-0.3327461409,1.017305851
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Afternoon,150–164,150,10,4.036,-2.140338125,10.21233812,0.4271983963,-0.1992549954,1.111345225
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Available times averaged,150–164,150,11,3.501590909,-2.548600658,9.551782476,0.3587766545,-0.2344575925,0.9943644861
+Physiology,Heart rate (bpm),Change from first 15 minutes,T1,Difference,Morning,165–179,165,6,-3.852083333,-9.425176343,1.721009676,-0.6098476959,-1.610651259,0.2129121386
+Physiology,Heart rate (bpm),Change from first 15 minutes,T2,Difference,Morning,165–179,165,9,1.850833333,-7.353352474,11.05501914,0.1395294263,-0.5076657291,0.8074396975
+Physiology,Heart rate (bpm),Change from first 15 minutes,T3,Difference,Morning,165–179,165,10,-5.63575,-10.14107506,-1.130424936,-0.8177774072,-1.619472844,-0.1363139362
+Physiology,Heart rate (bpm),Change from first 15 minutes,T4,Difference,Morning,165–179,165,10,-4.9535,-8.114016853,-1.792983147,-1.024621764,-1.90581148,-0.3005112933
+Physiology,Heart rate (bpm),Change from first 15 minutes,T1,Difference,Afternoon,165–179,165,11,-5.384318182,-8.920651171,-1.847985193,-0.9438553883,-1.744898885,-0.2687534976
+Physiology,Heart rate (bpm),Change from first 15 minutes,T2,Difference,Afternoon,165–179,165,11,-3.298409091,-8.654073096,2.057254914,-0.3817852022,-1.021863046,0.2130359783
+Physiology,Heart rate (bpm),Change from first 15 minutes,T3,Difference,Afternoon,165–179,165,11,-7.058181818,-9.731603868,-4.384759768,-1.636640189,-2.725184289,-0.7904531172
+Physiology,Heart rate (bpm),Change from first 15 minutes,T4,Difference,Afternoon,165–179,165,11,-3.190909091,-6.226275227,-0.1555429547,-0.6516752727,-1.357734457,-0.02732972267
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Morning,165–179,165,4,7.411875,-5.100858186,19.92460819,0.682034436,-0.3163745244,2.113039556
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Afternoon,165–179,165,11,2.085909091,-4.953656077,9.125474259,0.1836865845,-0.4029289194,0.7914508996
+Physiology,Heart rate (bpm),Difference in change,T2 − T1,Difference,Available times averaged,165–179,165,11,3.399204545,-3.352817484,10.15122657,0.3120838852,-0.2784252697,0.9391457106
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Morning,165–179,165,6,-0.8079166667,-9.275167412,7.659334078,-0.08418721658,-0.8977349759,0.7071156122
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Afternoon,165–179,165,11,-1.673863636,-5.731059245,2.383331973,-0.2557537578,-0.8735925921,0.3323808614
+Physiology,Heart rate (bpm),Difference in change,T3 − T1,Difference,Available times averaged,165–179,165,11,-1.620340909,-5.577320206,2.336638387,-0.2538461112,-0.8713931951,0.3342260337
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Morning,165–179,165,5,-1.2795,-12.39071732,9.831717322,-0.1140834901,-1.016234946,0.7472113007
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Afternoon,165–179,165,11,2.193409091,-2.564222894,6.951041076,0.2857963577,-0.303478127,0.908408203
+Physiology,Heart rate (bpm),Difference in change,T4 − T1,Difference,Available times averaged,165–179,165,11,2.035454545,-2.873498556,6.944407647,0.2570398275,-0.3311375818,0.8750761152
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Morning,165–179,165,8,-9.883125,-23.42410922,3.657859216,-0.5419676857,-1.35316005,0.1679593332
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Afternoon,165–179,165,11,-3.759772727,-11.01075142,3.49120596,-0.3214347753,-0.950140636,0.2695661043
+Physiology,Heart rate (bpm),Difference in change,T3 − T2,Difference,Available times averaged,165–179,165,11,-7.071704545,-14.82142633,0.6780172357,-0.5656735756,-1.248171759,0.04721821222
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Morning,165–179,165,8,-8.1834375,-20.27040397,3.903528971,-0.5027450335,-1.300795497,0.2021973897
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Afternoon,165–179,165,11,0.1075,-5.803204667,6.018204667,0.01127449504,-0.5790577397,0.6028922655
+Physiology,Heart rate (bpm),Difference in change,T4 − T2,Difference,Available times averaged,165–179,165,11,-3.414886364,-9.513554144,2.683781417,-0.3471116387,-0.9804955204,0.2453790358
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Morning,165–179,165,9,1.019166667,-5.122075444,7.160408778,0.1151523658,-0.5325221556,0.7798904457
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Afternoon,165–179,165,11,3.867272727,-0.2476225262,7.982167981,0.582604603,-0.03240051,1.269563657
+Physiology,Heart rate (bpm),Difference in change,T4 − T3,Difference,Available times averaged,165–179,165,11,2.815340909,-0.3656428321,5.99632465,0.5486525946,-0.06218702119,1.226756591

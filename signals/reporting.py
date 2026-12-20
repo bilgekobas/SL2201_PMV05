@@ -92,9 +92,10 @@ def ordered(
     return ((pred - (Y[:, None] <= allcat[:-1])) ** 2).sum(1)
 
 
-def publish(a):
+def publish(a, d=None):
     m = a.m
-    d, _ = m.load()
+    if d is None:
+        d, _ = m.load()
     out = a.out
     primary = pd.read_csv(out / "session_contrasts.csv")
     paired = pd.read_csv(out / "session_effects.csv")

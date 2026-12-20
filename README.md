@@ -1,10 +1,20 @@
 # Physiological responses to slightly warm office cooling configurations
 
+## Current 15-minute analysis
+
+[Reproduction instructions and analysis notes](signals/paper/README.md) · [Full contrast table](signals/paper/all_contrasts.csv) · [Figures](signals/paper/figures)
+
+The current manuscript uses Empatica device HR alongside separate pulse quality checks, includes thermal preference in the ordinal mixed models and pools all endpoint votes in the figures. RMSSD is supplementary. The workflow below this block preserves the earlier analysis for comparison.
+
+![Thermal votes across all sessions](signals/paper/figures/Votes.svg)
+
+## Earlier workflow
+
 This repository accompanies a climate-chamber pilot comparing four office cooling configurations designed around a nominal predicted mean vote (PMV) of +0.5. Eleven adults (six male and five female) completed all four visits. Each visit included morning and afternoon sessions on the same date. The revised analysis uses minutes 0–179 of both exposures and keeps all 83 recorded endpoint questionnaires. T1 is the reference for scenario comparisons. Standard effective temperature (SET) is a complementary exposure metric.
 
 ## Reprocessed wrist signals
 
-The [new signal analysis](signals/README.md) includes raw preprocessing code, [processed measurements](signals/processed.csv), quality checks and [updated results](signals/results). Run these commands from the repository root with Python 3.12 in a virtual environment.
+The [previous signal analysis](signals/README.md) includes raw preprocessing code, [processed measurements](signals/processed.csv), quality checks and [updated results](signals/results). Run these commands from the repository root with Python 3.12 in a virtual environment.
 
 ```sh
 python -m pip install -r reproduction/requirements.txt

@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610"><rect width="100%" height="100%" fill="white"/><g font-family="Arial, sans-serif">
+<text x="30" y="40" fill="#182d38" font-size="28" font-weight="700" text-anchor="start">Additional endpoint ratings</text>
+<text x="30" y="74" fill="#526977" font-size="17" font-weight="400" text-anchor="start">All 83 responses. Boxes show quartiles and medians. Whiskers extend to the lowest and highest observed responses.</text>
+<text x="223" y="128" fill="#182d38" font-size="21" font-weight="700" text-anchor="middle">Thermal acceptability</text>
+<text x="223" y="161" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">1 clearly unacceptable to 4 clearly acceptable</text>
+<line x1="68.00" y1="426.00" x2="376.00" y2="426.00" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="58" y="431.0" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">1</text>
+<line x1="68.00" y1="349.00" x2="376.00" y2="349.00" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="58" y="354.0" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">2</text>
+<line x1="68.00" y1="272.00" x2="376.00" y2="272.00" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="58" y="277.0" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">3</text>
+<line x1="68.00" y1="195.00" x2="376.00" y2="195.00" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="58" y="200.0" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">4</text>
+<line x1="106.00" y1="349.00" x2="106.00" y2="195.00" stroke="#182d38" stroke-width="2" stroke-dasharray="none"/>
+<line x1="97.00" y1="349.00" x2="115.00" y2="349.00" stroke="#182d38" stroke-width="2" stroke-dasharray="none"/>
+<line x1="97.00" y1="195.00" x2="115.00" y2="195.00" stroke="#182d38" stroke-width="2" stroke-dasharray="none"/>
+<rect x="89" y="195.0" width="34" height="77.0" fill="#182d38"/>
+<line x1="86.00" y1="195.00" x2="126.00" y2="195.00" stroke="#e91858" stroke-width="4" stroke-dasharray="none"/>
+<text x="106" y="456" fill="#182d38" font-size="16" font-weight="700" text-anchor="middle">T1</text>
+<text x="106" y="481" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">n = 22</text>
+<line x1="183.00" y1="349.00" x2="183.00" y2="195.00" stroke="#176a91" stroke-width="2" stroke-dasharray="none"/>
+<line x1="174.00" y1="349.00" x2="192.00" y2="349.00" stroke="#176a91" stroke-width="2" stroke-dasharray="none"/>
+<line x1="174.00" y1="195.00" x2="192.00" y2="195.00" stroke="#176a91" stroke-width="2" stroke-dasharray="none"/>
+<rect x="166" y="195.0" width="34" height="77.0" fill="#176a91"/>
+<line x1="163.00" y1="195.00" x2="203.00" y2="195.00" stroke="#e91858" stroke-width="4" stroke-dasharray="none"/>
+<text x="183" y="456" fill="#176a91" font-size="16" font-weight="700" text-anchor="middle">T2</text>
+<text x="183" y="481" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">n = 21</text>
+<line x1="260.00" y1="426.00" x2="260.00" y2="195.00" stroke="#a16a08" stroke-width="2" stroke-dasharray="none"/>
+<line x1="251.00" y1="426.00" x2="269.00" y2="426.00" stroke="#a16a08" stroke-width="2" stroke-dasharray="none"/>
+<line x1="251.00" y1="195.00" x2="269.00" y2="195.00" stroke="#a16a08" stroke-width="2" stroke-dasharray="none"/>
+<rect x="243" y="195.0" width="34" height="77.0" fill="#a16a08"/>
+<line x1="240.00" y1="272.00" x2="280.00" y2="272.00" stroke="#e91858" stroke-width="4" stroke-dasharray="none"/>
+<text x="260" y="456" fill="#a16a08" font-size="16" font-weight="700" text-anchor="middle">T3</text>
+<text x="260" y="481" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">n = 19</text>
+<line x1="337.00" y1="426.00" x2="337.00" y2="195.00" stroke="#e91858" stroke-width="2" stroke-dasharray="none"/>
+<line x1="328.00" y1="426.00" x2="346.00" y2="426.00" stroke="#e91858" stroke-width="2" stroke-dasharray="none"/>
+<line x1="328.00" y1="195.00" x2="346.00" y2="195.00" stroke="#e91858" stroke-width="2" stroke-dasharray="none"/>
+<rect x="320" y="195.0" width="34" height="77.0" fill="#e91858"/>
+<line x1="317.00" y1="272.00" x2="357.00" y2="272.00" stroke="#182d38" stroke-width="4" stroke-dasharray="none"/>
+<text x="337" y="456" fill="#e91858" font-size="16" font-weight="700" text-anchor="middle">T4</text>
+<text x="337" y="481" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">n = 21</text>
+<text x="223" y="518" fill="#176a91" font-size="16" font-weight="700" text-anchor="middle">No pair with Holm p ≤ 0.10</text>
+<text x="617" y="128" fill="#182d38" font-size="21" font-weight="700" text-anchor="middle">Sleepiness (Aachen KSS)</text>
+<text x="617" y="161" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">1 extremely alert to 10 extremely sleepy</text>
+<line x1="462.00" y1="426.00" x2="770.00" y2="426.00" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="452" y="431.0" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">1</text>
+<line x1="462.00" y1="400.33" x2="770.00" y2="400.33" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="452" y="405.3333333333333" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">2</text>
+<line x1="462.00" y1="374.67" x2="770.00" y2="374.67" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="452" y="379.6666666666667" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">3</text>
+<line x1="462.00" y1="349.00" x2="770.00" y2="349.00" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="452" y="354.0" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">4</text>
+<line x1="462.00" y1="323.33" x2="770.00" y2="323.33" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="452" y="328.3333333333333" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">5</text>
+<line x1="462.00" y1="297.67" x2="770.00" y2="297.67" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="452" y="302.66666666666663" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">6</text>
+<line x1="462.00" y1="272.00" x2="770.00" y2="272.00" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="452" y="277.0" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">7</text>
+<line x1="462.00" y1="246.33" x2="770.00" y2="246.33" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="452" y="251.33333333333334" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">8</text>
+<line x1="462.00" y1="220.67" x2="770.00" y2="220.67" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="452" y="225.66666666666666" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">9</text>
+<line x1="462.00" y1="195.00" x2="770.00" y2="195.00" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="452" y="200.0" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">10</text>
+<line x1="500.00" y1="400.33" x2="500.00" y2="297.67" stroke="#182d38" stroke-width="2" stroke-dasharray="none"/>
+<line x1="491.00" y1="400.33" x2="509.00" y2="400.33" stroke="#182d38" stroke-width="2" stroke-dasharray="none"/>
+<line x1="491.00" y1="297.67" x2="509.00" y2="297.67" stroke="#182d38" stroke-width="2" stroke-dasharray="none"/>
+<rect x="483" y="349.0" width="34" height="25.666666666666686" fill="#182d38"/>
+<line x1="480.00" y1="374.67" x2="520.00" y2="374.67" stroke="#e91858" stroke-width="4" stroke-dasharray="none"/>
+<text x="500" y="456" fill="#182d38" font-size="16" font-weight="700" text-anchor="middle">T1</text>
+<text x="500" y="481" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">n = 22</text>
+<line x1="577.00" y1="400.33" x2="577.00" y2="220.67" stroke="#176a91" stroke-width="2" stroke-dasharray="none"/>
+<line x1="568.00" y1="400.33" x2="586.00" y2="400.33" stroke="#176a91" stroke-width="2" stroke-dasharray="none"/>
+<line x1="568.00" y1="220.67" x2="586.00" y2="220.67" stroke="#176a91" stroke-width="2" stroke-dasharray="none"/>
+<rect x="560" y="374.6666666666667" width="34" height="25.66666666666663" fill="#176a91"/>
+<line x1="557.00" y1="374.67" x2="597.00" y2="374.67" stroke="#e91858" stroke-width="4" stroke-dasharray="none"/>
+<text x="577" y="456" fill="#176a91" font-size="16" font-weight="700" text-anchor="middle">T2</text>
+<text x="577" y="481" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">n = 21</text>
+<line x1="654.00" y1="400.33" x2="654.00" y2="246.33" stroke="#a16a08" stroke-width="2" stroke-dasharray="none"/>
+<line x1="645.00" y1="400.33" x2="663.00" y2="400.33" stroke="#a16a08" stroke-width="2" stroke-dasharray="none"/>
+<line x1="645.00" y1="246.33" x2="663.00" y2="246.33" stroke="#a16a08" stroke-width="2" stroke-dasharray="none"/>
+<rect x="637" y="297.66666666666663" width="34" height="77.00000000000006" fill="#a16a08"/>
+<line x1="634.00" y1="349.00" x2="674.00" y2="349.00" stroke="#e91858" stroke-width="4" stroke-dasharray="none"/>
+<text x="654" y="456" fill="#a16a08" font-size="16" font-weight="700" text-anchor="middle">T3</text>
+<text x="654" y="481" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">n = 19</text>
+<line x1="731.00" y1="400.33" x2="731.00" y2="220.67" stroke="#e91858" stroke-width="2" stroke-dasharray="none"/>
+<line x1="722.00" y1="400.33" x2="740.00" y2="400.33" stroke="#e91858" stroke-width="2" stroke-dasharray="none"/>
+<line x1="722.00" y1="220.67" x2="740.00" y2="220.67" stroke="#e91858" stroke-width="2" stroke-dasharray="none"/>
+<rect x="714" y="297.66666666666663" width="34" height="77.00000000000006" fill="#e91858"/>
+<line x1="711.00" y1="349.00" x2="751.00" y2="349.00" stroke="#182d38" stroke-width="4" stroke-dasharray="none"/>
+<text x="731" y="456" fill="#e91858" font-size="16" font-weight="700" text-anchor="middle">T4</text>
+<text x="731" y="481" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">n = 21</text>
+<text x="617" y="518" fill="#176a91" font-size="16" font-weight="700" text-anchor="middle">No pair with Holm p ≤ 0.10</text>
+<text x="1011" y="128" fill="#182d38" font-size="21" font-weight="700" text-anchor="middle">Sweating</text>
+<text x="1011" y="161" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">0 none to 3 yes</text>
+<line x1="856.00" y1="426.00" x2="1164.00" y2="426.00" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="846" y="431.0" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">0</text>
+<line x1="856.00" y1="349.00" x2="1164.00" y2="349.00" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="846" y="354.0" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">1</text>
+<line x1="856.00" y1="272.00" x2="1164.00" y2="272.00" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="846" y="277.0" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">2</text>
+<line x1="856.00" y1="195.00" x2="1164.00" y2="195.00" stroke="#d9e3e9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="846" y="200.0" fill="#182d38" font-size="15" font-weight="400" text-anchor="end">3</text>
+<line x1="894.00" y1="426.00" x2="894.00" y2="272.00" stroke="#182d38" stroke-width="2" stroke-dasharray="none"/>
+<line x1="885.00" y1="426.00" x2="903.00" y2="426.00" stroke="#182d38" stroke-width="2" stroke-dasharray="none"/>
+<line x1="885.00" y1="272.00" x2="903.00" y2="272.00" stroke="#182d38" stroke-width="2" stroke-dasharray="none"/>
+<rect x="877" y="349.0" width="34" height="77.0" fill="#182d38"/>
+<line x1="874.00" y1="426.00" x2="914.00" y2="426.00" stroke="#e91858" stroke-width="4" stroke-dasharray="none"/>
+<text x="894" y="456" fill="#182d38" font-size="16" font-weight="700" text-anchor="middle">T1</text>
+<text x="894" y="481" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">n = 22</text>
+<line x1="971.00" y1="426.00" x2="971.00" y2="349.00" stroke="#176a91" stroke-width="2" stroke-dasharray="none"/>
+<line x1="962.00" y1="426.00" x2="980.00" y2="426.00" stroke="#176a91" stroke-width="2" stroke-dasharray="none"/>
+<line x1="962.00" y1="349.00" x2="980.00" y2="349.00" stroke="#176a91" stroke-width="2" stroke-dasharray="none"/>
+<rect x="954" y="426.0" width="34" height="1" fill="#176a91"/>
+<line x1="951.00" y1="426.00" x2="991.00" y2="426.00" stroke="#e91858" stroke-width="4" stroke-dasharray="none"/>
+<text x="971" y="456" fill="#176a91" font-size="16" font-weight="700" text-anchor="middle">T2</text>
+<text x="971" y="481" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">n = 21</text>
+<line x1="1048.00" y1="426.00" x2="1048.00" y2="272.00" stroke="#a16a08" stroke-width="2" stroke-dasharray="none"/>
+<line x1="1039.00" y1="426.00" x2="1057.00" y2="426.00" stroke="#a16a08" stroke-width="2" stroke-dasharray="none"/>
+<line x1="1039.00" y1="272.00" x2="1057.00" y2="272.00" stroke="#a16a08" stroke-width="2" stroke-dasharray="none"/>
+<rect x="1031" y="349.0" width="34" height="77.0" fill="#a16a08"/>
+<line x1="1028.00" y1="349.00" x2="1068.00" y2="349.00" stroke="#e91858" stroke-width="4" stroke-dasharray="none"/>
+<text x="1048" y="456" fill="#a16a08" font-size="16" font-weight="700" text-anchor="middle">T3</text>
+<text x="1048" y="481" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">n = 19</text>
+<line x1="1125.00" y1="426.00" x2="1125.00" y2="272.00" stroke="#e91858" stroke-width="2" stroke-dasharray="none"/>
+<line x1="1116.00" y1="426.00" x2="1134.00" y2="426.00" stroke="#e91858" stroke-width="2" stroke-dasharray="none"/>
+<line x1="1116.00" y1="272.00" x2="1134.00" y2="272.00" stroke="#e91858" stroke-width="2" stroke-dasharray="none"/>
+<rect x="1108" y="349.0" width="34" height="77.0" fill="#e91858"/>
+<line x1="1105.00" y1="349.00" x2="1145.00" y2="349.00" stroke="#182d38" stroke-width="4" stroke-dasharray="none"/>
+<text x="1125" y="456" fill="#e91858" font-size="16" font-weight="700" text-anchor="middle">T4</text>
+<text x="1125" y="481" fill="#526977" font-size="15" font-weight="400" text-anchor="middle">n = 21</text>
+<text x="1011" y="518" fill="#176a91" font-size="16" font-weight="700" text-anchor="middle">No pair with Holm p ≤ 0.10</text>
+</g></svg>

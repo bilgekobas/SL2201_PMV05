@@ -1,8 +1,18 @@
 # Reprocessed wrist signals
 
+## Current 15-minute analysis
+
+[Reproduction instructions and analysis notes](paper/README.md) · [Full contrast table](paper/all_contrasts.csv) · [Figures](paper/figures)
+
+The current manuscript uses Empatica device HR alongside separate pulse quality checks, includes thermal preference in the ordinal mixed models and pools all endpoint votes in the figures. RMSSD is supplementary. The workflow below this block preserves the earlier analysis for comparison.
+
+![Thermal votes across all sessions](paper/figures/Votes.svg)
+
+## Earlier workflow
+
 [Scenario plot](results/scenario.svg) · [Session contrasts](results/session_contrasts.csv) · [Processed values](processed.csv) · [Coverage by session](results/coverage.csv)
 
-## Effect sizes for the manuscript
+## Earlier effect sizes
 
 [All 42 contrasts](results/effect_sizes.csv) · [Paired effect plot](results/Figure_4.png) · [Changes from the first half-hour](results/Figure_5.png) · [Period effects](results/Figure_6.png)
 

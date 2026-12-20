@@ -106,25 +106,25 @@ def session_effects(session):
     return pd.DataFrame(output)
 
 
-def bin_effects(frames, width):
+def bin_effects(frames, width, reference=30, minimum=10):
     keys = [k for outcomes in trajectory.FAMILIES.values() for k in outcomes]
     d = frames[KEY+["time-elapsed",*keys]].copy()
     d["bin"] = (d["time-elapsed"]//width).astype(int)*width
-    first = d.loc[d["time-elapsed"].lt(REFERENCE_MINUTES)].groupby(KEY)[keys]
-    baseline = first.median().where(first.count().ge(10))
-    group = d.loc[d["bin"].ge(30)].groupby(KEY+["bin"])[keys]
-    follow = group.median().where(group.count().ge(10 if width==30 else 4))
+    first = d.loc[d["time-elapsed"].lt(reference)].groupby(KEY)[keys]
+    baseline = first.median().where(first.count().ge(minimum))
+    group = d.loc[d["bin"].ge(reference)].groupby(KEY+["bin"])[keys]
+    follow = group.median().where(group.count().ge(minimum if width==reference else 4))
     records = []
     for family,outcomes in trajectory.FAMILIES.items():
         for key,label in outcomes.items():
-            for start in range(30,180,width):
+            for start in range(reference,180,width):
                 after = follow[key].xs(start,level="bin")
                 delta = trajectory.transform(key,after)-trajectory.transform(key,baseline[key])
                 wide = delta.unstack(["scenario","cluster"])
                 window = f"{start}–{start+width-1}"
                 for period in PERIODS:
                     for sc in SCENARIOS:
-                        records.append(make_row(family,key,label,"Change from first 30 minutes",sc,
+                        records.append(make_row(family,key,label,f"Change from first {reference} minutes",sc,
                                                wide[sc,period],Time=period,Bin=window,Start=start))
                 for a,b in combinations(SCENARIOS,2):
                     by_period = pd.DataFrame({p:wide[b,p]-wide[a,p] for p in PERIODS})
