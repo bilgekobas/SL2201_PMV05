@@ -59,3 +59,7 @@ assert not any(
     for x in ["SL2201_", "part-id", "SESSIONDATA", "MINUTEDATA", "MODELDATA", "ARROWS"]
 )
 (dest / "overview.html").write_text(page, encoding="utf8")
+# Keep the offline download and the GitHub Pages entry point identical.
+site = Path(__file__).resolve().parents[1] / "docs"
+site.mkdir(exist_ok=True)
+(site / "index.html").write_bytes((dest / "overview.html").read_bytes())
