@@ -1,0 +1,6 @@
+method,starts,sessions,five_plus,median_window_span_minutes,sessions_with_30min
+rmssd,512,57,26,6.0,8
+ibi85,600,69,33,6.0,10
+ibi80,705,74,37,8.0,10
+bvp_matched,372,48,19,4.5,6
+ibi_matched,372,48,19,4.5,6
