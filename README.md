@@ -1,12 +1,20 @@
 # Physiological responses to slightly warm office cooling configurations
 
+[Download the interactive overview](https://github.com/bilgekobas/SL2201_PMV05/raw/refs/heads/main/signals/revision/overview.html)
+
+Save the HTML file and open it in a browser. It works offline. Compare T1–T4 across 88 sessions, 83 questionnaires and 14,878 eligible minutes. Filter by configuration, period or sex, switch signal resolution, or group the trend lines. The session table reports medians and cooling requests. Each signal has its own valid count.
+
+The sortable Table 5 and the AR(1) results use the full analysis samples and stay fixed when you filter the plots. Plot R² describes the displayed points and ignores repeated measurements. The page embeds selected processed observations without participant IDs, dates or absolute timestamps.
+
 ## Current manuscript
+
+[Table 5](signals/revision/table5.csv) · [Participant-level check](signals/revision/period_check.csv) · [Minute-level EDA sensitivity](signals/revision/serial/results.csv) · [Figure 8 • Thermal votes](signals/revision/Figures/Votes.svg)
 
 [Reproduce the revision](signals/revision/README.md) · [PMV sensitivity analyses](signals/revision/pmv_contrasts.csv) · [Current figures](signals/revision/Figures)
 
 The main analysis retains all 88 sessions. Supplementary Section S13 examines three symmetric ranges of achieved session PMV around +0.50. The main trajectories use 30-minute intervals, with 15-minute intervals in sensitivity analyses.
 
-[Figure 6a • Time of day](signals/revision/Figures/Figure-6a.svg) · [Figure 6b • Sex](signals/revision/Figures/Figure-6b.svg) · [Interaction tests](signals/revision/sex_omnibus.csv)
+[Figure 6 • Time of day](signals/revision/Figures/Figure-6.svg) · [Figure 7 • Sex](signals/revision/Figures/Figure-7.svg) · [Interaction tests](signals/revision/sex_omnibus.csv)
 
 The exploratory sex comparison separates differences in overall levels from differences in response across configurations. See [Tables S17–S21 and reproduction instructions](signals/revision/README.md#sex-and-period-comparisons).
 

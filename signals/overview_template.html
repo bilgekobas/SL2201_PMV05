@@ -1,0 +1,111 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Office cooling | Explore exposures</title>
+<style>
+*{box-sizing:border-box}body{font:15px Arial;color:#183748;background:#eef3f6;margin:0}main{max-width:1510px;margin:auto}header,section,nav{background:white;padding:18px 26px;margin:12px}h1,h2,p{margin:5px 0 10px}p,small{color:#486070;line-height:1.45}nav{display:flex;flex-wrap:wrap;gap:12px;align-items:end;position:sticky;top:0;z-index:3;box-shadow:0 2px 6px #13384a15}select,button{display:block;color:#183748;font:14px Arial;padding:8px;border:1px solid #acc1ce;border-radius:6px;background:white;margin-top:5px}label{font-weight:bold;font-size:12px}button{cursor:pointer}button:last-child{background:#183748;color:white}section{overflow:auto}canvas{display:block;width:100%;min-width:920px}#tip{position:fixed;pointer-events:none;background:#132f41;color:white;padding:10px;border-radius:5px;line-height:1.45;white-space:pre;z-index:6}.print{display:none}
+@page{size:landscape;margin:7mm}@media print{body{background:white}header,nav,#tip,.screen{display:none!important}.print{display:block}section{height:175mm;margin:0;padding:0;overflow:hidden;break-inside:avoid;break-after:page}section:last-child{break-after:auto}canvas{min-width:0;width:100%;height:172mm;object-fit:contain}}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px}td,th{padding:10px 12px;text-align:right;white-space:nowrap}td:first-child,th:first-child{text-align:left}th{background:#183748;color:white}tr:nth-child(even){background:#eff6f8}tr:hover td{background:#dbf0ee}td.hit{color:#006452;font-weight:bold}#models select{display:inline-block}#models button{color:white;background:transparent;padding:0;border:0;margin:0;display:inline;font-weight:bold}#models th:nth-child(2),#models td:nth-child(2){text-align:left}h2{font-size:20px}a{color:#006464}#models{scroll-margin-top:100px}#summary p,#models p{font-size:14px} @media print{#summary,#models{height:auto;overflow:visible;break-inside:auto}td,th{font-size:10px;padding:4px}th,#models button{background:white;color:black;font-size:10px}tr{break-inside:avoid}}@media(max-width:850px){nav{position:static}section{padding:12px}} </style><main><header><h1>Office cooling and thermal responses</h1><p>Explore 11 participants across four configurations. Hover over points for readings. Choose a trend grouping to recolor the points and lines. R² describes the visible observations. It does not account for repeated measures or estimate prediction for new participants. A dash indicates fewer than three observations or no variation.</p><a href="#models">Jump to Table 5 and the AR(1) check ↓</a></header>
+<nav><label>Signal resolution<select id="res"><option>Session medians</option><option>All eligible minutes</option></select></label>
+<label>Trend lines<select id="fit"><option>Pooled</option><option>By configuration</option><option>By sex</option><option>By time of day</option><option>Sex × time of day</option><option>Off</option></select></label>
+<label>Configuration<select id="sc"><option value="">All</option><option>T1</option><option>T2</option><option>T3</option><option>T4</option></select></label>
+<label>Period<select id="per"><option value="">Both</option><option>Morning</option><option>Afternoon</option></select></label>
+<label>Sex<select id="sex"><option value="">Both</option><option value="F">Women</option><option value="M">Men</option></select></label><button id="reset">Reset</button><button id="print">Print selected views</button></nav>
+<section id="summary"><h2>Session overview</h2><p id="count"></p><table><thead><tr><th>Setting</th><th>Sessions</th><th>PMV</th><th>SET °C</th><th>Air °C</th><th>Operative °C</th><th>Wrist °C</th><th>EDA µS</th><th>HR bpm</th><th>Cooling requests</th></tr></thead><tbody id="counts"></tbody></table><p>Values are medians of session medians. Cooling requests count negative preference votes out of all responses. Signal resolution and trend settings apply only to the plots.</p></section><section id="signals"><canvas></canvas></section><section id="votes"><canvas></canvas></section><section id="models"><h2>Table 5 · Session model comparisons</h2><p>These estimates use all 88 sessions and stay fixed when the plot filters change. Select a heading to sort. The 21 likelihood-ratio tests share a Holm adjustment. Bold values meet the 0.05 criterion.</p>
+<label>Outcome <select id="response"><option value="">All outcomes</option></select></label>
+<table><thead><tr id="heads"></tr></thead><tbody id="modelrows"></tbody></table>
+<p>Each main effect is removed from the additive model, each two-way interaction from the model with all two-way interactions, and the three-way interaction from the full model. All models include visit order and participant and visit intercepts. EDA uses natural logs. ΔR²m is a change in marginal R². Changes across rows are not additive.</p>
+<h2>Minute-level EDA · Serial dependence</h2><p>Joint test of sex × period and configuration × sex × period, with four degrees of freedom. Matched models use 14,377 starts. Extended models use all 14,573 valid starts, adjust for visit order and add visit and session intercepts.</p>
+<table><thead><tr><th>Residual model</th><th>1-min ρ</th><th>LR</th><th>p</th><th>ΔR²m</th><th>Cohen’s f</th></tr></thead><tbody>ARROWS</tbody></table>
+<p>All data are embedded for offline use. The scatterplot R² and adjusted model results answer different questions. <a href="#summary">Back to overview ↑</a></p></section><div id="tip" hidden></div></main>
+<script>
+const sessions=SESSIONDATA,mins=MINUTEDATA,models=MODELDATA;
+const $=id=>document.getElementById(id),colors=['#17191c','#168989','#ce8100','#e91858'],ink='#183748',gray='#506878',linecol='#bacbd3';
+const X=[['PMV',.24,.71,[.3,.4,.5,.6,.7]],['SET (°C)',25.25,27.35,[25.5,26,26.5,27]],['Air temperature (°C)',26.45,32.7,[27,28,29,30,31,32]],['Operative temperature (°C)',26.45,32.7,[27,28,29,30,31,32]]];
+const XM=[['PMV',.13,.85,[.2,.35,.5,.65,.8]],['SET (°C)',24.9,27.8,[25,25.5,26,26.5,27,27.5]],...X.slice(2).map(([k])=>[k,25.8,33.4,[26,27,28,29,30,31,32,33]])];
+const Y=[['Wrist (°C)',30.5,36.5,[31,32,33,34,35,36]],['EDA (µS)',.1,30,[.1,.3,1,3,10,30]],['HR (bpm)',57,92,[60,70,80,90]]],
+YM=[['Wrist (°C)',29,38,[30,32,34,36,38]],['EDA (µS)',.045,32,[.05,.1,.3,1,3,10,30]],['HR (bpm)',46,170,[50,70,90,110,130,150,170]]],
+V=[['Sensation',-3.5,3.5,[-3,-2,-1,0,1,2,3]],['Discomfort',-.5,4.5,[0,1,2,3,4]],['Preference',-3.5,3.5,[-3,-2,-1,0,1,2,3]]];
+function regression(points){
+ if(points.length<3)return null;
+ let a=0,b=0,s=0,t=0,sy=0,l=Infinity,h=-Infinity,n=0;
+ for(let [x,y] of points){n++;let dx=x-a;sy+=(y-b)*(y-b)*(n-1)/n;a+=dx/n;b+=(y-b)/n;s+=dx*(x-a);t+=dx*(y-b);l=Math.min(l,x);h=Math.max(h,x)}
+ if(s<1e-12)return null;return [l,b+(l-a)*t/s,h,b+(h-a)*t/s,sy<1e-12?null:Math.min(1,t*t/(s*sy))]
+}
+function select(rows){return rows.filter(r=>['sc','per','sex'].every((id,i)=>!$(id).value||$(id).value===r[i]))}
+function draw(id,v,m){
+ const canvas=$(id).querySelector('canvas'),W=1260,H=915,c=canvas.getContext('2d'),rows=select(m?mins:sessions),hits=new Map(),mode=$('fit').selectedIndex;
+ canvas.width=W*2;canvas.height=H*2;c.scale(2,2);c.fillStyle='white';c.fillRect(0,0,W,H)
+ function txt(x,y,s,size=13,color=ink,bold=false,align='left'){c.fillStyle=color;c.font=(bold?'bold ':'')+size+'px Arial';c.textAlign=align;c.fillText(s,x,y)}
+ function line(x,y,a,b,color=linecol,w=1){c.beginPath();c.moveTo(x,y);c.lineTo(a,b);c.strokeStyle=color;c.lineWidth=w;c.stroke()}
+ function dot(x,y,r,color){c.beginPath();c.arc(x,y,r,0,7);c.fillStyle=color;c.fill()}
+ let subtitle=['sc','per','sex'].map(i=>$(i).value).filter(Boolean).join('   /   ')||'All configurations, periods and participants';
+ txt(16,21,'OFFICE COOLING     /     '+subtitle.toUpperCase(),12,gray,true);
+ txt(16,56,v?'Thermal votes and session exposures':m?'Minute-by-minute wrist signals':'Wrist signals and session exposures',27,ink,true);
+ const names=[['T1','T2','T3','T4'],['T1','T2','T3','T4'],['Women','Men'],['Morning','Afternoon'],['Women AM','Women PM','Men AM','Men PM'],['T1','T2','T3','T4']][mode];
+ const short=[['All'],names,['Women','Men'],['AM','PM'],['W AM','W PM','M AM','M PM'],[]][mode];
+ const palette=mode===2?['#e91858','#126b94']:mode===3?['#0b8487','#ad5a00']:mode===4?['#e91858','#802ca5','#168880','#244a9d']:colors;
+ names.forEach((name,i)=>{let x=1238-(names.length-i)*120;dot(x,46,5,palette[i]);txt(x+11,51,name,14,ink,true)})
+ txt(16,83,v?'One observation per completed questionnaire. Votes stay at session resolution. Negative preference scores request cooling.':m?rows.length.toLocaleString('en-US')+' eligible minutes. Each point pairs the signal with the exposure at that minute. Denser areas contain overlapping observations.':'Each point pairs the session median of a signal with the session median of an exposure. Conductance uses a logarithmic axis.',14,gray);
+ (m?XM:X).forEach(([xlabel,x0,x1,xt],j)=>{
+ const l=145+j*277,w=242,xx=x=>l+w*(x-x0)/(x1-x0);txt(l+w/2,115,xlabel,15,ink,true,'center');
+ (v?V:m?YM:Y).forEach(([name,low,high,ticks],i)=>{
+ const top=135+i*235,h=148,log=!v&&i===1,scale=x=>log?Math.log(x):x,yy=y=>top+h*(1-(y-scale(low))/(scale(high)-scale(low))),k=(v?10:7)+i;
+ line(l,top,l,top+h);line(l,top+h,l+w,top+h);
+ if(v)line(l,yy(0),l+w,yy(0),'#e2eaee');
+ if(j===0){c.setLineDash([4,3]);line(xx(.5),top,xx(.5),top+h,'#8ba3af');c.setLineDash([])}
+ for(let t of xt){let x=xx(t);line(x,top+h,x,top+h+4);txt(x,top+h+19,t,12,gray,false,'center')}
+ for(let t of ticks){let y=yy(scale(t));line(l-4,y,l,y);txt(l-7,y+4,t,12,gray,false,'right')}
+ const groups=[[],[],[],[]],all=[];c.save();c.beginPath();c.rect(l,top,w,h);c.clip();c.globalAlpha=m?.24:.74;
+ for(let r of rows){
+ if(r[k]==null||r[3+j]==null)continue;
+ let x=r[3+j],y=scale(r[k]),a=xx(x),b=yy(y+(v?((sessions.indexOf(r)*.618034)%1-.5)*.51:0)),g=mode===2?+(r[2]==="M"):mode===3?+(r[1]==="Afternoon"):mode===4?2*(r[2]==="M")+(r[1]==="Afternoon"):Number(r[0][1])-1;
+ all.push([x,y]);groups[g].push([x,y]);dot(a,b,m?1.32:3.4,palette[g]);
+ let key=Math.floor(a/10)+200*Math.floor(b/10);if(!hits.has(key))hits.set(key,[]);hits.get(key).push([a,b,r,j,k,name,xlabel])
+ }
+ c.globalAlpha=1;
+ const results=[];
+ if(mode!==5)(mode===0?[all]:groups).forEach((points,g)=>{
+ if(!points.length)return;
+ let p=regression(points),color=mode===0?ink:palette[g];
+ let r2=p?.[4],value=r2==null?'—':r2>0&&r2<.001?'<.001':r2.toFixed(3);
+ results.push([short[g],value,color,points.length]);
+ if(!p)return;let [a,b,x,y]=p;
+ line(xx(a),yy(b),xx(x),yy(y),'#ffffff',4.4);line(xx(a),yy(b),xx(x),yy(y),color,2.4)
+ });c.restore();
+ results.forEach(([label,value,color,n],ix)=>{
+  let x=l+ix%2*124,y=top+h+37+Math.floor(ix/2)*15;
+  if(results.length===1){txt(l+w/2,y,label+'   R² '+value+'   ·   n = '+n.toLocaleString('en-US'),12,color,true,'center')}
+  else{line(x,y-4,x+11,y-4,color,2.7);txt(x+15,y,label+'  R² '+value,11.7,color,true)}
+ });
+  if(!j){txt(10,top+73,name,14,ink,true);txt(10,top+93,'n = '+all.length.toLocaleString('en-US'),12,gray)}
+ })});
+ line(14,835,1240,835);
+ txt(15,859,mode===5?'Trend lines are off.':['Pooled','Configuration-specific','Sex-specific','Period-specific','Sex × period'][mode]+' least-squares lines use '+(v?'original scores before vertical jitter. Ordinal scores are treated as numeric for display only.':m?'each valid minute equally. EDA is fitted on the log scale. Longer records carry more weight.':'each session equally. EDA is fitted on the log scale.')+'',14,ink);
+ txt(15,884,'The dashed line marks PMV +0.50. Repeated observations from the same people are dependent. Slopes are descriptive and do not isolate exposure effects.',14,gray);
+ canvas.onpointermove=e=>{let b=canvas.getBoundingClientRect(),x=(e.clientX-b.left)*W/b.width,y=(e.clientY-b.top)*H/b.height,best=70,point;
+ for(let a=-1;a<=1;a++)for(let q=-1;q<=1;q++)for(let p of hits.get(Math.floor(x/10)+a+200*(Math.floor(y/10)+q))||[]){let dist=(p[0]-x)**2+(p[1]-y)**2;if(dist<best){point=p;best=dist}}
+ let tip=$('tip');tip.hidden=!point;if(!point)return;let [,,r,j,k,n,z]=point;tip.textContent=r.slice(0,3).join(' · ')+(m?' · Minute '+r[10]:'')+'\n'+z+'   '+r[3+j].toFixed(3)+'\n'+n+'   '+r[k].toFixed(v?0:2);tip.style.left=Math.min(e.clientX+12,innerWidth-tip.offsetWidth-5)+'px';tip.style.top=Math.min(e.clientY+12,innerHeight-tip.offsetHeight-6)+'px'};
+ canvas.onpointerleave=()=>$('tip').hidden=true
+}
+function summary(){
+ const data=select(sessions);
+ $('count').textContent=data.length+' sessions · '+data.filter(r=>r[10]!=null).length+' questionnaires · '+select(mins).length.toLocaleString('en-US')+' eligible minutes';
+ $('counts').innerHTML=['T1','T2','T3','T4'].map(s=>{
+ let v=data.filter(r=>r[0]===s);if(!v.length)return '';
+ let votes=v.filter(r=>r[12]!=null);let vals=[s,v.length];
+ for(let k=3;k<=9;k++){let x=v.map(r=>r[k]).sort((a,b)=>a-b);vals.push(((x[(x.length-1)>>1]+x[x.length>>1])/2).toFixed(k===3?3:2))}
+ vals.push(votes.filter(r=>r[12]<0).length+' / '+votes.length);
+ return '<tr>'+vals.map(v=>'<td>'+v+'</td>').join('')+'</tr>'
+ }).join('')
+}
+let fields=['outcome','term','df','LR','delta','f','p','holm'],sortKey='',direction=1;
+for(let label of new Set(models.map(r=>r.outcome)))$('response').add(new Option(label,label));
+function list(){
+ $('heads').innerHTML=['Outcome','Term','df','LR','ΔR²m','Cohen’s f','p','Holm p'].map((h,i)=>'<th><button data-field="'+fields[i]+'">'+h+(fields[i]===sortKey?(direction===1?' ↑':' ↓'):' ↕')+'</button></th>').join('');
+ let rows=models.filter(r=>!$('response').value||r.outcome===$('response').value);
+ if(sortKey)rows.sort((a,b)=>direction*(typeof a[sortKey]==='number'?a[sortKey]-b[sortKey]:a[sortKey].localeCompare(b[sortKey])));
+ $('modelrows').innerHTML=rows.map(r=>'<tr>'+fields.map(k=>'<td class="'+(k==='holm'&&r.holm<=.05?'hit':'')+'">'+(typeof r[k]!=='number'?r[k]:k==='df'?r[k]:['p','holm'].includes(k)&&r[k]<.001?'&lt;0.001':r[k].toFixed(k==='delta'?4:3))+'</td>').join('')+'</tr>').join('')
+}
+$('heads').onclick=e=>{let key=e.target.dataset.field;if(key){direction=sortKey===key?-direction:1;sortKey=key;list()}};
+function refresh(){summary();list();draw('signals',false,$('res').selectedIndex===1);draw('votes',true,false)}
+document.querySelectorAll('select').forEach(s=>s.onchange=refresh);$('reset').onclick=()=>{sortKey='';document.querySelectorAll('select').forEach(s=>s.selectedIndex=0);refresh()};$('print').onclick=()=>window.print();refresh();
+if(location.hash==='#split'){$('fit').selectedIndex=4;refresh()} if(['#report','#split'].includes(location.hash)){let section=document.createElement('section');section.id='minutes';section.innerHTML='<canvas></canvas>';document.querySelector('main').appendChild(section);draw('minutes',false,true)}
+</script></html>

@@ -109,12 +109,12 @@ def selected(u):
     return u[(u.g.abs() >= 0.5) | (u.holm <= 0.1)]
 
 
-# Panel a retains the original primary model. Panel b uses sex_models.py.
+# Figure 6 retains the original primary model. Figure 7 uses sex_models.py.
 sex = pd.read_csv(dest / "sex_adjusted_levels.csv")
 test = pd.read_csv(dest / "sex_contrasts.csv")
 for panel in ["a", "b"]:
     new(1125, 466)
-    txt(14, 29, "(" + panel + ")", 22, K, 700, "start")
+
     for i, k in enumerate(keys):
         x = 61 + i * 370
         w = 303
@@ -170,4 +170,4 @@ for panel in ["a", "b"]:
     for xx, c, label in zip([380, 590], [K, P], labels):
         err(xx, lambda a: a, 438, 428, 448, c, 5, 5, c == P)
         txt(xx + 17, 444, label, 18, K, 400, "start")
-    f.save("Figure-6" + panel + ".svg")
+    f.save("Figure-6.svg" if panel == "a" else "Figure-7.svg")

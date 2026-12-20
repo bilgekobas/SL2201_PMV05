@@ -4,7 +4,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 S = 3
-for file in (Path(__file__).parent / "revision" / "Figures").glob("Figure-6*.svg"):
+for file in (Path(__file__).parent / "revision" / "Figures").glob("Figure-[67].svg"):
     root = ET.parse(file).getroot()
     im = Image.new(
         "RGB", tuple(int(root.get(k)) * S for k in ("width", "height")), "white"
