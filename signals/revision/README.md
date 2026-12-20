@@ -4,6 +4,10 @@
 
 Compare T1–T4 across 88 sessions, 83 questionnaires and 14,878 eligible minutes. Filter by configuration, period or sex, switch signal resolution, or group the trend lines. The session table reports medians and cooling requests. Each signal has its own valid count.
 
+[Within-session trajectories](https://bilgekobas.github.io/SL2201_PMV05/#trajectories) show wrist temperature, tonic EDA and heart rate in 15- or 30-minute bins. Compare observed levels or change from the first bin, split by sex, time of day or both. Hover over a bin for participant counts.
+
+[Trajectory aggregation](../overview_curves.py) takes session medians with at least 5 or 10 valid minutes respectively. Change requires an eligible first bin in the same session. We average available periods within each participant before averaging participants. Each signal shares a scale across visible groups. The descriptive curves can differ from the fitted estimates in Figure 5. The generator checks both bin widths against the paired estimates and the 30-minute subgroup summaries against subgroups.csv.
+
 The sortable Table 5 and the AR(1) results use the full analysis samples and stay fixed when you filter the plots. Plot R² describes the displayed points and ignores repeated measurements. The page embeds selected processed observations without participant IDs, dates or absolute timestamps.
 
 [Main session contrasts and paired effect sizes](../paper/all_contrasts.csv) · [PMV sensitivity estimates](pmv_contrasts.csv) · [Half-hour changes](contrasts_30.csv) · [Figures](Figures)

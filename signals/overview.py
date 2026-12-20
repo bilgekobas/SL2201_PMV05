@@ -3,6 +3,7 @@
 from pathlib import Path
 
 import pandas as pd
+from overview_curves import trajectories
 from paper import load
 
 here = Path(__file__).parent
@@ -34,6 +35,7 @@ for df, extra, token, n in [
         token,
         z.sample(frac=1, random_state=33).to_json(orient="values", double_precision=6),
     )
+page = page.replace("CURVEDATA", trajectories(minutes, dest))
 models = pd.read_csv(dest / "table5.csv")
 page = page.replace("MODELDATA", models.to_json(orient="records", double_precision=12))
 serial = pd.read_csv(dest / "serial/results.csv")

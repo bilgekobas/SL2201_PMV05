@@ -2,13 +2,31 @@
 <style>
 *{box-sizing:border-box}body{font:15px Arial;color:#183748;background:#eef3f6;margin:0}main{max-width:1510px;margin:auto}header,section,nav{background:white;padding:18px 26px;margin:12px}h1,h2,p{margin:5px 0 10px}p,small{color:#486070;line-height:1.45}nav{display:flex;flex-wrap:wrap;gap:12px;align-items:end;position:sticky;top:0;z-index:3;box-shadow:0 2px 6px #13384a15}select,button{display:block;color:#183748;font:14px Arial;padding:8px;border:1px solid #acc1ce;border-radius:6px;background:white;margin-top:5px}label{font-weight:bold;font-size:12px}button{cursor:pointer}button:last-child{background:#183748;color:white}section{overflow:auto}canvas{display:block;width:100%;min-width:920px}#tip{position:fixed;pointer-events:none;background:#132f41;color:white;padding:10px;border-radius:5px;line-height:1.45;white-space:pre;z-index:6}.print{display:none}
 @page{size:landscape;margin:7mm}@media print{body{background:white}header,nav,#tip,.screen{display:none!important}.print{display:block}section{height:175mm;margin:0;padding:0;overflow:hidden;break-inside:avoid;break-after:page}section:last-child{break-after:auto}canvas{min-width:0;width:100%;height:172mm;object-fit:contain}}
-table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px}td,th{padding:10px 12px;text-align:right;white-space:nowrap}td:first-child,th:first-child{text-align:left}th{background:#183748;color:white}tr:nth-child(even){background:#eff6f8}tr:hover td{background:#dbf0ee}td.hit{color:#006452;font-weight:bold}#models select{display:inline-block}#models button{color:white;background:transparent;padding:0;border:0;margin:0;display:inline;font-weight:bold}#models th:nth-child(2),#models td:nth-child(2){text-align:left}h2{font-size:20px}a{color:#006464}#models{scroll-margin-top:100px}#summary p,#models p{font-size:14px} @media print{#summary,#models{height:auto;overflow:visible;break-inside:auto}td,th{font-size:10px;padding:4px}th,#models button{background:white;color:black;font-size:10px}tr{break-inside:avoid}}@media(max-width:850px){nav{position:static}section{padding:12px}} </style><main><header><h1>Office cooling and thermal responses</h1><p>Explore 11 participants across four configurations. Hover over points for readings. Choose a trend grouping to recolor the points and lines. R² describes the visible observations. It does not account for repeated measures or estimate prediction for new participants. A dash indicates fewer than three observations or no variation.</p><a href="#models">Jump to Table 5 and the AR(1) check ↓</a></header>
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px}td,th{padding:10px 12px;text-align:right;white-space:nowrap}td:first-child,th:first-child{text-align:left}th{background:#183748;color:white}tr:nth-child(even){background:#eff6f8}tr:hover td{background:#dbf0ee}td.hit{color:#006452;font-weight:bold}#models select{display:inline-block}#models button{color:white;background:transparent;padding:0;border:0;margin:0;display:inline;font-weight:bold}#models th:nth-child(2),#models td:nth-child(2){text-align:left}h2{font-size:20px}a{color:#006464}#models{scroll-margin-top:100px}#summary p,#models p{font-size:14px} @media print{#summary,#models{height:auto;overflow:visible;break-inside:auto}td,th{font-size:10px;padding:4px}th,#models button{background:white;color:black;font-size:10px}tr{break-inside:avoid}}@media(max-width:850px){nav{position:static}section{padding:12px}} #trajectories{scroll-margin-top:135px}#trajectories p{font-size:14px;margin:6px 0}
+.curvebar{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:8px}.curvebar h2,#legend{margin-right:auto}#legend strong{margin-right:20px}
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));font-size:14px;text-align:center}
+.strip svg{width:100%;display:block;font:12px Arial;fill:#486070}.strip rect:hover{fill:#16898912}
+#panels h3{margin:8px 0 12px;padding:7px 12px;background:#edf4f7;font-size:15px}
+@media(max-width:850px){.strip{grid-template-columns:1fr}}
+@media print{#trajectories{height:auto;overflow:visible;break-inside:auto}.strip{grid-template-columns:repeat(3,1fr)}article{break-inside:avoid}.curvebar label{display:none}}
+</style><main><header><h1>Office cooling and thermal responses</h1><p>Explore 11 participants across four configurations. Hover over points for readings. Choose a trend grouping to recolor the points and lines. R² describes the visible observations. It does not account for repeated measures or estimate prediction for new participants. A dash indicates fewer than three observations or no variation.</p><a href="#trajectories">Within-session trajectories ↓</a> &nbsp; · &nbsp; <a href="#models"> Table 5 and the AR(1) check ↓</a></header>
 <nav><label>Signal resolution<select id="res"><option>Session medians</option><option>All eligible minutes</option></select></label>
 <label>Trend lines<select id="fit"><option>Pooled</option><option>By configuration</option><option>By sex</option><option>By time of day</option><option>Sex × time of day</option><option>Off</option></select></label>
 <label>Configuration<select id="sc"><option value="">All</option><option>T1</option><option>T2</option><option>T3</option><option>T4</option></select></label>
 <label>Period<select id="per"><option value="">Both</option><option>Morning</option><option>Afternoon</option></select></label>
 <label>Sex<select id="sex"><option value="">Both</option><option value="F">Women</option><option value="M">Men</option></select></label><button id="reset">Reset</button><button id="print">Print selected views</button></nav>
-<section id="summary"><h2>Session overview</h2><p id="count"></p><table><thead><tr><th>Setting</th><th>Sessions</th><th>PMV</th><th>SET °C</th><th>Air °C</th><th>Operative °C</th><th>Wrist °C</th><th>EDA µS</th><th>HR bpm</th><th>Cooling requests</th></tr></thead><tbody id="counts"></tbody></table><p>Values are medians of session medians. Cooling requests count negative preference votes out of all responses. Signal resolution and trend settings apply only to the plots.</p></section><section id="signals"><canvas></canvas></section><section id="votes"><canvas></canvas></section><section id="models"><h2>Table 5 · Session model comparisons</h2><p>These estimates use all 88 sessions and stay fixed when the plot filters change. Select a heading to sort. The 21 likelihood-ratio tests share a Holm adjustment. Bold values meet the 0.05 criterion.</p>
+<section id="summary"><h2>Session overview</h2><p id="count"></p><table><thead><tr><th>Setting</th><th>Sessions</th><th>PMV</th><th>SET °C</th><th>Air °C</th><th>Operative °C</th><th>Wrist °C</th><th>EDA µS</th><th>HR bpm</th><th>Cooling requests</th></tr></thead><tbody id="counts"></tbody></table><p>Values are medians of session medians. Cooling requests count negative preference votes out of all responses. Signal resolution and trend settings apply only to the scatterplots.</p></section><section id="trajectories">
+<div class="curvebar"><h2>Within-session trajectories</h2>
+<label>Bin width<select id="width"><option value="30">30 minutes</option><option value="15">15 minutes</option></select></label>
+<label>Split panels<select id="split"><option value="">All selected</option><option value="s">By sex</option><option value="p">By time of day</option><option value="sp">Sex × time of day</option></select></label>
+<label>Measure<select id="measure"><option>Change from first bin</option><option>Observed level</option></select></label>
+</div>
+<div class="curvebar"><div id="legend"></div><p id="method"></p></div>
+<div id="panels"></div>
+<p id="curveNote"></p>
+<p>Each point averages participant values. When periods are combined, each participant contributes their mean across available periods. These descriptive curves can differ from the fitted changes in Figure 5. <span class="screen">Hover or tap a bin for values and participant counts.</span></p>
+</section>
+<section id="signals"><canvas></canvas></section><section id="votes"><canvas></canvas></section><section id="models"><h2>Table 5 · Session model comparisons</h2><p>These estimates use all 88 sessions and stay fixed when the plot filters change. Select a heading to sort. The 21 likelihood-ratio tests share a Holm adjustment. Bold values meet the 0.05 criterion.</p>
 <label>Outcome <select id="response"><option value="">All outcomes</option></select></label>
 <table><thead><tr id="heads"></tr></thead><tbody id="modelrows"></tbody></table>
 <p>Each main effect is removed from the additive model, each two-way interaction from the model with all two-way interactions, and the three-way interaction from the full model. All models include visit order and participant and visit intercepts. EDA uses natural logs. ΔR²m is a change in marginal R². Changes across rows are not additive.</p>
@@ -105,7 +123,65 @@ function list(){
  $('modelrows').innerHTML=rows.map(r=>'<tr>'+fields.map(k=>'<td class="'+(k==='holm'&&r.holm<=.05?'hit':'')+'">'+(typeof r[k]!=='number'?r[k]:k==='df'?r[k]:['p','holm'].includes(k)&&r[k]<.001?'&lt;0.001':r[k].toFixed(k==='delta'?4:3))+'</td>').join('')+'</tr>').join('')
 }
 $('heads').onclick=e=>{let key=e.target.dataset.field;if(key){direction=sortKey===key?-direction:1;sortKey=key;list()}};
-function refresh(){summary();list();draw('signals',false,$('res').selectedIndex===1);draw('votes',true,false)}
-document.querySelectorAll('select').forEach(s=>s.onchange=refresh);$('reset').onclick=()=>{sortKey='';document.querySelectorAll('select').forEach(s=>s.selectedIndex=0);refresh()};$('print').onclick=()=>window.print();refresh();
+const curves=CURVEDATA;
+function trajectory(){
+ const w=+$('width').value, split=$('split').value, change=!$('measure').selectedIndex;
+ const pos=change?8:6, steps=180/w, selected=(id,key,values)=>$(id).value?[$(id).value]:split.includes(key)?values:[''];
+ const settings=['T1','T2','T3','T4'].filter(s=>!$('sc').value||$('sc').value===s);
+ const groups=selected('sex','s',['F','M']).flatMap(s=>selected('per','p',['Morning','Afternoon']).map(p=>[s,p]));
+ const name=([s,p])=>[s? (s==='F'?'Women':'Men'):'All participants',p||'Both periods'].join(' · ');
+ const labels=['Wrist temperature (°C)','Tonic EDA (µS)','Heart rate (bpm)'];
+ const color=s=>colors[+s[1]-1],rows=curves.filter(r=>r[3]===w&&settings.includes(r[0])&&groups.some(([s,p])=>s===r[2]&&p===r[1]));
+ $('legend').innerHTML=settings.map(s=>'<strong style="color:'+color(s)+'">● '+s+'</strong>').join('');
+ $('method').textContent=w+'-minute bins · '+(change?'Change from minutes 0–'+(w-1):'Observed levels')+' · Elapsed time in minutes';
+ $('curveNote').textContent='Each session bin requires at least '+(w/3)+' valid minutes per signal. '+(change?'Changes subtract the first bin median within the same session and require both bins.':'Levels use the median of each eligible bin.')+' EDA is shown on a linear scale.';
+ const chart=(i,g)=>{
+  const values=rows.filter(r=>r[4]===i&&r[pos]!=null).map(r=>r[pos]);
+  if(change)values.push(0);
+  const a=Math.min(...values), b=Math.max(...values), span=Math.max(b-a,.01);
+  const unit=Math.pow(10,Math.floor(Math.log10(span/4)));
+  const step=[1,2,2.5,5,10].find(v=>v*unit>=span/4)*unit;
+  const lo=Math.floor(a/step)*step, hi=Math.max(lo+step,Math.ceil(b/step)*step);
+  const x=j=>54+(j+.5)*334/steps, y=v=>158-(v-lo)*136/(hi-lo);
+  const ticks=Array.from({length:steps},(_,j)=>j);
+  const data=rows.filter(r=>r[4]===i&&r[2]===g[0]&&r[1]===g[1]);
+  const at=(s,j)=>data.find(r=>r[0]===s&&r[5]===j*w);
+  let svg='<svg viewBox="0 0 404 193" role="img" aria-label="'+name(g)+' '+labels[i]+'">';
+  for(let n=0;n<=Math.round((hi-lo)/step);n++){
+   const v=lo+n*step, yy=y(v);
+   svg+='<text x="46" y="'+(yy+4)+'" text-anchor="end">'+Number(v.toFixed(5))+'</text><path d="M50 '+yy+'H388" stroke="'+(change&&Math.abs(v)<1e-8?'#819aa9':'#e5edf1')+'"/>';
+  }
+  for(let j=0;j<=steps;j+=30/w)svg+='<text x="'+(54+j*334/steps)+'" y="179" text-anchor="middle">'+j*w+'</text>';
+  for(const s of settings){
+   let path='', dots='', op='M';
+   for(const j of ticks){
+    const v=at(s,j)?.[pos];
+    if(v==null){op='M'; continue}
+    path+=op+x(j)+' '+y(v);op='L';
+    dots+='<circle cx="'+x(j)+'" cy="'+y(v)+'" r="3" fill="'+color(s)+'" stroke="white" stroke-width=".8"/>';
+   }
+   svg+='<path d="'+path+'" stroke="'+color(s)+'" stroke-width="2.2" fill="none"/>'+dots;
+  }
+  for(const j of ticks){
+   const lines=settings.map(s=>{const r=at(s,j);return s+'   '+(r?.[pos]==null?'—':r[pos].toFixed(2)+'   (n = '+r[pos+1]+')')});
+   const tip=[name(g),labels[i]+' · min '+j*w+'–'+((j+1)*w-1),...lines].join('&#10;');
+   svg+='<rect x="'+(54+j*334/steps)+'" y="10" width="'+334/steps+'" height="155" fill="transparent" data-tip="'+tip+'"/>';
+  }
+  return '<div><b>'+labels[i]+'</b>'+svg+'</svg></div>';
+ };
+ $('panels').innerHTML=groups.map(g=>'<article><h3>'+name(g)+'</h3><div class="strip">'+labels.map((_,i)=>chart(i,g)).join('')+'</div></article>').join('');
+ const panel=$('panels'), tip=$('tip');
+ panel.onpointermove=panel.onpointerdown=e=>{
+  const msg=e.target.dataset.tip;
+  tip.hidden=!msg;if(!msg)return;
+  tip.textContent=msg;
+  tip.style.left=Math.max(0,Math.min(innerWidth-tip.offsetWidth-6,e.clientX+12))+'px';
+  tip.style.top=Math.max(0,Math.min(innerHeight-tip.offsetHeight-6,e.clientY+12))+'px';
+ };
+ panel.onpointerleave=()=>tip.hidden=true;
+}
+
+function refresh(){summary();trajectory();list();draw('signals',false,$('res').selectedIndex===1);draw('votes',true,false)}
+document.querySelectorAll('select').forEach(s=>s.onchange=s.closest("#trajectories")?trajectory:refresh);$('reset').onclick=()=>{sortKey='';document.querySelectorAll('select').forEach(s=>s.selectedIndex=0);refresh()};$('print').onclick=()=>window.print();refresh();
 if(location.hash==='#split'){$('fit').selectedIndex=4;refresh()} if(['#report','#split'].includes(location.hash)){let section=document.createElement('section');section.id='minutes';section.innerHTML='<canvas></canvas>';document.querySelector('main').appendChild(section);draw('minutes',false,true)}
 </script></html>
