@@ -12,7 +12,9 @@ python signals/analysis.py
 python signals/verify.py
 ```
 
-![Scenario estimates after reprocessing](signals/results/scenario.svg)
+[Model contrasts, paired Hedges’ g and 95% confidence intervals](signals/results/effect_sizes.csv)
+
+![Paired standardized effects with 95% confidence intervals](signals/results/Figure_4.png)
 
 The archived combined CSV is available through the verified Zenodo download. The earlier numbered scripts expect a copy in `01 Data`. To run those scripts, copy `reproduction/inputs/00_SL2201_CombinedData.csv` there after either workflow downloads the inputs. The earlier manuscript outputs remain available for comparison.
 

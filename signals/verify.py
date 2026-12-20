@@ -67,3 +67,21 @@ assert len(pd.read_csv(r / "legacy_contrasts.csv")) == 60
 for path in r.glob("*.svg"):
     ElementTree.parse(path)
 print("Verified source rows, signal coverage, QC, scenario contrasts and SVG files.")
+effects = pd.read_csv(r / "effect_sizes.csv")
+assert len(effects) == 42 and not effects.duplicated(["Outcome", "Contrast"]).any()
+assert (
+    effects.loc[(effects.Family == "Questionnaire") | (effects.n < 3), "Paired g"]
+    .isna()
+    .all()
+)
+paired = effects.dropna(subset=["Paired g"])
+assert len(paired) == 25
+assert paired["Paired g"].between(paired["g 95% low"], paired["g 95% high"]).all()
+cv = pd.read_csv(r / "participant_validation.csv")
+assert (
+    len(cv) == 7
+    and cv.folds.le(cv.participants).all()
+    and cv.tested.le(cv.sessions).all()
+)
+assert cv.loc[cv.Outcome == "LF/HF", "tested"].item() == 15
+print("Verified all scenario effects and participant validation coverage.")

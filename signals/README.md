@@ -2,9 +2,19 @@
 
 [Scenario plot](results/scenario.svg) · [Session contrasts](results/session_contrasts.csv) · [Processed values](processed.csv) · [Coverage by session](results/coverage.csv)
 
+## Effect sizes for the manuscript
+
+[All 42 contrasts](results/effect_sizes.csv) · [Paired effect plot](results/Figure_4.png) · [Changes from the first half-hour](results/Figure_5.png) · [Period effects](results/Figure_6.png)
+
+The **Model estimate** columns give mixed-model differences in °C or bpm, geometric mean ratios for EDA and pulse variability, and conditional odds ratios for a higher vote. **Estimate** gives a separate, directly paired comparison. Each participant contributes their mean difference over available matched periods. For votes we use the net probability of a higher category, counting ties as zero.
+
+**Paired g** is the mean within-participant difference divided by the sample SD of differences and multiplied by the exact small-sample Hedges correction. Standardization uses log differences for ratio outcomes. The noncentral t interval targets the population standardized difference. We require three or more matched participants and a nonzero SD. The paired estimator omits visit-order adjustment and can cover fewer participants than the mixed model. No standardized effects are assigned to ordinal votes. The n column counts matched people. Missing values indicate insufficient support. All intervals are pointwise. Model Holm p is adjusted across the 30 physiology or 12 vote contrasts.
+
+![Matched within-participant effects](results/Figure_4.png)
+
 ## Findings
 
-Across 30 physiological scenario contrasts, none passed Holm correction in the session mixed models. The RMSSD T4/T2 ratio was 0.958 (95% CI 0.675–1.360). The achieved-PMV adjustment gave 0.990 (0.709–1.381). The earlier T2–T4 finding did not persist. Selective loss of observations and wide intervals preclude concluding equivalence.
+Across 30 physiological scenario contrasts, none passed Holm correction in the session mixed models. The RMSSD T4/T2 ratio was 0.958 (95% CI 0.675–1.360). The earlier T2–T4 finding did not persist. Selective loss of observations and wide intervals preclude concluding equivalence.
 
 | Outcome | Unique starts | Sessions of 88 | People of 11 | T4 compared with T2, pointwise 95% CI | Holm p |
 |---|---:|---:|---:|---|---:|
@@ -26,7 +36,9 @@ python signals/analysis.py
 python signals/verify.py
 ```
 
-The analysis downloads the two checksum-verified [Zenodo files](https://doi.org/10.5281/zenodo.16898458) to reproduction/inputs. For offline use place those files there first. It computes SET, substitutes the five reprocessed signals independently, and runs all numerical stages. Temporary linked records stay in ignored signals/work. Do not use other archived signal fields from the intermediate file as reprocessed endpoints. The separate reproduction/run.py retains the archived workflow.
+The analysis downloads the two checksum-verified [Zenodo files](https://doi.org/10.5281/zenodo.16898458) to reproduction/inputs. For offline use place those files there first. It computes SET, substitutes the five reprocessed signals independently, and runs all numerical stages. Temporary linked records stay in ignored signals/work. Do not use other archived signal fields from the intermediate file as reprocessed endpoints. The separate reproduction/run.py retains the historical manuscript workflow. The current signal analysis uses PMV and SET only as exposure descriptors and outcomes. Neither index enters the response models as a covariate.
+
+To recreate the publication graphics after the analysis, install Pillow and ensure Arial or DejaVu Sans is available. Run python signals/figures.py. The optional figure script uses the saved numerical results. The main text uses the T1 comparisons and a secondary T4 versus T2 contrast. The remaining contrasts appear in the supplement.
 
 ## Rebuild from restricted recordings
 
@@ -55,13 +67,18 @@ The primary runner reuses the numbered project modules with missing-data support
 
 | Stage | Outputs and interpretation |
 |---|---|
-| sessions | Session medians, fixed scenario × period and categorical visit order, random participant and nested visit intercepts. Continuous REML, log EDA/RMSSD/LF/HF, cumulative-logit models for 83 questionnaire endpoints. Session contrasts use Holm adjustment by outcome family and comparison type. PMV models add achieved PMV per 0.1 unit. |
+| sessions | Session medians, fixed scenario × period and categorical visit order, random participant and nested visit intercepts. Continuous REML, log EDA/RMSSD/LF/HF, cumulative-logit models for 83 questionnaire endpoints. Session contrasts use Holm adjustment by outcome family and comparison type. |
 | effects | Exact paired sign flips, bootstrap intervals, paired effect sizes, visit counts, 30- and 10-minute changes from the first 30 minutes. Unsupported tests are blank. |
 | trajectory, interaction | Continuous-time AR(1) with participant, visit and session intercepts, actual clock gaps and participant deletion covariance. Full three-way period interactions and five-minute thinning are separate checks. Holm adjustment covers fitted contrasts. |
 | categorical | Thirty-minute cells with ≥10 observations, changes from the first bin, all six pairs and period interactions. Only temperature and EDA supported the full design. |
 | sensitivity | Scenario-dependent residual variance, exclusion of first visits, exposure checks and innovation correlations. Check the diagnostics alongside estimates. |
 | legacy | Original-unit baseline sensitivity with correlated scenario slopes and a random-intercept variant. Five-minute means except HR, endpoint-specific IQR filtering to avoid complete-case loss, six-pair BH adjustment. Near-zero covariance eigenvalues indicate singular fits. |
 | exploratory | Sex contrasts with and without period interactions using session medians and nested intercepts. These are exploratory extensions, not identical to the older sex-specific scripts. |
+| reporting | Manuscript effect sizes and [supplementary participant validation](results/participant_validation.csv). |
 | plots | Current scenario plot and supported categorical figures. Archived manuscript layouts retain their historical values. |
 
 LF/HF failed the participant-deletion rank check for continuous trajectories. Five-minute RMSSD and LF/HF interactions and the cardiac categorical fits were also unsupported. See ar1_unavailable.csv and the interaction and categorical diagnostics. No missing cardiac values were filled from the archived data. The previous 464-window subset used the old complete-case filter. All 464 values agree with the new processing. The independent timeline retains 48 additional RMSSD starts. previous_sample.csv records the older row keys. [Earlier experiments](experiments) are separate from the final analysis.
+
+## Supplementary validation
+
+For each outcome reporting.py holds out one participant at a time and refits the primary model. Predictions for a new person use fixed effects for continuous outcomes and integrate over both intercepts for ordered votes. References are the training mean on the analysis scale and the training category frequencies. Continuous scores are the square root of the equally weighted mean of participant MSEs. Ranked probability scores sum squared cumulative probability errors over thresholds before averaging within participant. A vote category absent from a training fold receives zero probability. Smaller scores are better within each outcome. The wins column counts folds favoring the fitted model. LF/HF included only six full-rank training splits among nine people. Scores are exploratory internal checks.

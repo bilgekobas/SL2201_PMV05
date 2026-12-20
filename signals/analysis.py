@@ -75,11 +75,6 @@ def prepare():
 def sessions():
     d, audit = m.load()
     s = d.set_index(key)
-    visits = d.pivot_table(index="part-id", columns="scenario", values="order")
-    for table, name in zip(
-        m.analyze(d), ["pmv_models", "pmv_slopes", "pmv_diagnostics", "standardized"]
-    ):
-        save(table, name)
     vi = d[["part-id", "scenario", "order", "visit"]].drop_duplicates()
     for table, name in zip(
         mixed.analyze(s.drop(columns=["order", "visit"]), vi),
@@ -442,6 +437,12 @@ def exploratory():
     )
 
 
+def reporting():
+    from reporting import publish
+
+    publish(sys.modules[__name__])
+
+
 if __name__ == "__main__":
     for task in sys.argv[1:] or [
         "prepare",
@@ -454,6 +455,7 @@ if __name__ == "__main__":
         "legacy",
         "exploratory",
         "plots",
+        "reporting",
     ]:
         if task not in (
             "prepare",
@@ -466,6 +468,7 @@ if __name__ == "__main__":
             "legacy",
             "exploratory",
             "plots",
+            "reporting",
         ):
             raise ValueError(task)
         print(task, flush=True)
