@@ -1,2 +1,6 @@
 model_id,brand,model,manufacturer_url
-wrist,Empatica,,
+wrist,Empatica,E4,
+desk,Tinkerforge,Custom Bricklet sensor kit,
+wind,Testo,405i,
+outdoor,Tinkerforge,Thermocouple Bricklet 2.0,
+carbon,,,

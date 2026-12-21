@@ -3,3 +3,6 @@ combined,Combined data,1,4ce989c1207f8094e14faf1a117f063fb6b7d6b3f9e672e34a2777d
 votes,Repository questionnaire,1,ae775116c2166b40dd5ff21bd3583b7f65b7275eb403bf8dad2957e8db7ecd8e,public,,data/inputs/00_SL2201_SubjectiveResponses.xlsx
 device,Device heart rate,1,13b1174f4d6b9a13429dbab96d8e406a65f93a9ce239bb6a727084b78d2d810d,public,,data/inputs/device_minutes.csv
 wrist,Screened wrist signals,1,98dd2e67ca7fc9369b5109cf95388391bad924b5829ecd8ca175914cf2f6eec3,public,,data/inputs/processed.csv
+appendix,Study documentation,,,Summary in repository,,"Appendix II, sections 2.1–2.4, Table 1, Figure 2 and supplementary Tables S1–S2"
+investigator,Study documentation,,,Summary in repository,,"Investigator protocol clarification, 2026-12-21"
+ethics,Study documentation,,,Summary in repository,,TUM ethics opinion 168/22 S and study consent template

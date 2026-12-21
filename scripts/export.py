@@ -40,6 +40,8 @@ levels=conditions.first()
 sequence=d.sort_values("order").groupby("part-id").scenario.agg(lambda s:"-".join(s.unique()))
 write("metadata/sessions", [dict(exp_id="SL2201",part_id=r["part-id"],session_id=r.session_id,
     condition_id=r.scenario,minutes=180,period=r.cluster,visit=int(r.order),
+    clothing_description=("T-shirt and shorts" if r.scenario=="T4" else "Long-sleeved shirt and long trousers")
+        + " (prescribed, total includes chair)",
     room="SenseLab",sequence_code=sequence[r["part-id"]],clo=levels.loc[r.session_id,"clo"],
     met=levels.loc[r.session_id,"met"],phase="exposure",source="combined",status="included") for _,r in d.iterrows()])
 write("metadata/signal_links",[dict(session_id=sid,table="data/physiology",field=k,

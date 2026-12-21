@@ -1,1 +1,342 @@
 table,record_id,field,code,source_id,basis
+metadata/participants,SL2201_P02,arm,not_applicable,investigator,Within-participant design with all four conditions
+metadata/participants,SL2201_P02,thermal_history,not_collected,investigator,No individual thermal history collected
+metadata/participants,SL2201_P02,health_status,unknown,investigator,Active illness screened at eligibility only
+metadata/participants,SL2201_P02,medication_classes,unknown,investigator,Medication use screened at eligibility only
+metadata/participants,SL2201_P02,reproductive_status,not_collected,investigator,Pregnancy and lactation exclusion only. No further reproductive history.
+metadata/participants,SL2201_P02,hormonal_contraception,not_collected,investigator,No hormonal contraception information collected
+metadata/participants,SL2201_P02,thermal_sensitivity,not_collected,investigator,No thermal sensitivity assessment collected
+metadata/participants,SL2201_P03,arm,not_applicable,investigator,Within-participant design with all four conditions
+metadata/participants,SL2201_P03,thermal_history,not_collected,investigator,No individual thermal history collected
+metadata/participants,SL2201_P03,health_status,unknown,investigator,Active illness screened at eligibility only
+metadata/participants,SL2201_P03,medication_classes,unknown,investigator,Medication use screened at eligibility only
+metadata/participants,SL2201_P03,reproductive_status,not_collected,investigator,Pregnancy and lactation exclusion only. No further reproductive history.
+metadata/participants,SL2201_P03,hormonal_contraception,not_collected,investigator,No hormonal contraception information collected
+metadata/participants,SL2201_P03,thermal_sensitivity,not_collected,investigator,No thermal sensitivity assessment collected
+metadata/participants,SL2201_P04,arm,not_applicable,investigator,Within-participant design with all four conditions
+metadata/participants,SL2201_P04,thermal_history,not_collected,investigator,No individual thermal history collected
+metadata/participants,SL2201_P04,health_status,unknown,investigator,Active illness screened at eligibility only
+metadata/participants,SL2201_P04,medication_classes,unknown,investigator,Medication use screened at eligibility only
+metadata/participants,SL2201_P04,reproductive_status,not_collected,investigator,Pregnancy and lactation exclusion only. No further reproductive history.
+metadata/participants,SL2201_P04,hormonal_contraception,not_collected,investigator,No hormonal contraception information collected
+metadata/participants,SL2201_P04,thermal_sensitivity,not_collected,investigator,No thermal sensitivity assessment collected
+metadata/participants,SL2201_P05,arm,not_applicable,investigator,Within-participant design with all four conditions
+metadata/participants,SL2201_P05,thermal_history,not_collected,investigator,No individual thermal history collected
+metadata/participants,SL2201_P05,health_status,unknown,investigator,Active illness screened at eligibility only
+metadata/participants,SL2201_P05,medication_classes,unknown,investigator,Medication use screened at eligibility only
+metadata/participants,SL2201_P05,reproductive_status,not_collected,investigator,Pregnancy and lactation exclusion only. No further reproductive history.
+metadata/participants,SL2201_P05,hormonal_contraception,not_collected,investigator,No hormonal contraception information collected
+metadata/participants,SL2201_P05,thermal_sensitivity,not_collected,investigator,No thermal sensitivity assessment collected
+metadata/participants,SL2201_P06,arm,not_applicable,investigator,Within-participant design with all four conditions
+metadata/participants,SL2201_P06,thermal_history,not_collected,investigator,No individual thermal history collected
+metadata/participants,SL2201_P06,health_status,unknown,investigator,Active illness screened at eligibility only
+metadata/participants,SL2201_P06,medication_classes,unknown,investigator,Medication use screened at eligibility only
+metadata/participants,SL2201_P06,reproductive_status,not_collected,investigator,Pregnancy and lactation exclusion only. No further reproductive history.
+metadata/participants,SL2201_P06,hormonal_contraception,not_collected,investigator,No hormonal contraception information collected
+metadata/participants,SL2201_P06,thermal_sensitivity,not_collected,investigator,No thermal sensitivity assessment collected
+metadata/participants,SL2201_P07,arm,not_applicable,investigator,Within-participant design with all four conditions
+metadata/participants,SL2201_P07,thermal_history,not_collected,investigator,No individual thermal history collected
+metadata/participants,SL2201_P07,health_status,unknown,investigator,Active illness screened at eligibility only
+metadata/participants,SL2201_P07,medication_classes,unknown,investigator,Medication use screened at eligibility only
+metadata/participants,SL2201_P07,reproductive_status,not_collected,investigator,Pregnancy and lactation exclusion only. No further reproductive history.
+metadata/participants,SL2201_P07,hormonal_contraception,not_collected,investigator,No hormonal contraception information collected
+metadata/participants,SL2201_P07,thermal_sensitivity,not_collected,investigator,No thermal sensitivity assessment collected
+metadata/participants,SL2201_P08,arm,not_applicable,investigator,Within-participant design with all four conditions
+metadata/participants,SL2201_P08,thermal_history,not_collected,investigator,No individual thermal history collected
+metadata/participants,SL2201_P08,health_status,unknown,investigator,Active illness screened at eligibility only
+metadata/participants,SL2201_P08,medication_classes,unknown,investigator,Medication use screened at eligibility only
+metadata/participants,SL2201_P08,reproductive_status,not_collected,investigator,Pregnancy and lactation exclusion only. No further reproductive history.
+metadata/participants,SL2201_P08,hormonal_contraception,not_collected,investigator,No hormonal contraception information collected
+metadata/participants,SL2201_P08,thermal_sensitivity,not_collected,investigator,No thermal sensitivity assessment collected
+metadata/participants,SL2201_P09,arm,not_applicable,investigator,Within-participant design with all four conditions
+metadata/participants,SL2201_P09,thermal_history,not_collected,investigator,No individual thermal history collected
+metadata/participants,SL2201_P09,health_status,unknown,investigator,Active illness screened at eligibility only
+metadata/participants,SL2201_P09,medication_classes,unknown,investigator,Medication use screened at eligibility only
+metadata/participants,SL2201_P09,reproductive_status,not_collected,investigator,Pregnancy and lactation exclusion only. No further reproductive history.
+metadata/participants,SL2201_P09,hormonal_contraception,not_collected,investigator,No hormonal contraception information collected
+metadata/participants,SL2201_P09,thermal_sensitivity,not_collected,investigator,No thermal sensitivity assessment collected
+metadata/participants,SL2201_P10,arm,not_applicable,investigator,Within-participant design with all four conditions
+metadata/participants,SL2201_P10,thermal_history,not_collected,investigator,No individual thermal history collected
+metadata/participants,SL2201_P10,health_status,unknown,investigator,Active illness screened at eligibility only
+metadata/participants,SL2201_P10,medication_classes,unknown,investigator,Medication use screened at eligibility only
+metadata/participants,SL2201_P10,reproductive_status,not_collected,investigator,Pregnancy and lactation exclusion only. No further reproductive history.
+metadata/participants,SL2201_P10,hormonal_contraception,not_collected,investigator,No hormonal contraception information collected
+metadata/participants,SL2201_P10,thermal_sensitivity,not_collected,investigator,No thermal sensitivity assessment collected
+metadata/participants,SL2201_P46,arm,not_applicable,investigator,Within-participant design with all four conditions
+metadata/participants,SL2201_P46,thermal_history,not_collected,investigator,No individual thermal history collected
+metadata/participants,SL2201_P46,health_status,unknown,investigator,Active illness screened at eligibility only
+metadata/participants,SL2201_P46,medication_classes,unknown,investigator,Medication use screened at eligibility only
+metadata/participants,SL2201_P46,reproductive_status,not_collected,investigator,Pregnancy and lactation exclusion only. No further reproductive history.
+metadata/participants,SL2201_P46,hormonal_contraception,not_collected,investigator,No hormonal contraception information collected
+metadata/participants,SL2201_P46,thermal_sensitivity,not_collected,investigator,No thermal sensitivity assessment collected
+metadata/participants,SL2201_P47,arm,not_applicable,investigator,Within-participant design with all four conditions
+metadata/participants,SL2201_P47,thermal_history,not_collected,investigator,No individual thermal history collected
+metadata/participants,SL2201_P47,health_status,unknown,investigator,Active illness screened at eligibility only
+metadata/participants,SL2201_P47,medication_classes,unknown,investigator,Medication use screened at eligibility only
+metadata/participants,SL2201_P47,reproductive_status,not_collected,investigator,Pregnancy and lactation exclusion only. No further reproductive history.
+metadata/participants,SL2201_P47,hormonal_contraception,not_collected,investigator,No hormonal contraception information collected
+metadata/participants,SL2201_P47,thermal_sensitivity,not_collected,investigator,No thermal sensitivity assessment collected
+metadata/sessions,SL2201_P02_T1_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P02_T1_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P02_T1_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P02_T1_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P02_T1_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P02_T1_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P02_T2_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P02_T2_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P02_T2_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P02_T2_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P02_T2_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P02_T2_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P02_T3_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P02_T3_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P02_T3_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P02_T3_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P02_T3_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P02_T3_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P02_T4_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P02_T4_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P02_T4_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P02_T4_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P02_T4_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P02_T4_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P03_T1_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P03_T1_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P03_T1_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P03_T1_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P03_T1_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P03_T1_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P03_T2_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P03_T2_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P03_T2_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P03_T2_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P03_T2_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P03_T2_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P03_T3_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P03_T3_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P03_T3_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P03_T3_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P03_T3_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P03_T3_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P03_T4_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P03_T4_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P03_T4_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P03_T4_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P03_T4_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P03_T4_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P04_T1_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P04_T1_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P04_T1_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P04_T1_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P04_T1_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P04_T1_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P04_T2_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P04_T2_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P04_T2_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P04_T2_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P04_T2_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P04_T2_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P04_T3_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P04_T3_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P04_T3_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P04_T3_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P04_T3_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P04_T3_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P04_T4_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P04_T4_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P04_T4_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P04_T4_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P04_T4_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P04_T4_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P05_T1_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P05_T1_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P05_T1_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P05_T1_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P05_T1_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P05_T1_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P05_T2_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P05_T2_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P05_T2_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P05_T2_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P05_T2_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P05_T2_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P05_T3_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P05_T3_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P05_T3_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P05_T3_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P05_T3_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P05_T3_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P05_T4_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P05_T4_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P05_T4_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P05_T4_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P05_T4_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P05_T4_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P06_T1_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P06_T1_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P06_T1_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P06_T1_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P06_T1_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P06_T1_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P06_T2_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P06_T2_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P06_T2_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P06_T2_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P06_T2_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P06_T2_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P06_T3_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P06_T3_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P06_T3_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P06_T3_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P06_T3_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P06_T3_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P06_T4_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P06_T4_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P06_T4_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P06_T4_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P06_T4_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P06_T4_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P07_T1_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P07_T1_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P07_T1_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P07_T1_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P07_T1_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P07_T1_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P07_T2_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P07_T2_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P07_T2_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P07_T2_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P07_T2_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P07_T2_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P07_T3_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P07_T3_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P07_T3_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P07_T3_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P07_T3_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P07_T3_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P07_T4_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P07_T4_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P07_T4_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P07_T4_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P07_T4_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P07_T4_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P08_T1_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P08_T1_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P08_T1_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P08_T1_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P08_T1_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P08_T1_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P08_T2_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P08_T2_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P08_T2_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P08_T2_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P08_T2_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P08_T2_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P08_T3_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P08_T3_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P08_T3_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P08_T3_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P08_T3_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P08_T3_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P08_T4_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P08_T4_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P08_T4_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P08_T4_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P08_T4_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P08_T4_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P09_T1_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P09_T1_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P09_T1_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P09_T1_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P09_T1_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P09_T1_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P09_T2_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P09_T2_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P09_T2_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P09_T2_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P09_T2_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P09_T2_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P09_T3_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P09_T3_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P09_T3_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P09_T3_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P09_T3_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P09_T3_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P09_T4_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P09_T4_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P09_T4_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P09_T4_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P09_T4_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P09_T4_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P10_T1_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P10_T1_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P10_T1_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P10_T1_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P10_T1_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P10_T1_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P10_T2_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P10_T2_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P10_T2_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P10_T2_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P10_T2_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P10_T2_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P10_T3_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P10_T3_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P10_T3_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P10_T3_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P10_T3_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P10_T3_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P10_T4_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P10_T4_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P10_T4_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P10_T4_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P10_T4_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P10_T4_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P46_T1_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P46_T1_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P46_T1_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P46_T1_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P46_T1_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P46_T1_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P46_T2_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P46_T2_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P46_T2_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P46_T2_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P46_T2_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P46_T2_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P46_T3_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P46_T3_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P46_T3_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P46_T3_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P46_T3_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P46_T3_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P46_T4_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P46_T4_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P46_T4_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P46_T4_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P46_T4_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P46_T4_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P47_T1_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P47_T1_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P47_T1_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P47_T1_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P47_T1_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P47_T1_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P47_T2_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P47_T2_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P47_T2_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P47_T2_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P47_T2_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P47_T2_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P47_T3_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P47_T3_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P47_T3_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P47_T3_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P47_T3_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P47_T3_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P47_T4_Af,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P47_T4_Af,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P47_T4_Af,application_refs,unknown,investigator,Session-specific unit assignments unverified
+metadata/sessions,SL2201_P47_T4_Mo,compliance,not_collected,investigator,No systematic compliance tracking
+metadata/sessions,SL2201_P47_T4_Mo,normalisation_min,unknown,investigator,30 minutes planned. Actual duration unverified.
+metadata/sessions,SL2201_P47_T4_Mo,application_refs,unknown,investigator,Session-specific unit assignments unverified

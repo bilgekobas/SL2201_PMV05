@@ -1,4 +1,12 @@
 measurement_id,exp_id,model_signal_id,signal,method,site,side,anatomical_code,height_m,frequency_hz,unit,configuration,verification_ref,resource_id
-device_hr,SL2201,device_hr,device_hr,PPG,wrist,,,,1,bpm,,,device
-temperature,SL2201,temperature,temperature,Contact temperature,wrist,,,,4,degC,,,wrist
-eda,SL2201,eda,eda,Skin conductance,wrist,,,,4,uS,,,wrist
+device_hr,SL2201,device_hr,device_hr,PPG-derived device HR,wrist,left,,,1,bpm,"Dorsal non-dominant wrist, about one finger from wrist bone",protocol/README.md,device
+temperature,SL2201,temperature,temperature,Infrared thermopile,wrist,left,,,4,degC,"Dorsal non-dominant wrist, about one finger from wrist bone",protocol/README.md,wrist
+eda,SL2201,eda,eda,Two-electrode skin conductance,wrist,left,,,4,uS,"Dorsal non-dominant wrist, about one finger from wrist bone",protocol/README.md,wrist
+bvp,SL2201,bvp,bvp,Photoplethysmography,wrist,left,,,64,nW,"Dorsal non-dominant wrist, about one finger from wrist bone",protocol/README.md,appendix
+acceleration,SL2201,acceleration,acceleration,Triaxial accelerometer,wrist,left,,,32,g,"Dorsal non-dominant wrist, about one finger from wrist bone",protocol/README.md,appendix
+ta_c,SL2201,ta_c,ta_c,Shielded thermocouple,Desk near participant,,,,0.016666666666666666,degC,One-minute logging,protocol/README.md,combined
+tg_c,SL2201,tg_c,tg_c,Thermocouple in 120 mm blackened PVC sphere,Desk near participant,,,,0.016666666666666666,degC,One-minute logging,protocol/README.md,combined
+rh_pct,SL2201,rh_pct,rh_pct,Humidity Bricklet 2.0,Desk near participant,,,,0.016666666666666666,%,One-minute logging,protocol/README.md,combined
+v_ms,SL2201,v_ms,v_ms,Thermal anemometer,Desk side,,,1.1,0.016666666666666666,m/s,Fixed probe,protocol/README.md,combined
+co2_ppm,SL2201,co2_ppm,co2_ppm,"CO2 sensor, principle unspecified",Desk near participant,,,,0.016666666666666666,ppm,Model unspecified,protocol/README.md,combined
+outdoor_c,SL2201,outdoor_c,outdoor_c,Shielded thermocouple,Outdoor,,,,0.016666666666666666,degC,,protocol/README.md,combined

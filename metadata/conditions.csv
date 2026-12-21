@@ -1,5 +1,5 @@
 condition_id,exp_id,label,air_target_c,rh_target_pct,light_target_lx,intervention,planned_met,planned_clo
-T1,SL2201,T1,,,,Cooling configuration T1,,
-T2,SL2201,T2,,,,Cooling configuration T2,,
-T3,SL2201,T3,,,,Cooling configuration T3,,
-T4,SL2201,T4,,,,Cooling configuration T4,,
+T1,SL2201,Baseline,27.4,40,,"Operative target 27.4 °C, air speed 0.1 m/s",1.1,0.49
+T2,SL2201,Radiant asymmetry,26.5,40,,"Operative target 27.6 °C, air speed 0.1 m/s",1.1,0.49
+T3,SL2201,Warmer with ceiling fan,30.75,40,,"Operative target 30.77 °C, air speed 0.75 m/s",1.1,0.49
+T4,SL2201,Ceiling fan and light clothing,32,40,,"Operative target 32.25 °C, air speed 0.75 m/s",1.1,0.25
