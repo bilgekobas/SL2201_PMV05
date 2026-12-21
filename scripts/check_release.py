@@ -14,10 +14,21 @@ s=read("metadata/sessions")
 assert len(s)==88 and s.part_id.nunique()==11
 assert (s.groupby(["part_id","visit"]).period.nunique()==2).all()
 assert len(s.groupby(["part_id","visit"]))==44
+p=read("metadata/participants")
+assert set(p.part_id)==set(s.part_id) and len(p)==11
+assert p[["age_y","sex","height_cm","weight_kg","bmi","bsa_m2"]].notna().all().all()
+assert p.sex.value_counts().to_dict()=={"M":6,"F":5}
+assert s.session_date.notna().all() and s.groupby(["part_id","visit"]).session_date.nunique().eq(1).all()
+assert s.groupby("part_id").session_date.nunique().eq(4).all()
+assert s.session_date.min()=="2022-06-28" and s.session_date.max()=="2022-09-15"
 m=read("data/minutes")
 active=m[m.valid_session==1]
 assert len(m)==15840 and len(active)==14878
 assert active.hr_bpm.count()==14875
+bounds=active.groupby("session_id").minute.agg(["min","max"]).reindex(s.session_id)
+for field,col in [("first_clock","min"),("last_clock","max")]:
+    clock=pd.to_datetime(s.actual_start,format="%H:%M")+pd.to_timedelta(bounds[col].to_numpy(),unit="min")
+    assert clock.dt.strftime("%H:%M").eq(s[field]).all()
 coverage=read("results/session/coverage").rename(columns={"part-id":"part_id","scenario":"condition_id","cluster":"period"})
 lookup=s.merge(coverage,on=["part_id","condition_id","period"],validate="one_to_one").set_index("session_id")
 assert len(lookup)==88

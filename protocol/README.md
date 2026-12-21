@@ -14,7 +14,7 @@ Appendix II, Figure 2 gives the planned times below. The participant information
 | Seated normalisation | 14:00–14:30 |
 | Afternoon exposure | 14:30–17:30 |
 
-Normalisation took place under stable thermoneutral conditions. No temperature setpoint was reported. Participants performed ordinary seated office tasks. Walking during exposure and adjustment of clothing, windows, HVAC and fans were prohibited. Researchers controlled the room. Individual compliance was not systematically assessed.
+Normalisation took place under stable thermoneutral conditions. No temperature setpoint was reported. Participants performed ordinary seated office tasks. Researchers controlled the room. Individual compliance was not systematically assessed.
 
 ## Conditions and screening
 
@@ -26,14 +26,16 @@ Appendix II §2.1 excludes active illness or medication use, pregnancy or lactat
 
 The [measurement definitions](../metadata/measurement_definitions.csv) follow Appendix II §2.4 and Supplementary Table S1. The Empatica E4 was worn dorsally on the non-dominant wrist, left in every case. The wrist temperature sensor was an infrared thermopile. PPG was sampled at 64 Hz and device HR was exported at 1 Hz. The desk kit measured air and globe temperatures, RH and CO₂. The Testo 405i was mounted at 1.1 m beside the desk. No exact horizontal distances were reported. The supplement reports factory calibration within six months. The investigator reported no separate study calibration or synchronisation procedure. No unit-specific calibration or assignment was inferred.
 
-## Differences between source records
+## Source reconciliation
+
+Use the released observations for measured values and Appendix II for protocol instructions. Investigator recollection supplements gaps.
 
 | Item | Evidence and handling |
 |---|---|
-| Clothing | Appendix II §2.3 gives 0.48 and 0.24 clo plus 0.01 clo for the chair, with a knee-length skirt alternative for T4. Investigator recall gives a 0.10 clo chair contribution and shorts for T4. Retain the recorded totals of 0.49 and 0.25 clo without resolving the chair component. |
-| Food and water | Water was unrestricted. The manuscript restricts food to lunch. The investigator recalls no food restriction. Food timing remains uncertain. |
-| Caffeine and exercise | The investigator specified abstinence from 12 h before the morning session through afternoon completion. The manuscript describes day-of caffeine abstinence and avoidance of major changes in usual physical activity. |
-| Breaks | Toilet visits were scheduled outside exposures according to the investigator. The manuscript allows logged bathroom breaks as needed. The participant information sheet allows leaving the room. The analysis excludes recorded breaks. These records do not constitute a systematic compliance audit. |
+| Clothing | Appendix II §2.3 gives 0.48 and 0.24 clo plus 0.01 clo for the chair. T4 permitted shorts or a knee-length skirt. Totals match the recorded 0.49 and 0.25 clo. |
+| Food and water | Food was restricted to the lunch break. No standardised meals were provided. Water was available ad libitum. |
+| Caffeine and exercise | Avoid caffeinated drinks on test days and major lifestyle changes, including strenuous activity outside the usual routine. No fixed 12-hour restriction is documented in Appendix II. |
+| Breaks | Bathroom breaks were permitted as needed, logged and cross-checked against accelerometry according to Appendix II. The analysis excludes recorded breaks. |
 | Age and dates | Supplementary Table S2 and the combined source give ages 26–36 and a final visit on 15 September 2022. The manuscript prose gives 24–36 and 13 September. One of 44 visit dates differs between S2 and the combined source. Both questionnaires for that visit support the combined date. |
 
 Use the logged configuration when questionnaire labels conflict with the participant, date and period match. The [deviation log](../qc/deviations.csv) records two label conflicts and 35 endpoint questionnaires outside the exposure window. These categories overlap.

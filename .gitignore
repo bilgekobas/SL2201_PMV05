@@ -17,3 +17,12 @@ __pycache__/
 .DS_Store
 .quarto/
 *_files/
+
+# Track only documentation, inventory and explicitly named E4 release archives.
+!/data/raw/
+/data/raw/*
+!/data/raw/empatica_e4/
+/data/raw/empatica_e4/*
+!/data/raw/empatica_e4/README.md
+!/data/raw/empatica_e4/manifest.csv
+!/data/raw/empatica_e4/SL2201_E4_[0-9][0-9][0-9].zip

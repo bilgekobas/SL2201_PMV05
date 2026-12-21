@@ -1,4 +1,12 @@
-# Filling a study
+# SL2201 metadata sources
+
+[Participants](participants.csv) and [sessions](sessions.csv) come from the current manuscript preparation, using the same in-lab, non-break minutes 0–179 as the signal analysis. [Export](../scripts/export.py) verifies within-person consistency before extracting age, recorded sex, height, weight, BMI and BSA. The preparation uses revised wrist signals and device HR. See [source inventory](sources.csv).
+
+The [Zenodo v3 deposit](https://doi.org/10.5281/zenodo.16906420) supplies the upstream combined CSV and responses. Its combined CSV has the same checksum as [v1](https://doi.org/10.5281/zenodo.16898458). Its questionnaire workbook matches the tracked copy. Zenodo version numbers describe the deposit. The current signal processing is maintained here.
+
+Session dates and clocks use local Europe/Berlin time at minute resolution. The start in actual_start is the unique local clock time minus elapsed minutes within each session, consistent with the vote matching method. first_clock and last_clock bound the retained measurements. Neither the last measurement nor the 180-minute analysis limit establishes departure, so actual_end is empty. The prescribed clothing includes 0.01 clo for the chair.
+
+## Filling a study
 
 Use one UTF-8 CSV per table. Leave unused tables with their headers. Use study-specific pseudonyms. Read [field definitions](dictionary.csv) by table, tier and group. Start with the study record, then add only the linked records required for the study.
 

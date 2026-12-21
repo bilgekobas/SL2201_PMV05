@@ -10,9 +10,10 @@ Eleven adults completed four visits each. Every visit included morning and after
 | [Reusable data](data/README.md) · [Minute grid](data/minutes.csv) · [Endpoint votes](data/endpoint_votes.csv) | Processed observations, relative times and session-level responses |
 | [Experiment](metadata/experiment.csv) · [Participants](metadata/participants.csv) · [Sessions](metadata/sessions.csv) | Study keys, configuration, visit order and period |
 | [Protocol](protocol/README.md) · [WWMW field map](reference/README.md) · [Validation](qc/README.md) · [Coverage](qc/coverage.csv) | Definitions, source limitations and missingness |
+| [Empatica E4 archives](data/raw/empatica_e4) · [Inventory](data/raw/empatica_e4/manifest.csv) | Raw recording submission folder and availability |
 | [Archive](archive/README.md) | Previous scripts, model reports, figures and text outputs |
 
-Source data are available at [Zenodo](https://doi.org/10.5281/zenodo.16898458). The [SenseLab template](https://github.com/bilgekobas/SenseLab_Experiment_Template/tree/f888b6f3df8c9bf7bcf75247c2ee59a6759a6e77) extends the WWMW metadata framework with linked measurements, quality checks and analysis code. See [reporting limitations](protocol/applicability.md).
+The current [manuscript preprocessing](analysis/README.md) supplies the participant, session and measurement tables. The upstream data are adapted from Bilge Kobas and Sebastian Clark Koth, [SL2201-PMV05: Processed Dataset, v3](https://doi.org/10.5281/zenodo.16906420), Zenodo (2025), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [source and timing notes](metadata/README.md). The [SenseLab template](https://github.com/bilgekobas/SenseLab_Experiment_Template/tree/f888b6f3df8c9bf7bcf75247c2ee59a6759a6e77) extends the WWMW metadata framework with linked measurements, quality checks and analysis code. See [reporting limitations](protocol/applicability.md).
 
 ## Interactive overview
 
