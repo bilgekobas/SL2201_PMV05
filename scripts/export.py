@@ -69,16 +69,24 @@ write("metadata/signal_links",[dict(session_id=sid,table="data/physiology",field
     metric_id=k,start_s=0,end_s=10800) for sid in d.session_id for k in ("hr_bpm","skin_c","tonic_us")])
 write("data/context",ids.assign(source_rows=fr.source_rows,on_break=0,conflict=0,
     segment="exposure",location="Lab",valid_session=1))
-write("data/climate",ids.assign(ta_c=fr.tdb,tg_c=fr.tg,v_ms=fr.v_ms,rh_pct=fr.rh,
-    co2_ppm=fr.co2,clo=fr.clo,met=fr.met,outdoor_c=fr["tout-measured"],
-    archived_top_c=fr.top,archived_pmv=fr.pmv,in_room=1))
+# Supplementary harmonised estimates only. Retain the published MRT input
+# without claiming that the original globe correction used ISO 7726.
+from pythermalcomfort.models import pmv_ppd_iso
+from pythermalcomfort.utilities import operative_tmp, v_relative
+ta,tr,v,rh,met,clo=(fr[k].to_numpy() for k in ("tdb","mrt","v_ms","rh","met","clo"))
+vr=v_relative(v,met)
+kwargs=dict(tdb=ta,tr=tr,vr=vr,rh=rh,met=met,clo=clo,round_output=False)
+limited=pmv_ppd_iso(**kwargs)
+full=pmv_ppd_iso(**kwargs,limit_inputs=False)
+write("data/climate",ids.assign(ta_c=ta,tg_c=fr.tg,v_ms=v,rh_pct=rh,
+    co2_ppm=fr.co2,clo=clo,met=met,outdoor_c=fr["tout-measured"],
+    archived_top_c=fr.top,archived_pmv=fr.pmv,in_room=1,
+    top_iso_c=operative_tmp(ta,tr,v,standard="ISO"),vr_ms=vr,
+    pmv_iso=limited.pmv,ppd_iso_pct=limited.ppd,
+    pmv_unrestricted=full.pmv,ppd_unrestricted_pct=full.ppd,
+    outside_iso_limits=pd.isna(limited.pmv)&pd.notna(full.pmv)))
 write("data/physiology",ids.assign(hr_bpm=fr.device,skin_c=fr["skin-temp-wrist-smooth"],
     tonic_us=fr.eda_tonic))
-write("data/session_metrics",[dict(session_id=sid,signal=signal,segment="exposure",
-    value=g[field].median(),unit=unit,n_valid=g[field].count())
-    for sid,g in fr.groupby("session_id") for field,signal,unit in [
-    ("pmv","archived_pmv","1"),("top","archived_top_c","degC"),("SET_C","set_c","degC"),
-    ("device","hr_bpm","bpm"),("skin-temp-wrist-smooth","skin_c","degC"),("eda_tonic","tonic_us","uS")]])
 # Fields without a standard column retain their source names in a companion file.
 pd.concat([ids,fr[["mrt","ppd","SET_C","rmssd","hr-clean"]]],axis=1).to_csv(
     root/"data/exposure_extra.csv",index=False,float_format="%.10g")
@@ -110,3 +118,5 @@ write("analysis/contrasts",[dict(outcome=r.Outcome,contrast=r.Comparison+" / "+r
     p_value=r["Model p"],p_adjusted=r["Model Holm p"],model=r.Family+" session model")
     for _,r in contrasts.iterrows()])
 build()
+from session_metrics import run as summarize_sessions
+summarize_sessions()

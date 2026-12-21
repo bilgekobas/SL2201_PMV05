@@ -2,3 +2,6 @@ processing_id,signal,method,window_s,min_coverage,rule,software,version,referenc
 hr_bpm,hr_bpm,Median,60,0.9,Median of at least 54 readings between 40 and 200 bpm,Python,,analysis/device_hr.py
 skin_c,skin_c,Median,60,0.9,Median after screening and 0.1 Hz low-pass filter,Python,,analysis/preprocess.py
 tonic_us,tonic_us,Median,60,0.9,Median after screening and 0.05 Hz low-pass filter,Python,,analysis/preprocess.py
+top_iso_c,top_iso_c,operative_tmp,,,Supplementary calculation using archived MRT and current exposure inputs,pythermalcomfort,3.4.3,scripts/export.py
+pmv_iso,pmv_iso,pmv_ppd_iso,,,Supplementary calculation using archived MRT and current exposure inputs,pythermalcomfort,3.4.3,scripts/export.py
+ppd_iso_pct,ppd_iso_pct,pmv_ppd_iso,,,Supplementary calculation using archived MRT and current exposure inputs,pythermalcomfort,3.4.3,scripts/export.py

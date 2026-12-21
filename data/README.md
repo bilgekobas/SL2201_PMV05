@@ -2,7 +2,7 @@
 
 Join the [minute grid](minutes.csv) to [sessions](../metadata/sessions.csv) by session_id. Select valid_session = 1 for the 14,878 eligible starts. The 15,840-row grid includes 962 unobserved slots. Missing observations remain empty. Group duplicate timestamps by median before analysis. The primary models use the processed source files at their original precision.
 
-- [Climate](climate.csv) retains source operative temperature and PMV under archived_top_c and archived_pmv. The ISO recalculation columns are empty. In QC tables paired_top_n refers specifically to top_iso_c.
+- [Climate](climate.csv) retains manuscript operative temperature and PMV under archived_top_c and archived_pmv. Additional ISO calculations use the released MRT in [exposure_extra.csv](exposure_extra.csv), measured air speed for operative temperature and relative speed for PMV. The MRT derivation is not relabelled as an ISO correction. The range-checked PMV covers 7,415 of 14,878 eligible starts. Unrestricted estimates are flagged outside the model limits. QC paired_top_n refers to top_iso_c.
 - [Physiology](physiology.csv) contains screened Empatica device HR, wrist temperature and the tonic EDA proxy. No phasic decomposition was added to the PMV analysis.
 - [Additional variables](exposure_extra.csv) preserve mean radiant temperature (mrt, °C), predicted percentage dissatisfied (ppd, %), computed SET (SET_C, °C), supplementary pulse RMSSD (rmssd, ms) and pulse-derived HR (hr-clean, bpm).
 - [Session metrics](session_metrics.csv) give signal medians and valid counts. [Endpoint responses](endpoint_votes.csv) include all 83 questionnaires. [Timed votes](thermal_votes.csv) contain three responses for each of the 48 questionnaires within the exposure. Do not concatenate the two tables.
@@ -37,3 +37,8 @@ Use one application_id for a directly recorded observation or window, or one met
 Use recordings.csv for continuous channels. Record the overlap with the study grid in elapsed seconds, the channel rate and the sample count before quality screening. An unresolved physical unit may still have a verified model and signal definition. Leave application_id blank and set identity_status to unresolved in that case. Link untimed or event resources via metadata/resource_links.csv. Record limitations in qc/session_review.csv.
 
 The build also creates qc/availability.csv. Each session and signal has separate counts for all minutes, eligible minutes, measured minutes, measured eligible minutes and eligible minutes paired with operative temperature. A zero count cannot distinguish an uncollected measure from complete signal loss. Consult the acquisition records. These counts apply to the shared minute columns. For additional windows or event streams use the native tables.
+
+
+## Shared session summaries
+
+[session_metrics.csv](session_metrics.csv) reports per-session medians and available minute counts for each supported signal with at least one valid observation. Filter to eligible minutes before computing medians. These descriptive values use exported precision and do not replace model inputs. The [summary script](../scripts/session_metrics.py) keeps archived and range-checked estimates separate.

@@ -43,3 +43,6 @@ assert (root/"docs/index.html").read_bytes()==(root/"results/overview.html").rea
 assert len(read("results/contrasts_30"))==720 and len(read("results/contrasts_15"))==1440
 assert len(read("analysis/contrasts"))==len(read("results/session/all_contrasts"))==106
 print("Verified visits, sessions, signal counts, questionnaire alignment and current outputs.")
+
+from session_metrics import run as check_metrics
+check_metrics(check=True)

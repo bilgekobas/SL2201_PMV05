@@ -1,5 +1,5 @@
-condition_id,top_target_c,air_target_c,radiant_target_c,rh_target_pct,air_speed_target_ms,planned_clo,planned_met,pmv_target
-T1,27.4,27.4,27.4,40,0.1,0.49,1.1,0.51
-T2,27.6,26.5,28.6,40,0.1,0.49,1.1,0.49
-T3,30.77,30.75,30.8,40,0.75,0.49,1.1,0.49
-T4,32.25,32,32.5,40,0.75,0.25,1.1,0.49
+condition_id,top_target_c,air_target_c,radiant_target_c,rh_target_pct,air_speed_target_ms,planned_clo,planned_met,pmv_target,chamber_target_c
+T1,27.4,27.4,27.4,40,0.1,0.49,1.1,0.51,
+T2,27.6,26.5,28.6,40,0.1,0.49,1.1,0.49,
+T3,30.77,30.75,30.8,40,0.75,0.49,1.1,0.49,
+T4,32.25,32,32.5,40,0.75,0.25,1.1,0.49,

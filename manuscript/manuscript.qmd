@@ -1,0 +1,23 @@
+---
+title: "SL2201 · working outline"
+format: [html, docx]
+bibliography: references.bib
+---
+
+# Introduction
+
+# Methods
+
+## Participants and protocol
+
+## Measurements and processing
+
+## Statistical analysis
+
+# Results
+
+# Discussion
+
+# Data and code availability
+
+# References
