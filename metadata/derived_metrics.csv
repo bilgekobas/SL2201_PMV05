@@ -1,0 +1,4 @@
+metric_id,exp_id,signal,unit,formula,processing_id,reference
+hr_bpm,SL2201,hr_bpm,bpm,Median of at least 54 readings between 40 and 200 bpm,hr_bpm,analysis/device_hr.py
+skin_c,SL2201,skin_c,degC,Median after screening and 0.1 Hz low-pass filter,skin_c,analysis/preprocess.py
+tonic_us,SL2201,tonic_us,uS,Median after screening and 0.05 Hz low-pass filter,tonic_us,analysis/preprocess.py

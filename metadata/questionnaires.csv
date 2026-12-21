@@ -1,0 +1,4 @@
+scale_id,exp_id,construct,question,scale_type,minimum,maximum,response_codes,anchors,language,mode,planned_phase,form_ref
+tsv,SL2201,Thermal sensation,,ordinal,-3,3,,Cold | Neutral | Hot,,,endpoint,analysis/half_plots.py
+tcv,SL2201,Thermal comfort,,ordinal,0,4,,Comfortable | Extremely uncomfortable,,,endpoint,analysis/half_plots.py
+tpv,SL2201,Thermal preference,,ordinal,-3,3,,Much cooler | No change | Much warmer,,,endpoint,analysis/half_plots.py

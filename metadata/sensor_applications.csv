@@ -1,0 +1,1 @@
+application_id,session_id,measurement_id,device_id,calibration_id,start_s,end_s,clock_offset_s,site_override,side_override,frequency_override_hz,configuration_override,interruptions,source_id

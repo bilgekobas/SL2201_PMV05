@@ -1,0 +1,6 @@
+code,field_value,meaning
+not_reported,empty,The accessible documentation does not supply the value
+not_collected,empty,Confirmed that the study did not record the value
+not_applicable,empty,The field does not apply to the study or record
+unknown,empty,The field applies but the value is unknown
+protocol_derived,present,The value follows from a documented protocol rule

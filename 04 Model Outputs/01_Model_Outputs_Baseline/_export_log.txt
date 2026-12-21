@@ -1,1 +1,0 @@
-Processed variables with contrasts: skin_temp_wrist_smooth, EDA_Tonic, hr_clean, rmssd, lf_hf

@@ -1,0 +1,4 @@
+model_signal_id,model_id,signal,principle,unit,accuracy,resolution,measurement_range,supported_sampling
+device_hr,wrist,device_hr,PPG,bpm,,,,
+temperature,wrist,temperature,Contact temperature,degC,,,,
+eda,wrist,eda,Skin conductance,uS,,,,

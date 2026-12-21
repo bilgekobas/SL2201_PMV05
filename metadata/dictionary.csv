@@ -1,0 +1,548 @@
+table,field,unit,definition,tier,group,coding_guidance,notes
+analysis/contrasts,outcome,,Outcome,local,,,
+analysis/contrasts,contrast,,Contrast,local,,,
+analysis/contrasts,estimate,,Estimate,local,,,
+analysis/contrasts,unit,,Unit of the corresponding measurement,local,,,
+analysis/contrasts,ci_low,,Ci low,local,,,
+analysis/contrasts,ci_high,,Ci high,local,,,
+analysis/contrasts,p_value,,P value,local,,,
+analysis/contrasts,p_adjusted,,P adjusted,local,,,
+analysis/contrasts,model,,Model,local,,,
+analysis/contrasts,n_participants,,N participants,local,,,
+data/behaviour,session_id,,Unique identifier of one participant session,local,,,
+data/behaviour,minute,min,Zero-based elapsed minute within session,local,,,
+data/behaviour,event,,Event,local,,,
+data/behaviour,delta_clo,clo,Delta clo,local,,,
+data/behaviour,matched,,Event falls within session bounds,local,,,
+data/climate,part_id,,Study-specific participant pseudonym,local,,,
+data/climate,session_id,,Unique identifier of one participant session,local,,,
+data/climate,minute,min,Zero-based elapsed minute within session,local,,,
+data/climate,logger_recovery,,Logger recovery,local,,,
+data/climate,ta_c,°C,Air temperature,local,,,
+data/climate,tg_c,°C,Globe temperature,local,,,
+data/climate,tr_iso_c,°C,Mean radiant temperature using the specified ISO method,local,,,
+data/climate,v_ms,m/s,Ambient air speed,local,,,
+data/climate,vr_ms,m/s,Relative air speed,local,,,
+data/climate,rh_pct,%,Rh pct,local,,,
+data/climate,co2_ppm,ppm,Co2 ppm,local,,,
+data/climate,outdoor_c,°C,Outdoor c,local,,,
+data/climate,clo,clo,Clothing insulation,local,,,
+data/climate,met,met,Metabolic rate,local,,,
+data/climate,top_iso_c,°C,Operative temperature using the specified ISO method,local,,,
+data/climate,pmv_iso,,Pmv iso,local,,,
+data/climate,ppd_iso_pct,%,Ppd iso pct,local,,,
+data/climate,archived_top_c,°C,Archived top c,local,,,
+data/climate,archived_pmv,,Archived pmv,local,,,
+data/climate,pmv_unrestricted,,Pmv unrestricted,local,,,
+data/climate,ppd_unrestricted_pct,%,Ppd unrestricted pct,local,,,
+data/climate,outside_iso_limits,,Outside iso limits,local,,,
+data/climate,in_room,,Confirmed presence in test room,local,,,
+data/climate,illuminance_lx,lx,Illuminance lx,local,,,
+data/climate,melanopic_edi_lx,lx,Melanopic edi lx,local,,,
+data/context,part_id,,Study-specific participant pseudonym,local,,,
+data/context,session_id,,Unique identifier of one participant session,local,,,
+data/context,minute,min,Zero-based elapsed minute within session,local,,,
+data/context,clock,HH:MM,Clock,local,,,
+data/context,segment,,"Exposure, baseline, break, transit, sleep or other defined interval",local,,,
+data/context,location,,Location,local,,,
+data/context,on_break,,On break,local,,,
+data/context,conflict,,Conflicting source records,local,,,
+data/context,source_rows,,Source records per grid minute,local,,,
+data/context,valid_session,,Minute or segment eligible under protocol timing and presence rules,local,,,
+data/device_tags,session_id,,Unique identifier of one participant session,local,,,
+data/device_tags,minute,min,Zero-based elapsed minute within session,local,,,
+data/device_tags,second,s,Seconds from session origin,local,,,
+data/device_tags,matched,,Event falls within session bounds,local,,,
+data/minutes,part_id,,Study-specific participant pseudonym,local,,,
+data/minutes,session_id,,Unique identifier of one participant session,local,,,
+data/minutes,minute,min,Zero-based elapsed minute within session,local,,,
+data/minutes,ta_c,°C,Air temperature,local,,,
+data/minutes,tg_c,°C,Globe temperature,local,,,
+data/minutes,rh_pct,%,Rh pct,local,,,
+data/minutes,v_ms,m/s,Ambient air speed,local,,,
+data/minutes,co2_ppm,ppm,Co2 ppm,local,,,
+data/minutes,clo,clo,Clothing insulation,local,,,
+data/minutes,tr_iso_c,°C,Mean radiant temperature using the specified ISO method,local,,,
+data/minutes,archived_pmv,,Archived pmv,local,,,
+data/minutes,archived_top_c,°C,Archived top c,local,,,
+data/minutes,outdoor_c,°C,Outdoor c,local,,,
+data/minutes,source_rows,,Source records per grid minute,local,,,
+data/minutes,on_break,,On break,local,,,
+data/minutes,location,,Location,local,,,
+data/minutes,conflict,,Conflicting source records,local,,,
+data/minutes,logger_recovery,,Logger recovery,local,,,
+data/minutes,eda_n,,Usable EDA samples,local,,,
+data/minutes,tonic_us,µS,Tonic electrodermal activity,local,,,
+data/minutes,phasic_rms_us,µS,Root mean square of phasic EDA,local,,,
+data/minutes,phasic_mean_us,µS,Phasic mean us,local,,,
+data/minutes,temp_n,,Usable skin temperature samples,local,,,
+data/minutes,skin_c,°C,Wrist skin temperature,local,,,
+data/minutes,hr_n,,Usable heart rate samples,local,,,
+data/minutes,hr_bpm,bpm,Hr bpm,local,,,
+data/minutes,met,met,Metabolic rate,local,,,
+data/minutes,clock,HH:MM,Clock,local,,,
+data/minutes,top_iso_c,°C,Operative temperature using the specified ISO method,local,,,
+data/minutes,vr_ms,m/s,Relative air speed,local,,,
+data/minutes,pmv_iso,,Pmv iso,local,,,
+data/minutes,ppd_iso_pct,%,Ppd iso pct,local,,,
+data/minutes,pmv_unrestricted,,Pmv unrestricted,local,,,
+data/minutes,ppd_unrestricted_pct,%,Ppd unrestricted pct,local,,,
+data/minutes,outside_iso_limits,,Outside iso limits,local,,,
+data/minutes,in_room,,Confirmed presence in test room,local,,,
+data/minutes,events,,Events,local,,,
+data/minutes,stress_presses,,Stress presses,local,,,
+data/minutes,segment,,"Exposure, baseline, break, transit, sleep or other defined interval",local,,,
+data/minutes,valid_session,,Minute or segment eligible under protocol timing and presence rules,local,,,
+data/minutes,skin_neck_c,°C,Skin neck c,local,,,
+data/minutes,skin_ankle_c,°C,Skin ankle c,local,,,
+data/minutes,core_c,°C,Core c,local,,,
+data/minutes,illuminance_lx,lx,Illuminance lx,local,,,
+data/minutes,melanopic_edi_lx,lx,Melanopic edi lx,local,,,
+data/observations,session_id,,Unique identifier of one participant session,local,,,
+data/observations,second,s,Seconds from session origin,local,,,
+data/observations,application_id,,One signal on a physical unit during one session interval,local,,,
+data/observations,signal,,Variable code shared across tables,local,,,
+data/observations,value,,Observed or derived value in specified unit or scale,local,,,
+data/observations,unit,,Unit of the corresponding measurement,local,,,
+data/observations,valid,,Valid,local,,,
+data/observations,reason,,Reason,local,,,
+data/observations,metric_id,,Derived variable definition,local,,,
+data/physiology,part_id,,Study-specific participant pseudonym,local,,,
+data/physiology,session_id,,Unique identifier of one participant session,local,,,
+data/physiology,minute,min,Zero-based elapsed minute within session,local,,,
+data/physiology,hr_bpm,bpm,Hr bpm,local,,,
+data/physiology,skin_c,°C,Wrist skin temperature,local,,,
+data/physiology,tonic_us,µS,Tonic electrodermal activity,local,,,
+data/physiology,phasic_mean_us,µS,Phasic mean us,local,,,
+data/physiology,phasic_rms_us,µS,Root mean square of phasic EDA,local,,,
+data/physiology,hr_n,,Usable heart rate samples,local,,,
+data/physiology,temp_n,,Usable skin temperature samples,local,,,
+data/physiology,eda_n,,Usable EDA samples,local,,,
+data/physiology,skin_neck_c,°C,Skin neck c,local,,,
+data/physiology,skin_ankle_c,°C,Skin ankle c,local,,,
+data/physiology,core_c,°C,Core c,local,,,
+data/recordings,recording_id,,Unique recording channel or event stream,local,,,
+data/recordings,session_id,,Recording session,local,,,
+data/recordings,source_id,,File inventory key,local,,,
+data/recordings,measurement_id,,Planned signal definition,local,,,
+data/recordings,application_id,,Verified physical application when known,local,,,
+data/recordings,start_s,s,Clipped start from grid origin,local,,,
+data/recordings,end_s,s,Clipped exclusive end,local,,,
+data/recordings,frequency_hz,Hz,Channel sampling frequency,local,,,
+data/recordings,samples,,Samples inside the clipped interval,local,,,
+data/recordings,identity_status,,linked or unresolved,local,,,
+data/segments,session_id,,Unique identifier of one participant session,local,,,
+data/segments,start_s,s,Inclusive elapsed start,local,,,
+data/segments,end_s,s,Exclusive elapsed end,local,,,
+data/segments,segment,,"Exposure, baseline, break, transit, sleep or other defined interval",local,,,
+data/segments,location,,Location,local,,,
+data/segments,valid_session,,Minute or segment eligible under protocol timing and presence rules,local,,,
+data/session_metrics,session_id,,Unique identifier of one participant session,local,,,
+data/session_metrics,signal,,Variable code shared across tables,local,,,
+data/session_metrics,segment,,"Exposure, baseline, break, transit, sleep or other defined interval",local,,,
+data/session_metrics,value,,Observed or derived value in specified unit or scale,local,,,
+data/session_metrics,unit,,Unit of the corresponding measurement,local,,,
+data/session_metrics,n_valid,,N valid,local,,,
+data/session_metrics,metric_id,,Derived variable definition,local,,,
+data/surveys,session_id,,Unique identifier of one participant session,local,,,
+data/surveys,second,s,Seconds from session origin,local,,,
+data/surveys,scale_id,,Protocol questionnaire item or scale identifier,local,,,
+data/surveys,value,,Observed or derived value in specified unit or scale,local,,,
+data/surveys,administration_id,,Individual administration of one questionnaire or task,local,,,
+data/task_results,session_id,,Session id,local,,,
+data/task_results,administration_id,,Individual administration of one questionnaire or task,local,,,
+data/task_results,second,s,Second,local,,,
+data/task_results,outcome,,Outcome,local,,,
+data/task_results,value,,Value,local,,,
+data/task_results,unit,,Unit,local,,,
+data/task_results,valid,,Valid,local,,,
+data/thermal_votes,session_id,,Unique identifier of one participant session,local,,,
+data/thermal_votes,minute,min,Zero-based elapsed minute within session,local,,,
+data/thermal_votes,second,s,Seconds from session origin,local,,,
+data/thermal_votes,feedback,,Feedback,local,,,
+data/thermal_votes,scale_id,,Protocol questionnaire item or scale identifier,local,,,
+data/thermal_votes,value,,Observed or derived value in specified unit or scale,local,,,
+data/thermal_votes,administration_id,,Individual administration of one questionnaire or task,local,,,
+data/windows,session_id,,Unique identifier of one participant session,local,,,
+data/windows,start_s,s,Inclusive elapsed start,local,,,
+data/windows,end_s,s,Exclusive elapsed end,local,,,
+data/windows,application_id,,One signal on a physical unit during one session interval,local,,,
+data/windows,signal,,Variable code shared across tables,local,,,
+data/windows,value,,Observed or derived value in specified unit or scale,local,,,
+data/windows,unit,,Unit of the corresponding measurement,local,,,
+data/windows,coverage,fraction,Fraction of window supported by valid data,local,,,
+data/windows,valid,,Valid,local,,,
+data/windows,metric_id,,Derived variable definition,local,,,
+metadata/administrations,administration_id,,Individual administration of one questionnaire or task,local,,,
+metadata/administrations,session_id,,Session id,local,,,
+metadata/administrations,scale_id,,Protocol questionnaire item or scale identifier,local,,,
+metadata/administrations,task_id,,Protocol task identifier,local,,,
+metadata/administrations,second,s,Second,local,,,
+metadata/administrations,phase,,Phase,local,,,
+metadata/administrations,language,,Language,local,,,
+metadata/administrations,mode,,Mode,local,,,
+metadata/administrations,completion,,Completion,local,,,
+metadata/administrations,override,,Override,local,,,
+metadata/administrations,response_ref,,Response ref,local,,,
+metadata/calibrations,calibration_id,,Calibration ID,1,Core IDs,Unique code (e.g. CAL-001),Primary key
+metadata/calibrations,device_id,,Device ID,1,Core IDs,Foreign key → Device Registry,"Unique physical device unit ID, not a model or signal ID; primary key used by session applications and calibration logs"
+metadata/calibrations,calibration_date,,Calibration date,1,Core IDs,YYYY-MM-DD,
+metadata/calibrations,method,,Calibration method,1 (conditional),Method,Water bath 5-point / manometer check / electronic bridge check / flow-meter verification,Distinguish calibration from functional verification and software/signal-processing validation
+metadata/calibrations,reference_instrument,,Reference instrument,1 (conditional),Method,Brand + model (e.g. Fluke 1502A / Heidolph reference manometer),
+metadata/calibrations,reference_accuracy,,Reference accuracy,2,Method,±0.01 °C / ±0.1 mmHg,Traceability of the reference
+metadata/calibrations,test_points,,Calibration points tested,2,Results,"List of values (e.g. 30, 34, 37, 40 °C)",
+metadata/calibrations,offsets,,Raw offset per point,2 (conditional),Results,Measured − reference at each point,"e.g. +0.12 °C at 34 °C, −0.03 °C at 37 °C"
+metadata/calibrations,correction_equation,,Correction equation,1 (conditional),Results,y = 0.998x + 0.14,Only when calibration yields a correction; not applicable to verification-only procedures
+metadata/calibrations,pass_fail,,Pass / fail,1 (conditional),Results,Pass / Fail / Conditional,When defined acceptance criteria exist; include criterion and outcome
+metadata/calibrations,operator,,Operator,3,Administration,Initials or name,
+metadata/calibrations,next_due,,Next calibration due,3,Administration,"YYYY-MM-DD or ""before experiment X""",
+metadata/calibrations,notes,,Notes,3,Administration,Free text,"Drift patterns, anomalies, unusual readings"
+metadata/calibrations,signal,,Signal,local,,,
+metadata/calibrations,source_id,,Stable reference into metadata/sources,local,,,
+metadata/conditions,condition_id,,Condition id,local,,,
+metadata/conditions,exp_id,,Exp id,local,,,
+metadata/conditions,label,,Label,local,,,
+metadata/conditions,air_target_c,°C,Air target c,local,,,
+metadata/conditions,rh_target_pct,%,Rh target pct,local,,,
+metadata/conditions,light_target_lx,lx,Light target lx,local,,,
+metadata/conditions,intervention,,Intervention,local,,,
+metadata/conditions,planned_met,met,Planned met,local,,,
+metadata/conditions,planned_clo,clo,Planned clo,local,,,
+metadata/derived_metrics,metric_id,,Derived variable definition,local,,,
+metadata/derived_metrics,exp_id,,Exp id,local,,,
+metadata/derived_metrics,signal,,Signal,local,,,
+metadata/derived_metrics,unit,,Unit,local,,,
+metadata/derived_metrics,formula,,Formula,local,,,
+metadata/derived_metrics,processing_id,,Versioned analysis or preprocessing rule,local,,,
+metadata/derived_metrics,reference,,Reference,local,,,
+metadata/device_models,model_id,,Manufacturer and model identifier shared across units,local,,,
+metadata/device_models,brand,,Brand,local,,,
+metadata/device_models,model,,Model,local,,,
+metadata/device_models,manufacturer_url,,Manufacturer url,local,,,
+metadata/devices,device_id,,Device ID,1,Core IDs,"Unique alphanumeric code (e.g. TMP-01, ECG-A)","Unique physical device unit ID, not a model or signal ID; primary key used by session applications and calibration logs"
+metadata/devices,principle,,Sensor principle,1,Core IDs,NTC thermistor / Ag/AgCl electrode / optical PPG / oscillometric cuff / ventilated capsule,Signal-specific where necessary; identify modality in experiment-level measurement definitions
+metadata/devices,supported_signals,,Supported signal / modality,1,Core IDs,"Controlled list of direct signals (e.g. Tsk, ECG, EDA, acceleration)","Physical-unit registry summary; signal-specific accuracy, resolution and sampling require separate measurement definitions"
+metadata/devices,brand,,Brand,1,Device identity,Maxim Integrated / Biopac / Polar / Finapres,Manufacturer name
+metadata/devices,model,,Model,1,Device identity,DS1922L / MP160 / H10 / Nova 2,Commercial model name
+metadata/devices,model_id,,Device model ID,1,Device identity,Stable manufacturer/model identifier,Shared across units of the same model; distinct from physical Device ID
+metadata/devices,serial_number,,Serial number,1,Device identity,Alphanumeric from device label,—
+metadata/devices,firmware,,Firmware / software version,2,Device identity,v3.2.1 / HOBOware 3.7,Record at time of study; can change between experiments
+metadata/devices,accuracy,,Nominal accuracy,2,Specifications,±0.5 °C / ±3 mmHg / ±0.001 µS,Manufacturer specification; specify signal/modality if device is multimodal
+metadata/devices,resolution,,Resolution,2,Specifications,0.0625 °C / 1 ms IBI / 0.001 µS,Manufacturer specification; specify signal/modality if device is multimodal
+metadata/devices,measurement_range,,Measurement range,2,Specifications,Numeric range and units,Specify signal and units if device is multimodal
+metadata/devices,supported_sampling,,Supported sampling configuration,2,Specifications,Supported rate(s)/range in Hz or spot measurement; per signal if needed,"Capability, not actual configured rate; experiment default and session overrides stored separately"
+metadata/devices,notes,,Notes,3,Specifications,Free text,"Hardware faults, repairs, firmware updates, modifications"
+metadata/experiment,exp_id,,Experiment ID,1,Core IDs,Unique alphanumeric code,—
+metadata/experiment,study,,Experiment name,1,Core IDs,Descriptive title,—
+metadata/experiment,publications,,Related paper(s),1,Core IDs,Publication title(s) / stable IDs,Link publications
+metadata/experiment,publication_dois,,Related paper DOI(s),1,Core IDs,DOI list,One or multiple papers
+metadata/experiment,principal_investigators,,Principal investigator(s),1,Core IDs,Name(s) or initials,—
+metadata/experiment,researchers,,Researcher(s),1,Core IDs,Name(s) or initials,—
+metadata/experiment,contact,,Contact information,1,Core IDs,Email,—
+metadata/experiment,laboratories,,Lab(s),1,Core IDs,Lab or unit name,—
+metadata/experiment,institutions,,Institute(s),1,Core IDs,Organisational affiliation,—
+metadata/experiment,testing_locations,,Physical testing location(s),1,Core IDs,"Site ID, building/laboratory, city and country; coordinates if appropriate","Physical location of exposure/testing, distinct from institutional affiliation; protect sensitive sites"
+metadata/experiment,testing_site_ids,,Testing site ID(s),1,Core IDs,Stable code for each physical testing site,"Link to physical testing location(s), distinct from institutional affiliation"
+metadata/experiment,ethics_status,,Ethics status,1,Ethics & governance,Approved / exempt / pending / not_reported,Separate from committee and approval ID
+metadata/experiment,ethics_committee,,Ethics committee,1,Ethics & governance,Full name,—
+metadata/experiment,ethics_approval_id,,Ethics approval ID / Code,1,Ethics & governance,Approval number,—
+metadata/experiment,registration_timing,,Registration timing,2,Ethics & governance,Prospective / retrospective / not_applicable,If registered
+metadata/experiment,approval_date,,Approval date,2,Ethics & governance,YYYY-MM-DD,—
+metadata/experiment,amendments,,Amendments / versions,2,Ethics & governance,Yes/No; brief notes,—
+metadata/experiment,data_protection,,Data protection compliance,1,Ethics & governance,"GDPR, HIPAA, other",—
+metadata/experiment,registration,,Preregistration ID,2–3,Ethics & governance,OSF / clinicaltrials.gov link,—
+metadata/experiment,environment,,Study environment,1,Study type,Laboratory / Field / Hybrid,—
+metadata/experiment,design,,Study design,1,Study type,Controlled / Observational / Interventional,—
+metadata/experiment,structure,,Experimental structure,2,Study type,"Between-subjects, Within-subjects, Repeated measures, Crossover, Pre–Post",Multiple can apply
+metadata/experiment,randomised,,Randomisation used,1,Study type,Yes / No / not_applicable,Separate from Tier 2 method
+metadata/experiment,randomisation_method,,Randomisation method,2,Study type,Simple / block / stratified / Latin square / other / not_applicable,Specify method only; status captured in Randomisation used
+metadata/experiment,allocation_concealment,,Allocation concealment,2,Study type,Yes / No / not_reported / not_applicable,When applicable
+metadata/experiment,participant_blinding,,Participant blinding,2,Study type,Yes / No / not_feasible / not_applicable,Participant blinding assessed separately from investigator blinding
+metadata/experiment,investigator_blinding,,Investigator blinding,2,Study type,Yes / No / not feasible,Separate from participant blinding
+metadata/experiment,start_date,,Start date of experiment,1,Timing & schedule,YYYY-MM-DD,—
+metadata/experiment,end_date,,End date of experiment,1,Timing & schedule,YYYY-MM-DD,—
+metadata/experiment,typical_duration_min,min,Typical session duration,1,Timing & schedule,Minutes or hours,—
+metadata/experiment,planned_normalisation_min,min,Typical normalisation duration (min),1,Timing & schedule,Numeric minutes,Planned; actual recorded per session
+metadata/experiment,planned_start,,Standard session start time,1,Timing & schedule,hh:mm (24-h format),—
+metadata/experiment,planned_end,,Standard session end time,1,Timing & schedule,hh:mm (24-h format),—
+metadata/experiment,planned_sessions_per_participant,,Planned sessions per participant,1,Timing & schedule,Integer,Protocol-defined
+metadata/experiment,intersession_rule,,Intersession rule,2,Timing & schedule,Washout / interval / scheduling rule,Planned minimum interval
+metadata/experiment,planned_activity,,Planned activity / metabolic rate,1,Timing & schedule,Activity description and planned MET if applicable,Session-level actual MET recorded if different
+metadata/experiment,planned_clothing,,Planned clothing specification,1,Timing & schedule,Ensemble description and target clo if standardised,Session-level realised clothing recorded when changed
+metadata/experiment,sample_size_method,,Sample-size method,1,Study population,A priori / pilot / feasibility / other,State method or calculation
+metadata/experiment,target_n,,Target sample size,2,Study population,Integer,—
+metadata/experiment,screened_n,,Screened N,2,Study population,Integer,Recruitment denominator
+metadata/experiment,enrolled_n,,Enrolled N,2,Study population,Integer,Recruitment denominator
+metadata/experiment,randomised_n,,Randomised N,2,Study population,Integer / not_applicable,Allocation denominator
+metadata/experiment,completed_n,,Completed N,2,Study population,Integer,—
+metadata/experiment,primary_analysis_n,,Primary-analysis N,1,Study population,Integer,Primary outcome denominator
+metadata/experiment,recruitment_method,,Recruitment method,3,Study population,Text,Recruitment provenance
+metadata/experiment,compensation,,Compensation,2,Study population,"Amount, currency and conditions",If applicable
+metadata/experiment,demographic_counts,,Demographic summary counts (derived),2,Study population,Counts calculated from participant records,Optional; do not duplicate manual sex/gender coding
+metadata/experiment,age_range,years,Age range,1,Study population,Minimum–maximum,e.g. “21–35 years”
+metadata/experiment,population,,Population description,1,Study population,Free text,"e.g. “Healthy university students”, “Sedentary adults aged 20–40”"
+metadata/experiment,inclusion_criteria,,Inclusion criteria,1,Study population,Free text or list,—
+metadata/experiment,exclusion_criteria,,Exclusion criteria,1,Study population,Free text or list,—
+metadata/experiment,domains,,Study domain(s),1,Intervention,Thermal / Humidity / Air movement / Light / IAQ / Acoustics,Multiple allowed
+metadata/experiment,intervention,,Intervention description,1,Intervention,Free text,Planned exposure/intervention; realised deviations recorded per session
+metadata/experiment,condition_count,,Number of conditions,1,Intervention,Integer,—
+metadata/experiment,condition_labels,,Condition labels,1,Intervention,Text labels,—
+metadata/experiment,temperature_series_type,,Temperature-series type,2,Intervention,Fixed / stepped / variable / mixed / not_applicable,For thermal exposure
+metadata/experiment,temperature_min_c,°C,Tested temperature minimum (°C),1,Intervention,Numeric / not_applicable,If temperature is manipulated
+metadata/experiment,temperature_max_c,°C,Tested temperature maximum (°C),1,Intervention,Numeric / not_applicable,If temperature is manipulated
+metadata/experiment,temperature_targets_c,°C,Tested temperature targets (°C),1,Intervention,List / not_applicable,All planned targets
+metadata/experiment,condition_notes,,Condition notes,2,Intervention,Text,Describe exposure schedule
+metadata/experiment,behaviour_rules,,Standardised behaviour rules,1,Intervention,"Resting, sitting, acclimatisation / normalisation, movement, eating, drinking protocols","Planned activity, clothing, meals and behavioural controls; actual departures recorded at session level"
+metadata/experiment,food_drink_plan,,Planned food / drink provision,2 (conditional),Intervention,"Types, quantities, timing, nutritional standardisation",Protocol-level provisions; actual consumption recorded at session level
+metadata/experiment,spatial_typology,,Spatial typology,1,Environment & equipment (experiment-level),Office / Residential / Educational / Public / etc.,—
+metadata/experiment,hvac,,HVAC system description,2,Environment & equipment (experiment-level),"AC model, radiant panel specifications, air-velocity sources",—
+metadata/experiment,room_dimensions,,Room dimensions,3,Environment & equipment (experiment-level),m² or m³,—
+metadata/experiment,planned_environmental_variables,,Planned environmental variables,1,Environment & equipment (experiment-level),List of quantities,Define methods and sampling in linked data
+metadata/experiment,instrument_heights,,Environmental instrument heights,1,Environment & equipment (experiment-level),Height(s) and units,When applicable
+metadata/experiment,questionnaire_task_ref,,Questionnaire/task definitions reference,2,Environment & equipment (experiment-level),URI / table identifier,"Exact wording, codes, anchors, language, timing"
+metadata/experiment,measurement_definitions_ref,,Direct measurement definitions reference,1,Environment & equipment (experiment-level),URI / table identifier,"Signal, device, default placement, configured rate, derived metrics"
+metadata/experiment,baseline_control,,Baseline environmental control,1,Environment & equipment (experiment-level),"Air temperature, radiant temperature, humidity, lighting ranges",Multiple allowed
+metadata/experiment,calibration_ref,,Calibration reference,2,Environment & equipment (experiment-level),Link to calibration log entries for this study,Foreign key to calibrations.tsv; replaces free-text calibration notes
+metadata/experiment,research_question,,Primary research question,1,Scientific rationale & analysis,Text,Authoritative study question; optional PICOT synopsis can be generated
+metadata/experiment,target_construct,,Target physiological process / construct,1,Scientific rationale & analysis,Text,Mechanistic rationale
+metadata/experiment,primary_outcome,,Primary outcome definition,1,Scientific rationale & analysis,Operational definition,"Authoritative operational definition including signal, metric and analysis window; optional PICOT summary derived from these fields"
+metadata/experiment,primary_analysis,,Primary analysis approach,1,Scientific rationale & analysis,Method / statistical model,Link plan or code
+metadata/experiment,repository,,Data repository,1,Data availability,OSF / Zenodo / Figshare / institutional repository / none,Where the dataset will be or is deposited
+metadata/experiment,dataset_doi_or_url,,Dataset DOI / link,1,Data availability,"URL or DOI; ""in preparation"" if not yet available",—
+metadata/experiment,raw_access,,Raw-data access,1,Data availability,Open / restricted / request / unavailable,Separate from processed data
+metadata/experiment,processed_access,,Processed-data access,1,Data availability,Open / restricted / request / unavailable,Separate from raw data
+metadata/experiment,code_access,,Code access,1,Data availability,Repository URL or access status,Analysis and processing scripts
+metadata/experiment,licence,,Licence,2,Data availability,Licence identifier,For data/code as applicable
+metadata/experiment,metadata_availability,,Metadata availability,1,Data availability,Whether structured metadata (this schema) is shared independently of raw data,Metadata can often be shared even when raw data cannot
+metadata/experiment,participants,,"Participant record count, separate from analysis N",local,,,
+metadata/experiment,sessions,,Session record count including untimed records,local,,,
+metadata/experiment,timezone,,Timezone,local,,,
+metadata/experiment,interval_s,s,Interval s,local,,,
+metadata/experiment,protocol_version,,Protocol version,local,,,
+metadata/experiment,sex_variable_definition,,Construct and coding for participants.sex,local,,,
+metadata/experiment,planned_met,met,Planned met,local,,,
+metadata/measurement_definitions,measurement_id,,Planned study signal and default acquisition settings,local,,,
+metadata/measurement_definitions,exp_id,,Exp id,local,,,
+metadata/measurement_definitions,model_signal_id,,Channel capability shared across units of one model,local,,,
+metadata/measurement_definitions,signal,,Signal,local,,,
+metadata/measurement_definitions,method,,Method,local,,,
+metadata/measurement_definitions,site,,Site,local,,,
+metadata/measurement_definitions,side,,Side,local,,,
+metadata/measurement_definitions,anatomical_code,,Site code with vocabulary and version,local,,,
+metadata/measurement_definitions,height_m,m,Height m,local,,,
+metadata/measurement_definitions,frequency_hz,Hz,Frequency hz,local,,,
+metadata/measurement_definitions,unit,,Unit,local,,,
+metadata/measurement_definitions,configuration,,Configuration,local,,,
+metadata/measurement_definitions,verification_ref,,Verification ref,local,,,
+metadata/measurement_definitions,resource_id,,Default data resource ID in metadata/sources,local,,,
+metadata/metric_inputs,metric_id,,Derived variable definition,local,,,
+metadata/metric_inputs,measurement_id,,Planned study signal and default acquisition settings,local,,,
+metadata/metric_inputs,input_metric_id,,Upstream derived variable used as an input,local,,,
+metadata/model_signals,model_signal_id,,Channel capability shared across units of one model,local,,,
+metadata/model_signals,model_id,,Manufacturer and model identifier shared across units,local,,,
+metadata/model_signals,signal,,Signal,local,,,
+metadata/model_signals,principle,,Principle,local,,,
+metadata/model_signals,unit,,Unit,local,,,
+metadata/model_signals,accuracy,,Accuracy,local,,,
+metadata/model_signals,resolution,,Resolution,local,,,
+metadata/model_signals,measurement_range,,Lower and upper supported values with units,local,,,
+metadata/model_signals,supported_sampling,,Supported sampling,local,,,
+metadata/participants,part_id,,Participant ID,1,Core IDs,"Text ID (e.g. P01, SL23_001)",— (lab-defined)
+metadata/participants,exp_id,,Experiment ID,1,Core IDs,Stable experiment code,Foreign key
+metadata/participants,cohort,,Study / cohort,1,Core IDs,"Text (e.g. PMV05 – Red, ACvsFR – AC)",— (lab-defined)
+metadata/participants,arm,,Arm / group,1,Core IDs,Allocation label / not_applicable,If assigned
+metadata/participants,age_y,years,Age,1,Demographics & morphology,Numeric (years at first session),"Direct (derived from DOB if stored). If ethics committees do not allow, then age group according to a medically agreed on standard {cite:p}diaz_call_2021"
+metadata/participants,sex,,Sex-related variable,1,Demographics & morphology,Study-defined sex-related measure/category,Define construct and coding; transgender identity is not a sex category
+metadata/participants,gender_identity,,Gender identity (optional; separately coded),2,Demographics & morphology,Categorical or free text,— (lab-defined wording)
+metadata/participants,height_cm,cm,Height,1,Demographics & morphology,"Numeric (cm), self-reported or measured (flag which)",Stadiometer; self-report
+metadata/participants,weight_kg,kg,Weight,1,Demographics & morphology,"Numeric (kg), self-reported or measured","Scale or self-report. If measured, note method (e.g. nude, underwear, fasting morning, etc.)"
+metadata/participants,bmi,kg/m²,BMI,1,Demographics & morphology,"Numeric (kg·m⁻²), derived",Calculation from height and weight
+metadata/participants,bsa_m2,m²,Body surface area (BSA),2,Demographics & morphology,Numeric (m²),"Du Bois & Du Bois, Mosteller, etc. (formula documented)"
+metadata/participants,body_fat_pct,%,Body fat %,2,Demographics & morphology,Numeric (%),"BIA, DXA, skinfolds, BodPod, etc."
+metadata/participants,muscle_pct,%,Muscle (%),2,Demographics & morphology,Percentage,Specify measurement method
+metadata/participants,resting_energy_kcal_day,kcal/day,BMR/RMR (kcal/day),2,Demographics & morphology,Numeric,Specify measured or estimated
+metadata/participants,energy_requirement_kcal_day,kcal/day,Estimated energy requirement (kcal/day),3 (conditional),Demographics & morphology,"Numeric; specify formula, inputs and activity factor",Participant-level estimate; not equivalent to BMR/RMR and only relevant for nutritional control
+metadata/participants,body_composition_method,,Body-composition method,2,Demographics & morphology,BIA / DXA / predictive equation / other,Record provenance
+metadata/participants,background,,Ethnic background / nationality,3,Demographics & morphology,Categorical or free text; optional,Optional only with a specific scientific/ethical rationale; nationality is not a physiological proxy
+metadata/participants,thermal_history,,Thermal history / acclimation background,1,Thermal history & occupation,"Free text or categories (e.g. “>5 y in hot climate”, “recently relocated from cold climate”)",Short structured items
+metadata/participants,occupation,,Occupation / profession,3,Thermal history & occupation,"Categorical or free text (e.g. student, office worker, outdoor labour)",— (decide based on ethics and purpose)
+metadata/participants,smoking_status,,Smoking status,2,Lifestyle & exposure,Never / former / current; pack-years if known,PAR-Q+ {cite:p}warburton_validation_2011 or simple screening form
+metadata/participants,habitual_alcohol,,Alcohol use (habitual),2,Lifestyle & exposure,Units per week or categories (none / occasional / regular),AUDIT-C {cite:p}lawford_alcohol_2012 or simple frequency
+metadata/participants,habitual_caffeine,,Regular caffeine intake,2,Lifestyle & exposure,Cups per day or categories (low / moderate / high),Simple frequency question
+metadata/participants,habitual_activity,,Physical activity / fitness level (habitual),1–2,Lifestyle & exposure,MET-min/week + category (low / moderate / high),"IPAQ-SF, IPAQ-LF {cite:p}lee_validity_2011, or GPAQ (WHO) {cite:p}bull_global_2009"
+metadata/participants,health_status,,Overall health status,1,Health & diagnoses,Healthy / Relevant health condition / Unknown,Specify screening or assessment basis; eligibility criteria alone do not establish absence of diagnoses
+metadata/participants,medical_conditions,,Relevant medical conditions,1 (conditional),Health & diagnoses,None / Present / Unknown; specify condition(s) where relevant,"Broad medical context, including cardiovascular, metabolic, neurological, sleep-related or post-viral conditions where applicable; avoid mandatory diagnosis-specific checklists"
+metadata/participants,medication_classes,,Relevant medications (by class),1,Health & diagnoses,None / Present / Unknown; classes or medications relevant to physiology,"Single medication screening field; record classes, and use notes for dose/timing where justified"
+metadata/participants,medication_notes,,Thermally relevant medication notes,2,Health & diagnoses,"Free text (drug names, dose, duration)",Structured notes
+metadata/participants,habitual_melatonin,,Habitual melatonin supplementation,2,Health & diagnoses,Yes/No; if Yes: typical dose (mg) and timing,Melatonin raises distal Tsk and DPG; relevant for sleep and circadian protocols. Recent use can be recorded in the session-level medication/supplement field
+metadata/participants,reproductive_status,,Menstrual / reproductive status,1,Reproductive & hormonal,Eumenorrheic / perimenopausal / postmenopausal / amenorrheic / pregnant / lactating,Simple categorical items
+metadata/participants,pregnancy_status,,Pregnancy status,1 (conditional),Reproductive & hormonal,Yes / No / Unknown / not_applicable,Only when justified and ethically appropriate
+metadata/participants,cycle_characteristics,,Cycle length & regularity,2,Reproductive & hormonal,Numeric (days) + regular / irregular,Short structured questions
+metadata/participants,hormonal_contraception,,Hormonal contraception,1,Reproductive & hormonal,"Type (combined pill, progestin-only, IUD, implant, injection, none) + duration",Structured questionnaire
+metadata/participants,hormonal_therapy,,Hormonal therapy (HRT/GAHT or other),2 (conditional),Reproductive & hormonal,None / Present / Unknown; regimen and duration when relevant,Mechanism and regimen rather than indication alone; collect with ethical justification
+metadata/participants,thermal_sensitivity,,Thermal sensitivity / preference,1,Thermal sensitivity / preference & psychological traits,Scores + groupings (e.g. cold / neutral / warm-preferring),ETSRS {cite:p}van_someren_experienced_2016 or similar
+metadata/participants,chronotype,,Chronotype,1–2,Sleep & chronobiology,Continuous score + category (morning / intermediate / evening),"Morningness--Eveningness Questionnaire (MEQ) {cite:p}horne_self-assessment_1976, Composite Scale of Morningness (CSM) {cite:p}smith_composite_1989, and/or Munich Chronotype Questionnaire {cite:p}roenneberg_human_2015."
+metadata/participants,habitual_bedtime,,Habitual bedtime,1–2,Sleep & chronobiology,Typical bed and wake times (work days vs free days),Often collected with MCTQ
+metadata/participants,sleep_quality,,Habitual sleep quality,2–3,Sleep & chronobiology,Global score; optionally “good vs poor sleeper”,Pittsburgh Sleep Quality Index (PSQI) for overall sleep quality {cite:p}buysse_pittsburgh_1989
+metadata/participants,shift_work,,Habitual shift work,2,Sleep & chronobiology,Never / former / current; if current: rotating / permanent nights / early starts,"Chronic circadian misalignment shifts CBT and HRV rhythms independently of chronotype. Document pattern and duration {cite:p}sack_circadian_2007,arendt_shift_2010"
+metadata/participants,heating_cooling,,Home and/or office heating/cooling systems,2 (conditional),Sleep & chronobiology,"Multi-select: central heating, floor heating, AC, fans, none, etc.",Simple checklist
+metadata/participants,vision,,Vision status,3,Vision & sensory (for light/EEG-heavy protocols),Normal with/without correction / impaired,Snellen or LogMAR chart; self-report
+metadata/participants,colour_vision,,Colour vision,3,Vision & sensory (for light/EEG-heavy protocols),Normal / red–green deficiency / other,Ishihara plates or equivalent test
+metadata/processing,processing_id,,Versioned analysis or preprocessing rule,local,,,
+metadata/processing,signal,,Variable code shared across tables,local,,,
+metadata/processing,method,,Acquisition or processing method,local,,,
+metadata/processing,window_s,s,Window s,local,,,
+metadata/processing,min_coverage,fraction,Min coverage,local,,,
+metadata/processing,rule,,Rule,local,,,
+metadata/processing,software,,Software,local,,,
+metadata/processing,version,,Version,local,,,
+metadata/processing,reference,,Reference,local,,,
+metadata/provenance,table,,Schema path without .csv,local,,,
+metadata/provenance,record_id,,Primary key of the referenced record,local,,,
+metadata/provenance,field,,Exact CSV column name,local,,,
+metadata/provenance,code,,Reason for absence or protocol-based derivation,local,,,
+metadata/provenance,source_id,,Stable reference into metadata/sources,local,,,
+metadata/provenance,basis,,Source location and justification for coding,local,,,
+metadata/questionnaires,scale_id,,Protocol questionnaire item or scale identifier,local,,,
+metadata/questionnaires,exp_id,,Exp id,local,,,
+metadata/questionnaires,construct,,Construct,local,,,
+metadata/questionnaires,question,,Question,local,,,
+metadata/questionnaires,scale_type,,Scale type,local,,,
+metadata/questionnaires,minimum,,Minimum,local,,,
+metadata/questionnaires,maximum,,Maximum,local,,,
+metadata/questionnaires,response_codes,,Response codes,local,,,
+metadata/questionnaires,anchors,,Anchors,local,,,
+metadata/questionnaires,language,,Language,local,,,
+metadata/questionnaires,mode,,Mode,local,,,
+metadata/questionnaires,planned_phase,,Planned phase,local,,,
+metadata/questionnaires,form_ref,,Form ref,local,,,
+metadata/resource_links,session_id,,Recording session,local,,,
+metadata/resource_links,source_id,,Source inventory key,local,,,
+metadata/resource_links,role,,Purpose of this source for this visit,local,,,
+metadata/sensor_applications,application_id,,One signal on a physical unit during one session interval,local,,,
+metadata/sensor_applications,session_id,,Session id,local,,,
+metadata/sensor_applications,measurement_id,,Planned study signal and default acquisition settings,local,,,
+metadata/sensor_applications,device_id,,Physical unit identifier,local,,,
+metadata/sensor_applications,calibration_id,,Calibration id,local,,,
+metadata/sensor_applications,start_s,s,Start s,local,,,
+metadata/sensor_applications,end_s,s,End s,local,,,
+metadata/sensor_applications,clock_offset_s,s,Clock offset s,local,,,
+metadata/sensor_applications,site_override,,Actual placement when changed,local,,,
+metadata/sensor_applications,side_override,,Actual laterality when changed,local,,,
+metadata/sensor_applications,frequency_override_hz,Hz,Actual sampling rate when different from the default,local,,,
+metadata/sensor_applications,configuration_override,,Configuration override,local,,,
+metadata/sensor_applications,interruptions,,Interruptions,local,,,
+metadata/sensor_applications,source_id,,Stable reference into metadata/sources,local,,,
+metadata/sessions,session_id,,Session ID,1,Identifiers & timing,"Unique ID per visit/condition (e.g. P01_S1, P03_C01_Armchair)",Lab-defined
+metadata/sessions,exp_id,,Experiment ID,1,Identifiers & timing,Stable experiment identifier,Foreign key
+metadata/sessions,part_id,,Participant ID,1,Identifiers & timing,"Unique participant code linked to master table (P01, SL23_001, etc.)",Lab-defined
+metadata/sessions,session_date,,Date,1,Identifiers & timing,Calendar date,YYYY-MM-DD or format noted
+metadata/sessions,actual_start,,Session start time,1,Identifiers & timing,24-h clock time or UNIX timestamp,—
+metadata/sessions,actual_end,,Session end time,1,Identifiers & timing,24-h clock time or UNIX timestamp,—
+metadata/sessions,condition_id,,Condition / scenario code,1,Identifiers & timing,"Text label for assigned condition (e.g. C01_01, Heat_26C, Night_Armchair)",Lab-defined
+metadata/sessions,normalisation_min,min,Actual normalisation duration (min),1,Identifiers & timing,Numeric minutes,Separate from planned normalisation and waiting
+metadata/sessions,previous_interval_days,days,Previous-session interval (days),2,Identifiers & timing,Numeric / not_applicable,Actual elapsed time
+metadata/sessions,room,,Location / room,1,Identifiers & timing,Room or laboratory code,—
+metadata/sessions,researchers_present,,Researchers present,2,Identifiers & timing,Initials or staff codes,—
+metadata/sessions,sequence_code,,Sequence position / randomisation code,1,Identifiers & timing,"Randomisation sequence label (e.g. ""Sequence A: warm → neutral → cool"")","Actual sequence/condition position, not the planned randomisation method"
+metadata/sessions,application_refs,,Sensor application record reference,1,Devices & sensor application,Linked sensor-application record ID(s) or URI,"Authoritative per-session link to actual unit, calibration, placement, configuration and recording times; inherit defaults Use pipe-separated application IDs."
+metadata/sessions,clothing_description,,Clothing description,1,Environment & exposure (session context),"Free text description (e.g. “T-shirt, jeans, socks”)",Realised ensemble; can inherit planned experiment-level specification if unchanged
+metadata/sessions,clo,clo,Clothing insulation (clo),1,Environment & exposure (session context),Numeric clo value (approx. 0.5–1.5 etc.),Realised or estimated clo; inherit planned value when unchanged; ISO 9920 {cite:p}noauthor_iso_2007
+metadata/sessions,met,met,Actual/estimated MET (session),2,Environment & exposure (session context),Numeric MET / not_applicable; method and timing,Record realised or estimated activity intensity; inherit planned activity/MET from experiment when unchanged
+metadata/sessions,personal_conditioning,,Use of additional personal conditioning,2–3,Environment & exposure (session context),"Yes/No; type (fan, blanket, personal heater, etc.)",Observed + logged when allowed by protocol
+metadata/sessions,compliance,,Overall compliance,1,Protocol adherence,Yes / No / Partial; describe deviation,Summary adherence assessment; specific incidents are documented in Session events and deviations
+metadata/sessions,pre_session_compliance,,Pre-session compliance,2,Protocol adherence,Yes / No / Partial / not_applicable,Compliance with pre-session restrictions
+metadata/sessions,clothing_compliance,,Clothing compliance,1 (conditional),Protocol adherence,Yes / No / Partial / not_applicable,Relative to prescribed clothing
+metadata/sessions,activity_compliance,,Activity compliance,1 (conditional),Protocol adherence,Yes / No / Partial / not_applicable; describe any departure,Compare actual activity with prescribed activity; describe departures in Session events and deviations
+metadata/sessions,timing_compliance,,Timing compliance,1 (conditional),Protocol adherence,Yes / No / Partial / not_applicable,Relative to scheduled exposure and measurement timing
+metadata/sessions,sleep_wake_times,,Sleep-wake times,2,Scheduling & circadian context,"Clock time, 24 h",Sleep log / app
+metadata/sessions,sleep_duration_h,h,Sleep duration last night,2,Scheduling & circadian context,Numeric (hours slept; e.g. 6.8),Derived from log
+metadata/sessions,sleep_quality,,Sleep quality last night,2,Scheduling & circadian context,0–10 scale or 1–5 Likert,Subjective rating
+metadata/sessions,recent_night_shift,,Recent night-shift work,3,Scheduling & circadian context,Yes/No; description (e.g. “3 consecutive night shifts in last week”),Sleep log / app
+metadata/sessions,acute_health,,Acute health status (recent),1–2,Acute health state (today / last few days),"None / present / unknown; illness, fever or other acute symptoms, onset and severity",Include acute illness and fever together; relevant medication and supplements recorded separately
+metadata/sessions,recent_medication,,Recent medication/supplement use,2,Acute health state (today / last few days),"Free text: medication/supplement, dose and timing; none / unknown","Include new medication, melatonin, NSAIDs or analgesics when relevant; do not duplicate participant-level habitual medications"
+metadata/sessions,since_meal_h,h,Time since last meal at start,1–2,Behaviour since waking (session-day),Numeric (hours); optional category (light / normal / heavy); Yes/No if a specific fasting time was instructed (e.g. “Did not eat in the last 12 hours”),—
+metadata/sessions,since_caffeine_h,h,Time since last caffeine,1–2,Behaviour since waking (session-day),Numeric (hours); type (coffee / tea / energy drink / other); Yes/No if a specific fasting time was instructed (e.g. “Did not drink coffee in the last 12 hours”),—
+metadata/sessions,since_exercise_h,h,Time since last moderate/vigorous exercise,2,Behaviour since waking (session-day),"Numeric (hours); or category (<4 h, 4–12 h, >12 h); Yes/No if a specific fasting time was instructed (e.g. “Did not exercise in the last 12 hours”)",Short structured item; can echo IPAQ intensity definitions
+metadata/sessions,alcohol_24h,,Alcohol intake in last 24 h,2,Behaviour since waking (session-day),Yes/No; rough units or category (none / 1–2 / 3–5 / >5),AUDIT-C wording if more structure is needed; alternatively an alcohol test can be done before each session
+metadata/sessions,smoking_today,,Smoking / vaping today,2–3,Behaviour since waking (session-day),Yes/No; approximate cigarettes/vapes since waking,—
+metadata/sessions,cycle_day,,Menstrual cycle day,1 (conditional),Hormonal & reproductive (per session info),Cycle day / unknown / not_applicable,Where scientifically and ethically applicable
+metadata/sessions,menstrual_phase,,Menstrual phase at session,1 (conditional),Hormonal & reproductive (per session info),"Categorical (e.g. early follicular, late follicular, mid-luteal, perimenopausal, postmenopausal, unknown)",Derived from self-reported menstrual dates; optionally hormone assays
+metadata/sessions,pregnancy_breastfeeding,,Pregnancy / breastfeeding status,2,Hormonal & reproductive (per session info),Yes/No; if Yes: notes,Pregnancy tests can be done before each experiment/session when needed
+metadata/sessions,food_drink,,Food / drink consumed during session,2 (conditional),Food & drink intake (realised),"Item, quantity and time; optional kcal",Record actual intake or link to a separate time-stamped intake/event log; planned provision belongs to experiment level
+metadata/sessions,events_deviations,,Session events and deviations,1 (conditional),Events & deviations,"Event type (physiological / behavioural / protocol / sensor-related); timestamp, duration, description and consequence; none if absent","One record per event, optionally in a linked time-stamped event log; includes interruptions, sensor problems and departures from protocol without duplicate fields"
+metadata/sessions,notes,,Free-text notes,2,Events & deviations,Any other remarks that help interpret data,—
+metadata/sessions,source,,Source version label,local,,,
+metadata/sessions,first_clock,HH:MM,First recording grid minute in local time,local,,,
+metadata/sessions,last_clock,HH:MM,Last recording grid minute in local time,local,,,
+metadata/sessions,minutes,min,Number of elapsed minute bins on the recording grid,local,,,
+metadata/sessions,status,,Status,local,,,
+metadata/sessions,visit,,Visit,local,,,
+metadata/sessions,period,,Period,local,,,
+metadata/sessions,phase,,Phase,local,,,
+metadata/sessions,time_since_waking_h,h,Time since waking h,local,,,
+metadata/signal_links,session_id,,Session id,local,,,
+metadata/signal_links,table,,Schema path without .csv,local,,,
+metadata/signal_links,field,,Exact CSV column name,local,,,
+metadata/signal_links,application_id,,One signal on a physical unit during one session interval,local,,,
+metadata/signal_links,metric_id,,Derived variable definition,local,,,
+metadata/signal_links,start_s,s,Start s,local,,,
+metadata/signal_links,end_s,s,End s,local,,,
+metadata/sources,source_id,,Stable reference into metadata/sources,local,,,
+metadata/sources,modality,,Modality,local,,,
+metadata/sources,file_count,,File count,local,,,
+metadata/sources,checksum_sha256,,Checksum sha256,local,,,
+metadata/sources,access,,Access,local,,,
+metadata/sources,version,,Version,local,,,
+metadata/sources,resource_ref,,Resource ref,local,,,
+metadata/tasks,task_id,,Protocol task identifier,local,,,
+metadata/tasks,exp_id,,Exp id,local,,,
+metadata/tasks,task_name,,Task name,local,,,
+metadata/tasks,version,,Version,local,,,
+metadata/tasks,instructions,,Instructions,local,,,
+metadata/tasks,language,,Language,local,,,
+metadata/tasks,mode,,Mode,local,,,
+metadata/tasks,planned_phase,,Planned phase,local,,,
+metadata/tasks,task_ref,,Task ref,local,,,
+protocol/schedule,condition_id,,Condition id,local,,,
+protocol/schedule,phase,,Phase,local,,,
+protocol/schedule,start_min,min,Start min,local,,,
+protocol/schedule,end_min,min,End min,local,,,
+protocol/schedule,activity,,Activity,local,,,
+protocol/schedule,measurement,,Measurement,local,,,
+protocol/schedule,frequency,,Frequency,local,,,
+qc/availability,session_id,,Recording session,local,,,
+qc/availability,signal,,Column in data/minutes,local,,,
+qc/availability,grid_n,min,All timeline minutes,local,,,
+qc/availability,valid_n,min,Eligible minutes independent of channel,local,,,
+qc/availability,observed_n,min,Nonmissing minutes on the grid,local,,,
+qc/availability,eligible_n,min,Nonmissing eligible minutes,local,,,
+qc/availability,paired_top_n,min,Eligible minutes with this signal and operative temperature,local,,,
+qc/coverage,session_id,,Unique identifier of one participant session,local,,,
+qc/coverage,hr_bpm,minutes,Minute count for Hr bpm,local,,,
+qc/coverage,skin_c,minutes,Minute count for Wrist skin temperature,local,,,
+qc/coverage,tonic_us,minutes,Minute count for Tonic electrodermal activity,local,,,
+qc/coverage,phasic_mean_us,minutes,Minute count for Phasic mean us,local,,,
+qc/coverage,ta_c,minutes,Minute count for Air temperature,local,,,
+qc/coverage,top_iso_c,minutes,Minute count for Operative temperature using the specified ISO method,local,,,
+qc/coverage,pmv_iso,minutes,Minute count for Pmv iso,local,,,
+qc/coverage,missing_source,minutes,Minute count for Missing source,local,,,
+qc/coverage,duplicate_minutes,minutes,Minute count for Duplicate minutes,local,,,
+qc/coverage,room_minutes,minutes,Minute count for Room minutes,local,,,
+qc/deviations,session_id,,Unique identifier of one participant session,local,,,
+qc/deviations,phase,,Phase,local,,,
+qc/deviations,expected,,Expected,local,,,
+qc/deviations,observed,,Observed,local,,,
+qc/deviations,impact,,Impact,local,,,
+qc/deviations,decision,,Decision,local,,,
+qc/exclusions,session_id,,Unique identifier of one participant session,local,,,
+qc/exclusions,signal,,Variable code shared across tables,local,,,
+qc/exclusions,start_s,s,Inclusive elapsed start,local,,,
+qc/exclusions,end_s,s,Exclusive elapsed end,local,,,
+qc/exclusions,reason,,Reason,local,,,
+qc/exclusions,decision,,Decision,local,,,
+qc/exclusions,rule,,Rule,local,,,
+qc/exclusions,application_id,,One signal on a physical unit during one session interval,local,,,
+qc/session_review,session_id,,Recording session,local,,,
+qc/session_review,issue,,Data limitation or unresolved source question,local,,,
+qc/session_review,handling,,Downstream interpretation,local,,,

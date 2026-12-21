@@ -1,0 +1,5 @@
+condition_id,exp_id,label,air_target_c,rh_target_pct,light_target_lx,intervention,planned_met,planned_clo
+T1,SL2201,T1,,,,Cooling configuration T1,,
+T2,SL2201,T2,,,,Cooling configuration T2,,
+T3,SL2201,T3,,,,Cooling configuration T3,,
+T4,SL2201,T4,,,,Cooling configuration T4,,

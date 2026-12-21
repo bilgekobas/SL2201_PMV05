@@ -1,0 +1,4 @@
+measurement_id,exp_id,model_signal_id,signal,method,site,side,anatomical_code,height_m,frequency_hz,unit,configuration,verification_ref,resource_id
+device_hr,SL2201,device_hr,device_hr,PPG,wrist,,,,1,bpm,,,device
+temperature,SL2201,temperature,temperature,Contact temperature,wrist,,,,4,degC,,,wrist
+eda,SL2201,eda,eda,Skin conductance,wrist,,,,4,uS,,,wrist

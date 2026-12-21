@@ -1,0 +1,12 @@
+part_id,exp_id,cohort,arm,age_y,sex,gender_identity,height_cm,weight_kg,bmi,bsa_m2,body_fat_pct,muscle_pct,resting_energy_kcal_day,energy_requirement_kcal_day,body_composition_method,background,thermal_history,occupation,smoking_status,habitual_alcohol,habitual_caffeine,habitual_activity,health_status,medical_conditions,medication_classes,medication_notes,habitual_melatonin,reproductive_status,pregnancy_status,cycle_characteristics,hormonal_contraception,hormonal_therapy,thermal_sensitivity,chronotype,habitual_bedtime,sleep_quality,shift_work,heating_cooling,vision,colour_vision
+SL2201_P02,SL2201,PMV05,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+SL2201_P03,SL2201,PMV05,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+SL2201_P04,SL2201,PMV05,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+SL2201_P05,SL2201,PMV05,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+SL2201_P06,SL2201,PMV05,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+SL2201_P07,SL2201,PMV05,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+SL2201_P08,SL2201,PMV05,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+SL2201_P09,SL2201,PMV05,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+SL2201_P10,SL2201,PMV05,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+SL2201_P46,SL2201,PMV05,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+SL2201_P47,SL2201,PMV05,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

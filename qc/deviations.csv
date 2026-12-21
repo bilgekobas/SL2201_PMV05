@@ -1,0 +1,38 @@
+session_id,phase,expected,observed,impact,decision
+SL2201_P02_T2_Mo,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P03_T1_Af,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P03_T2_Af,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P03_T3_Mo,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P03_T4_Af,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P05_T1_Af,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P05_T2_Af,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P05_T2_Mo,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P05_T3_Af,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P05_T3_Mo,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P06_T3_Af,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P06_T4_Af,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P07_T1_Af,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P07_T1_Mo,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P07_T2_Af,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P07_T2_Mo,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P07_T4_Af,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P08_T1_Af,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P08_T2_Mo,endpoint,T2,T4,scenario mismatch,use logged visit
+SL2201_P08_T3_Af,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P08_T4_Mo,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P08_T4_Mo,endpoint,T4,T2,scenario mismatch,use logged visit
+SL2201_P09_T1_Af,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P09_T3_Af,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P09_T4_Af,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P10_T2_Af,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P10_T2_Mo,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P46_T1_Af,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P46_T2_Af,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P46_T4_Af,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P46_T4_Mo,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P47_T1_Af,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P47_T2_Af,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P47_T2_Mo,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P47_T3_Af,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P47_T3_Mo,endpoint,within exposure,outside exposure,no minute match,retain session vote
+SL2201_P47_T4_Af,endpoint,within exposure,outside exposure,no minute match,retain session vote

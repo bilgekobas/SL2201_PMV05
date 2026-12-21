@@ -1,0 +1,9 @@
+condition_id,phase,start_min,end_min,activity,measurement,frequency
+T1,Morning,0,180,,Climate and wrist signals,1 min summaries
+T1,Afternoon,0,180,,Climate and wrist signals,1 min summaries
+T2,Morning,0,180,,Climate and wrist signals,1 min summaries
+T2,Afternoon,0,180,,Climate and wrist signals,1 min summaries
+T3,Morning,0,180,,Climate and wrist signals,1 min summaries
+T3,Afternoon,0,180,,Climate and wrist signals,1 min summaries
+T4,Morning,0,180,,Climate and wrist signals,1 min summaries
+T4,Afternoon,0,180,,Climate and wrist signals,1 min summaries
