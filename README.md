@@ -10,7 +10,7 @@ Eleven adults completed four visits each. Every visit included morning and after
 | [Reusable data](data/README.md) · [Minute grid](data/minutes.csv) · [Endpoint votes](data/endpoint_votes.csv) | Processed observations, relative times and session-level responses |
 | [Experiment](metadata/experiment.csv) · [Participants](metadata/participants.csv) · [Sessions](metadata/sessions.csv) | Study keys, configuration, visit order and period |
 | [Protocol](protocol/README.md) · [WWMW field map](reference/README.md) · [Validation](qc/README.md) · [Coverage](qc/coverage.csv) | Definitions, source limitations and missingness |
-| [Empatica E4 archives](data/raw/empatica_e4) · [Inventory](data/raw/empatica_e4/manifest.csv) | Raw recording submission folder and availability |
+| [Empatica E4 archives](data/raw/empatica_e4) · [Inventory](data/raw/empatica_e4/manifest.csv) | 44 SenseLab visit recordings, channel files and SHA-256 checksums |
 | [Session medians](data/session_metrics.csv) · [Reusable climate fields](data/README.md) | Supplementary ISO estimates and coverage. The manuscript uses archived exposures. |
 | [Archive](archive/README.md) | Previous scripts, model reports, figures and text outputs |
 

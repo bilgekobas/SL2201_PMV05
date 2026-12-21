@@ -41,7 +41,9 @@ def inventory(folder, sessions):
 if __name__=="__main__":
     with (ROOT/"metadata/sessions.csv").open() as f:
         rows=inventory(FOLDER,csv.DictReader(f))
-    with (FOLDER/"manifest.csv").open("w",newline="") as f:
+    manifest = FOLDER / "manifest.csv"
+    previous = manifest.read_bytes() if manifest.exists() else None
+    with manifest.open("w",newline="") as f:
         w=csv.writer(f,lineterminator="\n")
         w.writerow(["archive","bytes","sha256","members"])
         w.writerows(rows)
@@ -50,7 +52,8 @@ if __name__=="__main__":
         sources=list(csv.DictReader(f))
     raw,=[s for s in sources if s["source_id"]=="e4_raw"]
     raw["file_count"]=str(len(rows))
-    raw["access"]="Local inventory. Release status unverified" if rows else "Pending upload and release review"
+    if not (rows and previous == manifest.read_bytes() and raw["access"] == "Public on GitHub"):
+        raw["access"]="Local inventory. Release status unverified" if rows else "Pending upload and release review"
     with p.open("w",newline="") as f:
         w=csv.DictWriter(f,fieldnames=sources[0].keys(),lineterminator="\n")
         w.writeheader()

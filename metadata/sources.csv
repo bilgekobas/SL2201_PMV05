@@ -6,5 +6,5 @@ wrist,Screened wrist signals,1,98dd2e67ca7fc9369b5109cf95388391bad924b5829ecd8ca
 appendix,Study documentation,,,Summary in repository,,"Appendix II, sections 2.1–2.4, Table 1, Figure 2 and supplementary Tables S1–S2"
 investigator,Study documentation,,,Summary in repository,,"Investigator protocol clarification, 2026-12-21"
 ethics,Study documentation,,,Summary in repository,,TUM ethics opinion 168/22 S and study consent template
-e4_raw,Empatica E4 visit archives,0,,Pending upload and release review,,data/raw/empatica_e4/manifest.csv
+e4_raw,Empatica E4 visit archives,44,,Public on GitHub,,data/raw/empatica_e4/manifest.csv
 pmv_current,Current PMV manuscript sample after signal replacement and session screening,,,Rebuild locally from public inputs,30-minute primary analysis,analysis/paper.py
