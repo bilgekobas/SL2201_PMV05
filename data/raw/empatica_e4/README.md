@@ -10,6 +10,6 @@ The [manifest](manifest.csv) lists archive sizes, SHA-256 checksums and filename
 | EDA.csv, TEMP.csv | Skin conductance and wrist temperature |
 | ACC.csv, tags.csv, info.txt | Optional motion, events and documentation |
 
-The study lead confirmed public release of these 44 recordings with timestamps. The recordings remain pseudonymous. No device assignment keys are provided. See [ethics and access](../../../ethics/README.md). The [Zenodo v3 deposit](https://doi.org/10.5281/zenodo.16906420) covers processed files only.
+The study lead confirmed public release of these 44 recordings with timestamps. The recordings remain pseudonymous. No device assignment keys are provided. See [ethics and access](../../../ethics/README.md). [Zenodo v4](https://doi.org/10.5281/zenodo.25508631) preserves all 44 visit ZIPs in `SL2201_v4_raw_Empatica_E4.zip` and provides their SHA-256 manifest. The raw and processed data are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 Run `python scripts/inventory_e4.py` from the repository root to regenerate the inventory. The script checks filenames, archive integrity, required channel names, BVP sample rate and unique study days. These checks do not establish channel quality or device allocation.
