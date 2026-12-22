@@ -77,4 +77,4 @@ Across these four configurations, the most consistent physiological differences 
 
 # Data and code availability
 
-The [SL2201 repository](https://github.com/bilgekobas/SL2201_PMV05) provides minute-level eligibility, the selected dataset, raw E4 recordings and analysis code. The [processed Zenodo deposit](https://doi.org/10.5281/zenodo.16906420) predates the movement exclusions.
+The [SL2201 repository](https://github.com/bilgekobas/SL2201_PMV05) provides minute-level eligibility, the selected dataset, raw E4 recordings and analysis code. [Zenodo v4](https://doi.org/10.5281/zenodo.25508631) archives all 44 raw Empatica E4 recordings, the 14,579 eligible minute starts, the full eligibility ledger including the nine inferred interruptions, and the analysis code. The raw and processed data are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
