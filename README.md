@@ -3,6 +3,8 @@
 **SL2201 · SenseLab · PMV +0.50**
 Eleven adults completed four visits each. Every visit included morning and afternoon exposures. The current manuscript uses 30-minute trajectories, with 15-minute bins as a sensitivity analysis.
 
+**Cite the dataset** · Bilge Kobas and Sebastian Clark Koth (2026). [SL2201-PMV05: Raw Empatica E4 recordings and processed dataset](https://doi.org/10.5281/zenodo.25508631) (v4). Zenodo. The deposit includes all 44 raw recordings, the processed data, the eligibility ledger and a reproducibility package. The raw and processed data are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
 | Start here | Contents |
 |---|---|
 | [Primary dataset](data/analysis_minutes.csv) · [Break intervals](analysis/primary/breaks.csv) · [Selection rules](analysis/primary/README.md) | 14,579 eligible minutes after recorded and inferred interruptions and their buffers |
