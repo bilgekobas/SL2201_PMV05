@@ -3,6 +3,16 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
+def choose_font(bold):
+    for font in (("arialbd.ttf","LiberationSans-Bold.ttf","DejaVuSans-Bold.ttf") if bold else ("arial.ttf","LiberationSans-Regular.ttf","DejaVuSans.ttf")):
+        try:
+            ImageFont.truetype(font, 12)
+            return font
+        except OSError:
+            pass
+    raise OSError("Install Arial or Liberation Sans to render figures")
+
+fonts = [choose_font(False), choose_font(True)]
 S = 3
 for file in (Path(__file__).parent.parent / "results" / "Figures").glob("Figure-[67].svg"):
     root = ET.parse(file).getroot()
@@ -35,7 +45,7 @@ for file in (Path(__file__).parent.parent / "results" / "Figures").glob("Figure-
             d.ellipse((x - r, y - r, x + r, y + r), el.get("fill"), c, w)
         if t == "text" and el.text:
             font = ImageFont.truetype(
-                "arialbd.ttf" if el.get("font-weight") == "700" else "arial.ttf",
+                fonts[el.get("font-weight") == "700"],
                 a("font-size"),
             )
             d.text(

@@ -5,7 +5,7 @@ import pandas as pd
 
 root = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(root/"analysis"), str(root)]
-from paper import a, load, key
+from paper import a, load_upstream as load, key
 from build import build
 from verify import SCHEMA
 
@@ -117,6 +117,8 @@ write("analysis/contrasts",[dict(outcome=r.Outcome,contrast=r.Comparison+" / "+r
     estimate=r["Model estimate"],unit=r["Model scale"],ci_low=r["95% CI low"],ci_high=r["95% CI high"],
     p_value=r["Model p"],p_adjusted=r["Model Holm p"],model=r.Family+" session model")
     for _,r in contrasts.iterrows()])
+from apply_breaks import apply_breaks
+apply_breaks()
 build()
 from session_metrics import run as summarize_sessions
 summarize_sessions()

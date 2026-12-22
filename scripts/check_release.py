@@ -23,9 +23,9 @@ assert s.groupby("part_id").session_date.nunique().eq(4).all()
 assert s.session_date.min()=="2022-06-28" and s.session_date.max()=="2022-09-15"
 m=read("data/minutes")
 active=m[m.valid_session==1]
-assert len(m)==15840 and len(active)==14878
-assert active.hr_bpm.count()==14875
-bounds=active.groupby("session_id").minute.agg(["min","max"]).reindex(s.session_id)
+assert len(m)==15840 and len(active)==14579
+assert active.hr_bpm.count()==14576
+bounds=m[m.source_rows.gt(0)].groupby("session_id").minute.agg(["min","max"]).reindex(s.session_id)
 for field,col in [("first_clock","min"),("last_clock","max")]:
     clock=pd.to_datetime(s.actual_start,format="%H:%M")+pd.to_timedelta(bounds[col].to_numpy(),unit="min")
     assert clock.dt.strftime("%H:%M").eq(s[field]).all()
@@ -46,3 +46,15 @@ print("Verified visits, sessions, signal counts, questionnaire alignment and cur
 
 from session_metrics import run as check_metrics
 check_metrics(check=True)
+
+selected=read("data/analysis_minutes")
+assert selected[['session_id','minute']].equals(active[['session_id','minute']].reset_index(drop=True))
+assert m.segment.value_counts().to_dict()=={'exposure':14579,'post_break':168,'pre_break':84,'candidate_break':47}
+assert m.valid_session.isna().sum()==962
+assert read("qc/exclusions").rule.nunique()==84
+assert active.tonic_us.count()==14283 and active.skin_c.count()==14510
+assert active.pmv_iso.count()==7270
+for field,source in [('estimate','Model estimate'),('p_adjusted','Model Holm p')]:
+    import numpy as np
+    np.testing.assert_allclose(read('analysis/contrasts')[field],read('results/session/all_contrasts')[source])
+print("Checked the primary break exclusions and synchronized analysis tables.")

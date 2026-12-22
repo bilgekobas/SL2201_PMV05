@@ -53,7 +53,7 @@ for day, group in fr.groupby(fr.unix // 86400):
 w = fr.join(
     pd.DataFrame(rows, columns=["idx", "cov", "ibi85", "ibi80"]).set_index("idx")
 )
-assert len(w) == 14878
+assert len(w) == 14579
 methods = ["rmssd", "ibi85", "ibi80"]
 shared = w.rmssd.notna() & w.ibi85.notna()
 w["bvp_matched"] = w.rmssd.where(shared)

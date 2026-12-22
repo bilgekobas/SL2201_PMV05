@@ -25,7 +25,7 @@ a.paired.ORDINAL.add("tpv")
 a.mixed.FAMILIES = a.paired.FAMILIES = {"Physiology": phys, "Questionnaire": votes}
 
 
-def load():
+def load_upstream():
     d, audit = a.m.load()
     q = (
         pd.read_excel(a.data / "00_SL2201_SubjectiveResponses.xlsx", header=1)
@@ -67,6 +67,26 @@ def load():
     d["hr-clean"] = d.device
     return d, q, fr
 
+
+def load():
+    root=a.here.parent
+    read=lambda p:pd.read_csv(root/p)
+    x=read('data/minutes.csv').query('valid_session==1')
+    assert len(x)==14579 and x.session_id.nunique()==88
+    x=x.merge(read('data/exposure_extra.csv'),on=['part_id','session_id','minute'],validate='one_to_one')
+    x=x.merge(read('metadata/sessions.csv')[['session_id','visit','period','condition_id','actual_start','session_date']],on='session_id')
+    x=x.merge(read('metadata/participants.csv')[['part_id','sex']],on='part_id')
+    x=x.rename(columns={'ta_c':'tdb','part_id':'part-id','condition_id':'scenario','period':'cluster','minute':'time-elapsed','skin_c':'skin-temp-wrist-smooth','tonic_us':'eda_tonic','hr_bpm':'device','visit':'order','archived_pmv':'pmv','archived_top_c':'top'})
+    x['visit']=x.groupby(['part-id','scenario']).ngroup()
+    x['session']=x.groupby(key).ngroup()
+    x['unix']=(pd.to_datetime(x.session_date+' '+x.actual_start).dt.tz_localize('Europe/Berlin').astype('datetime64[ns, Europe/Berlin]').astype('int64')//10**9 + 60*x['time-elapsed'])
+    x=x.sort_values(key+['unix']).reset_index(drop=True)
+    q=read('data/endpoint_votes.csv').merge(x[key+['session_id']].drop_duplicates(),on='session_id')
+    d=x.groupby(key,as_index=False).median(numeric_only=True).merge(x[key+['sex']].drop_duplicates(),on=key).merge(q[key+list(votes)],how='left',on=key)
+    d['pulse']=d['hr-clean']
+    d['hr-clean']=d.device
+    assert len(d)==88 and d.tsv.count()==83
+    return d,q,x.drop(columns="sex")
 
 def sessions():
     d, q, fr = load()

@@ -1,23 +1,80 @@
 ---
-title: "SL2201 · working outline"
+title: "Physiological responses to slightly warm office cooling configurations"
+subtitle: "SL2201 · Revised analysis sections"
 format: [html, docx]
-bibliography: references.bib
 ---
-
-# Introduction
 
 # Methods
 
-## Participants and protocol
+## Study design and measurements
 
-## Measurements and processing
+Eleven adults (five women and six men) each completed four visits to SenseLab Munich. At each visit, participants performed seated office work during a morning and an afternoon exposure to the same cooling configuration. The four configurations targeted a predicted mean vote (PMV) of +0.50. We analysed the first 180 minutes of each exposure. We treated morning and afternoon as periods of the same visit because time of day, exposure order and preceding activity were linked by design.
+
+![Planned daily schedule. Actual session times varied.](../results/Figures/Schedule.svg)
+
+We summarised wrist skin temperature, tonic electrodermal activity (EDA) and device-derived heart rate (HR) from Empatica E4 recordings at one-minute resolution. We analysed pulse-derived RMSSD separately because only a small fraction of windows met the quality criteria. We retained the original exposure estimates and matched endpoint questionnaires to participant, visit date and period.
+
+## Interruptions during seated work
+
+We revised the primary analysis after inspecting the break records and wrist accelerometry. The source data already omitted 75 recorded interruptions bounded by observed minutes. We identified nine additional intervals with paired bouts of rhythmic wrist movement that could indicate an interruption of seated work. We excluded all minutes touched by those intervals. For both recorded and inferred interruptions, we also excluded one minute before the interval and the two complete minutes following its last affected minute. We retained elapsed time across gaps. These post hoc rules applied to processed window starts. Neither HR nor other physiological outcomes determined eligibility.
 
 ## Statistical analysis
 
+We calculated session medians separately for each signal. We fitted mixed models with configuration, period, their interaction and categorical visit order, with random intercepts for participants and visits nested within participants. Session EDA and RMSSD were log transformed. We used cumulative-logit mixed models for the three ordinal endpoints. We tested the contribution of period, configuration, sex and their interactions using hierarchical maximum-likelihood comparisons with Holm adjustment over 21 tests. As a participant-level check, we averaged each person's four afternoon-minus-morning differences and evaluated all 2,048 sign permutations. We back-transformed the EDA contrast to a ratio.
+
+For within-session changes, we modelled 30-minute bin medians with at least ten usable minute starts, using categorical time and an autoregressive residual structure. We estimated changes relative to minutes 0–29 and weighted morning and afternoon equally for pooled contrasts. We used absolute EDA changes in µS for trajectories. The 15-minute analysis required five starts per bin. Confidence intervals are pointwise. We adjusted within-configuration changes and between-configuration differences in change separately within each period definition.
+
 # Results
 
-# Discussion
+## Analytical sample
+
+Of 15,840 planned minute starts, 14,878 had an eligible source observation before the additional exclusions. We removed 225 minutes around recorded breaks and 74 minutes for the nine inferred interruptions and their buffers. The remaining 14,579 starts comprised 14,576 usable HR readings, 14,510 wrist temperature readings and 14,283 tonic EDA readings. All 88 sessions and 83 endpoint questionnaires remained available. Signal counts overlap.
+
+## Exposure and physiological responses
+
+Median session PMV was 0.520, 0.462, 0.508 and 0.487 for T1 through T4, respectively. No pairwise configuration contrast in the session-level physiological models reached the Holm-adjusted 0.05 threshold.
+
+![Session PMV and standard effective temperature. Points represent session medians.](../results/Figures/Exposure.svg)
+
+![Modelled physiological levels by configuration with pointwise 95% confidence intervals.](../results/Figures/Physiology.svg)
+
+Afternoon values were higher for all three main signals. Period was the only term that met the adjusted threshold in the 21 model comparisons. The participant-level checks gave similar evidence for all three signals.
+
+| Outcome | Afternoon versus morning (95% CI) | Paired Holm p | Model Cohen’s f | Model Holm p |
+|---|---:|---:|---:|---:|
+| Wrist temperature | +0.456 °C (0.230 to 0.682) | 0.0039 | 0.297 | <0.001 |
+| Tonic EDA | 1.553-fold (1.307 to 1.845) | 0.0029 | 0.229 | 0.0015 |
+| HR | +3.78 bpm (1.64 to 5.93) | 0.0039 | 0.341 | <0.001 |
+
+The first two numeric columns give participant-level estimates and adjusted sign-flip tests. The last two give model comparisons from Table 5.
+
+## Within-session changes
+
+Pooled HR declined from the first to the last half-hour in all four configurations. The change met the adjusted threshold in T1, T3 and T4. No difference in 30-minute changes between configurations met that threshold. The individual within-configuration tests therefore provide no evidence that the HR decline differed between T2 and the other configurations.
+
+| Configuration | HR change in bpm (95% CI) | Paired Hedges’ g | Holm p |
+|---|---:|---:|---:|
+| T1 | −4.44 (−6.43 to −2.45) | −1.47 | 0.0305 |
+| T2 | −3.16 (−5.66 to −0.66) | −0.84 | 0.8006 |
+| T3 | −4.68 (−6.70 to −2.65) | −1.12 | 0.0240 |
+| T4 | −3.28 (−4.68 to −1.87) | −1.45 | 0.0227 |
+
+![Figure 5. Pooled changes from the first half-hour.](../results/Figures/Changes-Pooled.svg)
+
+![Figure 6. Morning and afternoon estimates within configuration.](../results/Figures/Figure-6.png)
+
+![Figure 7. Exploratory comparisons by sex.](../results/Figures/Figure-7.png)
+
+## Thermal perception
+
+Participants requested cooling in 18 of 21 T4 questionnaires and six of 21 T2 questionnaires. The odds of a higher thermal preference category, indicating a preference for warmer conditions, were lower in T4 than T2 (odds ratio 0.077, 95% CI 0.016 to 0.370, Holm p = 0.025). Across configurations, afternoon responses shifted towards warmer sensation, greater discomfort and a preference for cooling.
+
+![Figure 8. Endpoint thermal votes.](../results/Figures/Votes.svg)
+
+# Interpretation and limitations
+
+Across these four configurations, the most consistent physiological differences were between morning and afternoon. The protocol cannot isolate endogenous circadian effects from time awake, prior exposure, lunch or repeated testing. The small sample also limits inferences about equivalence between configurations or differences by sex. Wrist acceleration cannot establish whether a participant left the room. Seven of the nine inferred interruptions occurred in two participants. The [supplement](supplement/supplement.qmd) reports how the findings changed with the exclusion rule.
 
 # Data and code availability
 
-# References
+The [SL2201 repository](https://github.com/bilgekobas/SL2201_PMV05) provides minute-level eligibility, the selected dataset, raw E4 recordings and analysis code. The [processed Zenodo deposit](https://doi.org/10.5281/zenodo.16906420) predates the movement exclusions.

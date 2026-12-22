@@ -8,8 +8,8 @@ out = base.parent / "results"
 results = pd.read_csv(out / "pmv_contrasts.csv")
 sizes = pd.read_csv(out / "pmv_sizes.csv")
 pairs = pd.read_csv(out / "pmv_pairs.csv")
-assert sizes.sessions.tolist() == [88,81,78,47]
-assert sizes.votes.tolist() == [83,78,75,44]
+assert sizes.sessions.tolist() == [88,81,78,46]
+assert sizes.votes.tolist() == [83,78,75,43]
 assert pairs.loc[pairs.outcome == "Thermal preference vote","T24"].tolist() == [11,11,11,5]
 assert len(results) == 168
 assert not results.duplicated(["filter","Outcome","Contrast"]).any()

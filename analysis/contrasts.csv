@@ -1,107 +1,107 @@
 outcome,contrast,estimate,unit,ci_low,ci_high,p_value,p_adjusted,model,n_participants
-Wrist skin temperature (°C),Scenario / T2 − T1,-0.5574584469,Difference,-1.260654958,0.1457380639,0.1077877318,1,Physiology session model,
-Wrist skin temperature (°C),Scenario by time / T2 − T1,-0.01217322591,Difference,-0.5031816582,0.4788352064,0.9570348158,1,Physiology session model,
-Wrist skin temperature (°C),Scenario / T3 − T1,0.3099986785,Difference,-0.5902913207,1.210288678,0.4606812612,1,Physiology session model,
-Wrist skin temperature (°C),Scenario by time / T3 − T1,-0.1638104655,Difference,-0.6548188978,0.3271979669,0.4743704052,1,Physiology session model,
-Wrist skin temperature (°C),Scenario / T4 − T1,0.3833508198,Difference,-0.3672675916,1.133969231,0.2816746174,1,Physiology session model,
-Wrist skin temperature (°C),Scenario by time / T4 − T1,-0.1593122255,Difference,-0.6503206578,0.3316962069,0.4862810773,1,Physiology session model,
-Wrist skin temperature (°C),Scenario / T3 − T2,0.8674571254,Difference,-0.09535719514,1.830271446,0.07248060635,1,Physiology session model,
-Wrist skin temperature (°C),Scenario by time / T3 − T2,-0.1516372395,Difference,-0.6426456719,0.3393711928,0.5070297109,1,Physiology session model,
-Wrist skin temperature (°C),Scenario / T4 − T2,0.9408092668,Difference,0.148587076,1.733031458,0.02447876743,0.7098842553,Physiology session model,
-Wrist skin temperature (°C),Scenario by time / T4 − T2,-0.1471389995,Difference,-0.6381474319,0.3438694328,0.5194368076,1,Physiology session model,
-Wrist skin temperature (°C),Scenario / T4 − T3,0.07335214134,Difference,-0.660349035,0.8070533177,0.8282069211,1,Physiology session model,
-Wrist skin temperature (°C),Scenario by time / T4 − T3,0.00449824,Difference,-0.4865101923,0.4955066723,0.9841158736,1,Physiology session model,
-Wrist skin temperature (°C),Time within scenario / T1,0.5401119914,Difference,0.1929165993,0.8873073835,0.006059645179,0.103013968,Physiology session model,
-Wrist skin temperature (°C),Time within scenario / T2,0.5279387655,Difference,0.1807433734,0.8751341576,0.006908263216,0.1105322115,Physiology session model,
-Wrist skin temperature (°C),Time within scenario / T3,0.3763015259,Difference,0.02910613381,0.723496918,0.03637562868,0.4437374172,Physiology session model,
-Wrist skin temperature (°C),Time within scenario / T4,0.3807997659,Difference,0.03360437381,0.727995158,0.03462337639,0.4437374172,Physiology session model,
-Wrist skin temperature (°C),Visit order / 2 − 1,0.1342954393,Difference,-0.7900977397,1.058688618,0.7528310996,1,Physiology session model,
-Wrist skin temperature (°C),Visit order / 3 − 1,0.5358297203,Difference,-0.4013341302,1.472993571,0.2314910427,1,Physiology session model,
-Wrist skin temperature (°C),Visit order / 4 − 1,0.1931820188,Difference,-0.5405191575,0.9268831952,0.5704347968,1,Physiology session model,
-Tonic EDA,Scenario / T2 − T1,0.5941525437,Ratio,0.2694902928,1.309944197,0.1730414303,1,Physiology session model,
-Tonic EDA,Scenario by time / T2 − T1,0.8438203916,Ratio,0.4379346484,1.625888374,0.5767609795,1,Physiology session model,
-Tonic EDA,Scenario / T3 − T1,1.443073335,Ratio,0.5244418102,3.970813559,0.4382303772,1,Physiology session model,
-Tonic EDA,Scenario by time / T3 − T1,0.9305209108,Ratio,0.4829313821,1.7929445,0.8116842997,1,Physiology session model,
-Tonic EDA,Scenario / T4 − T1,1.928631962,Ratio,0.8293531371,4.484966751,0.1135560681,1,Physiology session model,
-Tonic EDA,Scenario by time / T4 − T1,1.271978584,Ratio,0.6601446225,2.450871313,0.4328069788,1,Physiology session model,
-Tonic EDA,Scenario / T3 − T2,2.428792657,Ratio,0.822754271,7.169861013,0.09772368141,1,Physiology session model,
-Tonic EDA,Scenario by time / T3 − T2,1.102747599,Ratio,0.5723153729,2.124793994,0.746548613,1,Physiology session model,
-Tonic EDA,Scenario / T4 − T2,3.246021552,Ratio,1.332070938,7.909981078,0.01464884144,0.4394652432,Physiology session model,
-Tonic EDA,Scenario by time / T4 − T2,1.507404415,Ratio,0.7823283593,2.904494057,0.1934625736,1,Physiology session model,
-Tonic EDA,Scenario / T4 − T3,1.336475365,Ratio,0.5857487766,3.049372823,0.4515382514,1,Physiology session model,
-Tonic EDA,Scenario by time / T4 − T3,1.366953251,Ratio,0.709435559,2.633870217,0.3132445404,1,Physiology session model,
-Tonic EDA,Time within scenario / T1,1.550963653,Ratio,0.9754136372,2.466121204,0.06119229242,0.5507306318,Physiology session model,
-Tonic EDA,Time within scenario / T2,1.308734757,Ratio,0.8230739173,2.08096336,0.2251910841,1,Physiology session model,
-Tonic EDA,Time within scenario / T3,1.443204111,Ratio,0.9076427861,2.294777349,0.1084509386,0.8676075088,Physiology session model,
-Tonic EDA,Time within scenario / T4,1.972792551,Ratio,1.240705257,3.136853357,0.008511223837,0.1191571337,Physiology session model,
-Tonic EDA,Visit order / 2 − 1,1.011508771,Ratio,0.357774617,2.859761275,0.9809103569,1,Physiology session model,
-Tonic EDA,Visit order / 3 − 1,1.080000773,Ratio,0.3765549063,3.097560673,0.8739575186,1,Physiology session model,
-Tonic EDA,Visit order / 4 − 1,1.184121723,Ratio,0.5189754103,2.701754703,0.6577921029,1,Physiology session model,
-Heart rate (bpm),Scenario / T2 − T1,0.2407740857,Difference,-2.221670214,2.703218386,0.831916363,1,Physiology session model,
-Heart rate (bpm),Scenario by time / T2 − T1,-1.081136364,Difference,-4.989398213,2.827125486,0.5514248463,1,Physiology session model,
-Heart rate (bpm),Scenario / T3 − T1,0.569412451,Difference,-2.583211236,3.722036138,0.6958309099,1,Physiology session model,
-Heart rate (bpm),Scenario by time / T3 − T1,-1.173636364,Difference,-5.081898213,2.734625486,0.5185787844,1,Physiology session model,
-Heart rate (bpm),Scenario / T4 − T1,1.028912523,Difference,-1.599593165,3.657418211,0.403559386,1,Physiology session model,
-Heart rate (bpm),Scenario by time / T4 − T1,0.6447727273,Difference,-3.263489122,4.553034577,0.7208385443,1,Physiology session model,
-Heart rate (bpm),Scenario / T3 − T2,0.3286383653,Difference,-3.042932168,3.700208899,0.8324318627,1,Physiology session model,
-Heart rate (bpm),Scenario by time / T3 − T2,-0.0925,Difference,-4.00076185,3.81576185,0.9589815209,1,Physiology session model,
-Heart rate (bpm),Scenario / T4 − T2,0.7881384371,Difference,-1.986054818,3.562331693,0.5409341156,1,Physiology session model,
-Heart rate (bpm),Scenario by time / T4 − T2,1.725909091,Difference,-2.182352759,5.634170941,0.3483434536,1,Physiology session model,
-Heart rate (bpm),Scenario / T4 − T3,0.4595000718,Difference,-2.109765065,3.028765208,0.6986436569,1,Physiology session model,
-Heart rate (bpm),Scenario by time / T4 − T3,1.818409091,Difference,-2.089852759,5.726670941,0.3242971576,1,Physiology session model,
-Heart rate (bpm),Time within scenario / T1,4.1225,Difference,1.358941543,6.886058457,0.007698010519,0.1154701578,Physiology session model,
-Heart rate (bpm),Time within scenario / T2,3.041363636,Difference,0.2778051798,5.804922093,0.03413364748,0.4437374172,Physiology session model,
-Heart rate (bpm),Time within scenario / T3,2.948863636,Difference,0.1853051798,5.712422093,0.03877476487,0.4437374172,Physiology session model,
-Heart rate (bpm),Time within scenario / T4,4.767272727,Difference,2.003714271,7.530831184,0.003245697359,0.05842255247,Physiology session model,
-Heart rate (bpm),Visit order / 2 − 1,0.8919878055,Difference,-2.345040079,4.12901569,0.5529384715,1,Physiology session model,
-Heart rate (bpm),Visit order / 3 − 1,0.2033243353,Difference,-3.078423719,3.48507239,0.8929436042,1,Physiology session model,
-Heart rate (bpm),Visit order / 4 − 1,1.723875072,Difference,-0.8453900647,4.293140208,0.1657879058,1,Physiology session model,
-RMSSD,Scenario / T2 − T1,0.8192192157,Ratio,0.5675498746,1.182486603,0.2539035438,1,Physiology session model,
-RMSSD,Scenario by time / T2 − T1,0.5441997744,Ratio,0.3748172977,0.79012734,0.004568913746,0.1370674124,Physiology session model,
-RMSSD,Scenario / T3 − T1,0.8640682306,Ratio,0.6331382421,1.179227312,0.3198017488,1,Physiology session model,
-RMSSD,Scenario by time / T3 − T1,0.8281657339,Ratio,0.6207681239,1.104854544,0.1756869373,1,Physiology session model,
-RMSSD,Scenario / T4 − T1,0.7847711923,Ratio,0.6085685534,1.011990877,0.0596514187,1,Physiology session model,
-RMSSD,Scenario by time / T4 − T1,0.6604971942,Ratio,0.4985428408,0.8750633002,0.008215889257,0.2382607885,Physiology session model,
-RMSSD,Scenario / T3 − T2,1.054746048,Ratio,0.6903746926,1.611428169,0.7850256914,1,Physiology session model,
-RMSSD,Scenario by time / T3 − T2,1.521804626,Ratio,1.072571038,2.159194345,0.0233179453,0.6529024684,Physiology session model,
-RMSSD,Scenario / T4 − T2,0.9579501765,Ratio,0.6748445217,1.359822168,0.7902285515,1,Physiology session model,
-RMSSD,Scenario by time / T4 − T2,1.213703543,Ratio,0.8618777107,1.709147681,0.2360601772,1,Physiology session model,
-RMSSD,Scenario / T4 − T3,0.9082282678,Ratio,0.704101399,1.171533798,0.419198715,1,Physiology session model,
-RMSSD,Scenario by time / T4 − T3,0.797542288,Ratio,0.6184730844,1.028458177,0.07558842221,1,Physiology session model,
-RMSSD,Time within scenario / T1,1.043939767,Ratio,0.8353043597,1.304686398,0.6765013212,1,Physiology session model,
-RMSSD,Time within scenario / T2,0.5681117855,Ratio,0.4227420013,0.7634703907,0.001655915639,0.03146239715,Physiology session model,
-RMSSD,Time within scenario / T3,0.8645551431,Ratio,0.7182684851,1.040635376,0.1107936592,0.8676075088,Physiology session model,
-RMSSD,Time within scenario / T4,0.6895192869,Ratio,0.579322597,0.8206772004,0.0007722137863,0.01544427573,Physiology session model,
-RMSSD,Visit order / 2 − 1,0.8768612477,Ratio,0.6315564189,1.217445702,0.3932386914,1,Physiology session model,
-RMSSD,Visit order / 3 − 1,1.094393644,Ratio,0.7572153164,1.581713181,0.5972456742,1,Physiology session model,
-RMSSD,Visit order / 4 − 1,0.9308826168,Ratio,0.7255489741,1.19432661,0.5363265766,1,Physiology session model,
-Thermal sensation vote,Scenario / T2 − T1,0.3750879388,Odds ratio,0.09208115179,1.527901846,0.1711811091,1,Questionnaire session model,
-Thermal sensation vote,Scenario / T3 − T1,2.662768854,Odds ratio,0.4339761045,16.33808382,0.2900124479,1,Questionnaire session model,
-Thermal sensation vote,Scenario / T4 − T1,2.64850734,Odds ratio,0.592966882,11.82965077,0.202116326,1,Questionnaire session model,
-Thermal sensation vote,Scenario / T3 − T2,7.099052193,Odds ratio,0.9714545346,51.87740676,0.05343053639,0.7480275095,Questionnaire session model,
-Thermal sensation vote,Scenario / T4 − T2,7.061030406,Odds ratio,1.328388526,37.53280716,0.02184159052,0.3494654483,Questionnaire session model,
-Thermal sensation vote,Scenario / T4 − T3,0.9946441037,Odds ratio,0.2241807396,4.413032516,0.9943634189,1,Questionnaire session model,
-Thermal sensation vote,Time across scenarios / Afternoon − Morning,2.796383074,Odds ratio,1.136362511,6.881394117,0.02520824166,0.04147453387,Questionnaire session model,
-Thermal sensation vote,Visit order / 2 − 1,0.2477756444,Odds ratio,0.03876921547,1.583544294,0.1404111651,0.8424669904,Questionnaire session model,
-Thermal sensation vote,Visit order / 3 − 1,0.1089092172,Odds ratio,0.01471420405,0.8061066402,0.02993049039,0.2693744135,Questionnaire session model,
-Thermal sensation vote,Visit order / 4 − 1,0.6921217562,Odds ratio,0.155530398,3.079992924,0.6290134122,1,Questionnaire session model,
-Thermal comfort vote,Scenario / T2 − T1,3.122431932,Odds ratio,0.5308359417,18.36646768,0.207867594,1,Questionnaire session model,
-Thermal comfort vote,Scenario / T3 − T1,2.767742222,Odds ratio,0.3351447056,22.8569835,0.3446108908,1,Questionnaire session model,
-Thermal comfort vote,Scenario / T4 − T1,2.834422875,Odds ratio,0.460437197,17.44853171,0.2612024396,1,Questionnaire session model,
-Thermal comfort vote,Scenario / T3 − T2,0.8864059433,Odds ratio,0.0937865239,8.37770144,0.9162038356,1,Questionnaire session model,
-Thermal comfort vote,Scenario / T4 − T2,0.9077613017,Odds ratio,0.1387384515,5.939453495,0.919569176,1,Questionnaire session model,
-Thermal comfort vote,Scenario / T4 − T3,1.024092075,Odds ratio,0.1883461505,5.568282522,0.9780164005,1,Questionnaire session model,
-Thermal comfort vote,Time across scenarios / Afternoon − Morning,3.581151664,Odds ratio,1.329653015,9.645108229,0.01161608802,0.03484826406,Questionnaire session model,
-Thermal comfort vote,Visit order / 2 − 1,0.2161563503,Odds ratio,0.02327608193,2.00736395,0.1779383503,0.8896917513,Questionnaire session model,
-Thermal comfort vote,Visit order / 3 − 1,0.8447671741,Odds ratio,0.1015900904,7.024618006,0.875955374,1,Questionnaire session model,
-Thermal comfort vote,Visit order / 4 − 1,0.9077551043,Odds ratio,0.1665572338,4.947364402,0.9109284378,1,Questionnaire session model,
-Thermal preference vote,Scenario / T2 − T1,7.818252889,Odds ratio,1.975899902,30.93531114,0.003385190978,0.05754824662,Questionnaire session model,
-Thermal preference vote,Scenario / T3 − T1,0.9580943365,Odds ratio,0.1855685567,4.946661084,0.9592349638,1,Questionnaire session model,
-Thermal preference vote,Scenario / T4 − T1,0.5986231989,Odds ratio,0.1525998595,2.34829662,0.461851823,1,Questionnaire session model,
-Thermal preference vote,Scenario / T3 − T2,0.122545836,Odds ratio,0.01986596547,0.7559402008,0.02373693778,0.3560540668,Questionnaire session model,
-Thermal preference vote,Scenario / T4 − T2,0.07656738755,Odds ratio,0.01583018363,0.3703409242,0.001397802536,0.02516044564,Questionnaire session model,
-Thermal preference vote,Scenario / T4 − T3,0.6248061136,Odds ratio,0.163359406,2.389716571,0.4919908576,1,Questionnaire session model,
-Thermal preference vote,Time across scenarios / Afternoon − Morning,0.3433686891,Odds ratio,0.1387821316,0.8495478152,0.02073726694,0.04147453387,Questionnaire session model,
-Thermal preference vote,Visit order / 2 − 1,4.574963742,Odds ratio,0.8484588272,24.66860214,0.07692624251,0.6154099401,Questionnaire session model,
-Thermal preference vote,Visit order / 3 − 1,4.462409916,Odds ratio,0.7585222198,26.25249695,0.09807143881,0.6865000717,Questionnaire session model,
-Thermal preference vote,Visit order / 4 − 1,1.432608373,Odds ratio,0.3721775821,5.514482464,0.6011502868,1,Questionnaire session model,
+Wrist skin temperature (°C),Scenario / T2 − T1,-0.5624139254,Difference,-1.270831643,0.1460037922,0.1073398355,1,Physiology session model,11
+Wrist skin temperature (°C),Scenario by time / T2 − T1,0.007254644545,Difference,-0.4788578023,0.4933670914,0.9741277497,1,Physiology session model,11
+Wrist skin temperature (°C),Scenario / T3 − T1,0.3173604585,Difference,-0.5896141588,1.224335076,0.4536533719,1,Physiology session model,11
+Wrist skin temperature (°C),Scenario by time / T3 − T1,-0.1552366886,Difference,-0.6413491355,0.3308757582,0.4930132712,1,Physiology session model,11
+Wrist skin temperature (°C),Scenario / T4 − T1,0.389461288,Difference,-0.3667304359,1.145653012,0.2778639368,1,Physiology session model,11
+Wrist skin temperature (°C),Scenario by time / T4 − T1,-0.1550832282,Difference,-0.641195675,0.3310292186,0.4934305676,1,Physiology session model,11
+Wrist skin temperature (°C),Scenario / T3 − T2,0.879774384,Difference,-0.09018879543,1.849737563,0.07086628936,1,Physiology session model,11
+Wrist skin temperature (°C),Scenario by time / T3 − T2,-0.1624913332,Difference,-0.64860378,0.3236211136,0.4735369281,1,Physiology session model,11
+Wrist skin temperature (°C),Scenario / T4 − T2,0.9518752134,Difference,0.1537708038,1.749979623,0.0240047667,0.6961382342,Physiology session model,11
+Wrist skin temperature (°C),Scenario by time / T4 − T2,-0.1623378727,Difference,-0.6484503196,0.3237745741,0.4739438067,1,Physiology session model,11
+Wrist skin temperature (°C),Scenario / T4 − T3,0.07210082946,Difference,-0.6670480496,0.8112497085,0.8323095834,1,Physiology session model,11
+Wrist skin temperature (°C),Scenario by time / T4 − T3,0.0001534604545,Difference,-0.4859589864,0.4862659073,0.9994526028,1,Physiology session model,11
+Wrist skin temperature (°C),Time within scenario / T1,0.5320358482,Difference,0.1883024406,0.8757692557,0.006239259853,0.09573590222,Physiology session model,11
+Wrist skin temperature (°C),Time within scenario / T2,0.5392904927,Difference,0.1955570852,0.8830239003,0.005767090549,0.09573590222,Physiology session model,11
+Wrist skin temperature (°C),Time within scenario / T3,0.3767991595,Difference,0.03306575198,0.7205325671,0.03470162246,0.4260438307,Physiology session model,11
+Wrist skin temperature (°C),Time within scenario / T4,0.37695262,Difference,0.03321921243,0.7206860276,0.03464261303,0.4260438307,Physiology session model,11
+Wrist skin temperature (°C),Visit order / 2 − 1,0.131263122,Difference,-0.7999936403,1.062519884,0.7599277253,1,Physiology session model,11
+Wrist skin temperature (°C),Visit order / 3 − 1,0.5455419469,Difference,-0.3985803086,1.489664202,0.2269237157,1,Physiology session model,11
+Wrist skin temperature (°C),Visit order / 4 − 1,0.1934054795,Difference,-0.5457433996,0.9325543585,0.5727957564,1,Physiology session model,11
+Tonic EDA,Scenario / T2 − T1,0.5931251349,Ratio,0.2694850797,1.305443055,0.1709035636,1,Physiology session model,11
+Tonic EDA,Scenario by time / T2 − T1,0.8313887898,Ratio,0.4315547146,1.601667868,0.5444031282,1,Physiology session model,11
+Tonic EDA,Scenario / T3 − T1,1.453423041,Ratio,0.5293616704,3.990539277,0.4286688,1,Physiology session model,11
+Tonic EDA,Scenario by time / T3 − T1,0.9166276844,Ratio,0.4758002556,1.765880329,0.7734214489,1,Physiology session model,11
+Tonic EDA,Scenario / T4 − T1,1.928326585,Ratio,0.8307379939,4.476072416,0.1129449223,1,Physiology session model,11
+Tonic EDA,Scenario by time / T4 − T1,1.262096484,Ratio,0.6551251287,2.431424876,0.4473049812,1,Physiology session model,11
+Tonic EDA,Scenario / T3 − T2,2.450449249,Ratio,0.8320377787,7.216861633,0.09422486872,1,Physiology session model,11
+Tonic EDA,Scenario by time / T3 − T2,1.102525913,Ratio,0.5722957315,2.124012676,0.746987277,1,Physiology session model,11
+Tonic EDA,Scenario / T4 − T2,3.251129436,Ratio,1.336741834,7.907168266,0.01439217356,0.4317652068,Physiology session model,11
+Tonic EDA,Scenario by time / T4 − T2,1.518058097,Ratio,0.7879888888,2.924534112,0.1864575927,1,Physiology session model,11
+Tonic EDA,Scenario / T4 − T3,1.326748325,Ratio,0.5825248445,3.021778614,0.4617488529,1,Physiology session model,11
+Tonic EDA,Scenario by time / T4 − T3,1.376891082,Ratio,0.7147123525,2.652576305,0.3026246859,1,Physiology session model,11
+Tonic EDA,Time within scenario / T1,1.568068555,Ratio,0.9862873224,2.493025043,0.0559407136,0.5034664224,Physiology session model,11
+Tonic EDA,Time within scenario / T2,1.303674619,Ratio,0.8199882234,2.072673073,0.2313428444,1,Physiology session model,11
+Tonic EDA,Time within scenario / T3,1.437335049,Ratio,0.9040582644,2.285175772,0.1118618034,0.8880091425,Physiology session model,11
+Tonic EDA,Time within scenario / T4,1.97905381,Ratio,1.244789762,3.146438141,0.008283194119,0.1159647177,Physiology session model,11
+Tonic EDA,Visit order / 2 − 1,1.018671117,Ratio,0.3611194546,2.873539025,0.9690780826,1,Physiology session model,11
+Tonic EDA,Visit order / 3 − 1,1.083773499,Ratio,0.378733124,3.101299894,0.8680227492,1,Physiology session model,11
+Tonic EDA,Visit order / 4 − 1,1.195274822,Ratio,0.5247998184,2.72233688,0.6395933812,1,Physiology session model,11
+Heart rate (bpm),Scenario / T2 − T1,0.3309671548,Difference,-2.154259474,2.816193783,0.7727444602,1,Physiology session model,11
+Heart rate (bpm),Scenario by time / T2 − T1,-1.268409091,Difference,-5.133364359,2.596546177,0.481418508,1,Physiology session model,11
+Heart rate (bpm),Scenario / T3 − T1,0.5660727827,Difference,-2.615718715,3.74786428,0.700130798,1,Physiology session model,11
+Heart rate (bpm),Scenario by time / T3 − T1,-1.293636364,Difference,-5.158591631,2.571318904,0.4729672333,1,Physiology session model,11
+Heart rate (bpm),Scenario / T4 − T1,1.09549893,Difference,-1.557325472,3.748323333,0.3791699186,1,Physiology session model,11
+Heart rate (bpm),Scenario by time / T4 − T1,0.48,Difference,-3.384955268,4.344955268,0.7876312297,1,Physiology session model,11
+Heart rate (bpm),Scenario / T3 − T2,0.2351056279,Difference,-3.167658394,3.63786965,0.8807134067,1,Physiology session model,11
+Heart rate (bpm),Scenario by time / T3 − T2,-0.02522727273,Difference,-3.89018254,3.839727995,0.9886824655,1,Physiology session model,11
+Heart rate (bpm),Scenario / T4 − T2,0.7645317755,Difference,-2.035328084,3.564391635,0.5564771712,1,Physiology session model,11
+Heart rate (bpm),Scenario by time / T4 − T2,1.748409091,Difference,-2.116546177,5.613364359,0.3372429703,1,Physiology session model,11
+Heart rate (bpm),Scenario / T4 − T3,0.5294261476,Difference,-2.063609615,3.12246191,0.6588801428,1,Physiology session model,11
+Heart rate (bpm),Scenario by time / T4 − T3,1.773636364,Difference,-2.091318904,5.638591631,0.3306443054,1,Physiology session model,11
+Heart rate (bpm),Time within scenario / T1,4.305227273,Difference,1.572291194,7.038163352,0.00563152366,0.09573590222,Physiology session model,11
+Heart rate (bpm),Time within scenario / T2,3.036818182,Difference,0.303882103,5.769754261,0.03277260236,0.4260438307,Physiology session model,11
+Heart rate (bpm),Time within scenario / T3,3.011590909,Difference,0.2786548303,5.744526988,0.03394708541,0.4260438307,Physiology session model,11
+Heart rate (bpm),Time within scenario / T4,4.785227273,Difference,2.052291194,7.518163352,0.002954498952,0.05318098114,Physiology session model,11
+Heart rate (bpm),Visit order / 2 − 1,0.828262611,Difference,-2.438713985,4.095239207,0.5845969083,1,Physiology session model,11
+Heart rate (bpm),Visit order / 3 − 1,0.173200401,Difference,-3.138910112,3.485310914,0.9095502248,1,Physiology session model,11
+Heart rate (bpm),Visit order / 4 − 1,1.701613648,Difference,-0.891422115,4.29464941,0.1744011778,1,Physiology session model,11
+RMSSD,Scenario / T2 − T1,0.8195130226,Ratio,0.567789391,1.182835757,0.2546263697,1,Physiology session model,11
+RMSSD,Scenario by time / T2 − T1,0.5442814931,Ratio,0.3748501404,0.7902954056,0.004580331855,0.1374099557,Physiology session model,11
+RMSSD,Scenario / T3 − T1,0.8638192422,Ratio,0.6329777246,1.178846671,0.3188444676,1,Physiology session model,11
+RMSSD,Scenario by time / T3 − T1,0.8284334697,Ratio,0.6209344319,1.105272922,0.17643782,1,Physiology session model,11
+RMSSD,Scenario / T4 − T1,0.7853782732,Ratio,0.6090583695,1.012742067,0.06030929416,1,Physiology session model,11
+RMSSD,Scenario by time / T4 − T1,0.6609016435,Ratio,0.4988205706,0.8756474935,0.008292525415,0.240483237,Physiology session model,11
+RMSSD,Scenario / T3 − T2,1.054064082,Ratio,0.6899815184,1.610262102,0.7875241597,1,Physiology session model,11
+RMSSD,Scenario by time / T3 − T2,1.522068048,Ratio,1.072695098,2.159692113,0.02329141099,0.6521595077,Physiology session model,11
+RMSSD,Scenario / T4 − T2,0.9583475205,Ratio,0.6751648652,1.360304745,0.7921651294,1,Physiology session model,11
+RMSSD,Scenario by time / T4 − T2,1.214264405,Ratio,0.8622267778,1.71003509,0.2350948056,1,Physiology session model,11
+RMSSD,Scenario / T4 − T3,0.9091928436,Ratio,0.7048733343,1.172737833,0.4241166763,1,Physiology session model,11
+RMSSD,Scenario by time / T4 − T3,0.7977727454,Ratio,0.6186196563,1.028808811,0.07595846025,1,Physiology session model,11
+RMSSD,Time within scenario / T1,1.043672997,Ratio,0.8350560483,1.304407443,0.6783560251,1,Physiology session model,11
+RMSSD,Time within scenario / T2,0.5680518972,Ratio,0.4226786137,0.7634239053,0.001655517289,0.0314548285,Physiology session model,11
+RMSSD,Time within scenario / T3,0.8646136423,Ratio,0.7182909225,1.040743697,0.1110011428,0.8880091425,Physiology session model,11
+RMSSD,Time within scenario / T4,0.6897651991,Ratio,0.5795076627,0.8210004121,0.0007787410117,0.01557482023,Physiology session model,11
+RMSSD,Visit order / 2 − 1,0.876679797,Ratio,0.631451724,1.217143666,0.3924643915,1,Physiology session model,11
+RMSSD,Visit order / 3 − 1,1.094031868,Ratio,0.7570157192,1.58108438,0.5985054545,1,Physiology session model,11
+RMSSD,Visit order / 4 − 1,0.9316675877,Ratio,0.7261837346,1.195295974,0.5409900524,1,Physiology session model,11
+Thermal sensation vote,Scenario / T2 − T1,0.3750884432,Odds ratio,0.09208146219,1.527900805,0.1711810787,1,Questionnaire session model,11
+Thermal sensation vote,Scenario / T3 − T1,2.662784368,Odds ratio,0.4339798357,16.33813372,0.2900088416,1,Questionnaire session model,11
+Thermal sensation vote,Scenario / T4 − T1,2.648517169,Odds ratio,0.5929700332,11.8296757,0.2021141238,1,Questionnaire session model,11
+Thermal sensation vote,Scenario / T3 − T2,7.099084005,Odds ratio,0.9714604171,51.87755756,0.05342980185,0.748017226,Questionnaire session model,11
+Thermal sensation vote,Scenario / T4 − T2,7.061047113,Odds ratio,1.328392881,37.53286174,0.0218413587,0.3494617392,Questionnaire session model,11
+Thermal sensation vote,Scenario / T4 − T3,0.994642,Odds ratio,0.2241806299,4.413016006,0.9943611929,1,Questionnaire session model,11
+Thermal sensation vote,Time across scenarios / Afternoon − Morning,2.796382864,Odds ratio,1.136362675,6.881392087,0.02520821673,0.04147443484,Questionnaire session model,11
+Thermal sensation vote,Visit order / 2 − 1,0.24777742,Odds ratio,0.03876974751,1.583545259,0.1404118004,0.8424708026,Questionnaire session model,11
+Thermal sensation vote,Visit order / 3 − 1,0.1089101122,Odds ratio,0.0147144466,0.8061066011,0.02993042091,0.2693737882,Questionnaire session model,11
+Thermal sensation vote,Visit order / 4 − 1,0.692124721,Odds ratio,0.1555316033,3.079995443,0.6290166087,1,Questionnaire session model,11
+Thermal comfort vote,Scenario / T2 − T1,3.122431263,Odds ratio,0.5308357493,18.36646647,0.2078677176,1,Questionnaire session model,11
+Thermal comfort vote,Scenario / T3 − T1,2.767736232,Odds ratio,0.335143951,22.85693603,0.3446119364,1,Questionnaire session model,11
+Thermal comfort vote,Scenario / T4 − T1,2.834420265,Odds ratio,0.4604366097,17.44852183,0.2612029541,1,Questionnaire session model,11
+Thermal comfort vote,Scenario / T3 − T2,0.8864042147,Odds ratio,0.09378635554,8.377683804,0.9162024796,1,Questionnaire session model,11
+Thermal comfort vote,Scenario / T4 − T2,0.9077606601,Odds ratio,0.138738361,5.939448976,0.9195685883,1,Questionnaire session model,11
+Thermal comfort vote,Scenario / T4 − T3,1.024093348,Odds ratio,0.1883463787,5.568289623,0.978015253,1,Questionnaire session model,11
+Thermal comfort vote,Time across scenarios / Afternoon − Morning,3.581151899,Odds ratio,1.329653107,9.645108833,0.01161608348,0.03484825045,Questionnaire session model,11
+Thermal comfort vote,Visit order / 2 − 1,0.2161561618,Odds ratio,0.02327605324,2.007362924,0.1779381735,0.8896908676,Questionnaire session model,11
+Thermal comfort vote,Visit order / 3 − 1,0.8447660896,Odds ratio,0.1015899181,7.024611889,0.8759544616,1,Questionnaire session model,11
+Thermal comfort vote,Visit order / 4 − 1,0.9077553055,Odds ratio,0.1665572744,4.947365387,0.9109286398,1,Questionnaire session model,11
+Thermal preference vote,Scenario / T2 − T1,7.81825327,Odds ratio,1.975899996,30.93531267,0.003385190241,0.0575482341,Questionnaire session model,11
+Thermal preference vote,Scenario / T3 − T1,0.9580934749,Odds ratio,0.1855683028,4.946658955,0.9592341198,1,Questionnaire session model,11
+Thermal preference vote,Scenario / T4 − T1,0.5986222345,Odds ratio,0.1525995862,2.348293259,0.4618504757,1,Questionnaire session model,11
+Thermal preference vote,Scenario / T3 − T2,0.1225457199,Odds ratio,0.01986593623,0.7559398804,0.02373691491,0.3560537236,Questionnaire session model,11
+Thermal preference vote,Scenario / T4 − T2,0.07656726046,Odds ratio,0.01583015198,0.3703404352,0.001397795872,0.02516032569,Questionnaire session model,11
+Thermal preference vote,Scenario / T4 − T3,0.6248056689,Odds ratio,0.1633592882,2.389714893,0.4919902054,1,Questionnaire session model,11
+Thermal preference vote,Time across scenarios / Afternoon − Morning,0.3433685781,Odds ratio,0.1387820976,0.8495474738,0.02073721742,0.04147443484,Questionnaire session model,11
+Thermal preference vote,Visit order / 2 − 1,4.574959139,Odds ratio,0.8484576841,24.66858574,0.07692649768,0.6154119814,Questionnaire session model,11
+Thermal preference vote,Visit order / 3 − 1,4.462397752,Odds ratio,0.7585199416,26.25243267,0.09807210375,0.6865047262,Questionnaire session model,11
+Thermal preference vote,Visit order / 4 − 1,1.432608248,Odds ratio,0.3721775143,5.514482506,0.6011504008,1,Questionnaire session model,11

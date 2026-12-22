@@ -35,7 +35,7 @@ Use the released observations for measured values and Appendix II for protocol i
 | Clothing | Appendix II §2.3 gives 0.48 and 0.24 clo plus 0.01 clo for the chair. T4 permitted shorts or a knee-length skirt. Totals match the recorded 0.49 and 0.25 clo. |
 | Food and water | Food was restricted to the lunch break. No standardised meals were provided. Water was available ad libitum. |
 | Caffeine and exercise | Avoid caffeinated drinks on test days and major lifestyle changes, including strenuous activity outside the usual routine. No fixed 12-hour restriction is documented in Appendix II. |
-| Breaks | Bathroom breaks were permitted as needed, logged and cross-checked against accelerometry according to Appendix II. The analysis excludes recorded breaks. |
+| Breaks | Bathroom breaks were permitted as needed, logged and cross-checked against accelerometry according to Appendix II. The primary analysis excludes recorded breaks, nine possible interruptions inferred from acceleration, and one minute before and two minutes after each interval. The inferred activity and destination are unknown. See the [selection rules](../analysis/primary/README.md). |
 | Age and dates | Supplementary Table S2 and the combined source give ages 26–36 and a final visit on 15 September 2022. The manuscript prose gives 24–36 and 13 September. One of 44 visit dates differs between S2 and the combined source. Both questionnaires for that visit support the combined date. |
 
 Use the logged configuration when questionnaire labels conflict with the participant, date and period match. The [deviation log](../qc/deviations.csv) records two label conflicts and 35 endpoint questionnaires outside the exposure window. These categories overlap.

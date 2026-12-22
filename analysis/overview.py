@@ -25,7 +25,7 @@ cols = [
 page = (here / "overview_template.html").read_text(encoding="utf8")
 for df, extra, token, n in [
     (sessions, ["tsv", "tcv", "tpv"], "SESSIONDATA", 88),
-    (minutes, ["time-elapsed"], "MINUTEDATA", 14878),
+    (minutes, ["time-elapsed"], "MINUTEDATA", 14579),
 ]:
     z = df[cols + extra]
     assert len(z) == n and z.shape[1] == 10 + len(extra)

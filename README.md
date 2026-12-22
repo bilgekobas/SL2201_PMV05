@@ -5,6 +5,7 @@ Eleven adults completed four visits each. Every visit included morning and after
 
 | Start here | Contents |
 |---|---|
+| [Primary dataset](data/analysis_minutes.csv) · [Break intervals](analysis/primary/breaks.csv) · [Selection rules](analysis/primary/README.md) | 14,579 eligible minutes after recorded and inferred interruptions and their buffers |
 | [Run the analysis](run_analysis.py) · [Instructions](analysis/README.md) | Session models, trajectories, sensitivity analyses and checks |
 | [Results](results/README.md) · [Session contrasts](results/session/all_contrasts.csv) · [Figures](results/Figures) | Current manuscript and supplements |
 | [Reusable data](data/README.md) · [Minute grid](data/minutes.csv) · [Endpoint votes](data/endpoint_votes.csv) | Processed observations, relative times and session-level responses |
@@ -20,7 +21,7 @@ The current [manuscript preprocessing](analysis/README.md) supplies the particip
 
 **[Open the interactive overview](https://bilgekobas.github.io/SL2201_PMV05/)** · [Download an offline copy](https://github.com/bilgekobas/SL2201_PMV05/raw/refs/heads/main/results/overview.html)
 
-Compare T1–T4 across 88 sessions, 83 questionnaires and 14,878 eligible minutes. Filter by configuration, period or sex, switch signal resolution, or group the trend lines. The session table reports medians and cooling requests. Each signal has its own valid count.
+Compare T1–T4 across 88 sessions, 83 questionnaires and 14,579 eligible minutes. Filter by configuration, period or sex, switch signal resolution, or group the trend lines. The session table reports medians and cooling requests. Each signal has its own valid count.
 
 [Within-session trajectories](https://bilgekobas.github.io/SL2201_PMV05/#trajectories) show wrist temperature, tonic EDA and heart rate in 15- or 30-minute bins. Compare observed levels or change from the first bin, split by sex, time of day or both. Hover over a bin for estimates, intervals and observed participant counts.
 
@@ -29,6 +30,8 @@ Compare T1–T4 across 88 sessions, 83 questionnaires and 14,878 eligible minute
 The sortable Table 5 and the AR(1) results use the full analysis samples and stay fixed when you filter the plots. Plot R² describes the displayed points and ignores repeated measurements. The page embeds selected processed observations without participant IDs, dates or absolute timestamps.
 
 ## Current manuscript
+
+[Methods and results sections](manuscript/manuscript.qmd) · [Supplementary methods and findings](manuscript/supplement/supplement.qmd) · [Tables](results/tables/README.md)
 
 [Table 5](results/table5.csv) · [Participant-level check](results/period_check.csv) · [Minute-level EDA sensitivity](results/serial/results.csv) · [Figure 8 • Thermal votes](results/Figures/Votes.svg)
 

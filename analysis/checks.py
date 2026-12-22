@@ -60,7 +60,7 @@ r = pd.read_csv(out / "all_contrasts.csv")
 assert len(r.query("Family=='Questionnaire' and Comparison=='Scenario'")) == 18
 assert len(r.query("Family=='Physiology' and Comparison=='Scenario'")) == 24
 assert set(r.Outcome) == set(phys.values()) | set(votes.values())
-assert len(fr) == 14878 and fr.device.count() == 14875 and d.device.count() == 88
+assert len(fr) == 14579 and fr.device.count() == 14576 and d.device.count() == 88
 assert not q.duplicated(key).any()
 counts = pd.read_csv(out / "vote_counts.csv")
 assert counts.groupby("vote")["count"].sum().eq(83).all()

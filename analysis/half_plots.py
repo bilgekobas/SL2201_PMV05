@@ -6,6 +6,16 @@ import numpy as np,pandas as pd
 from paper import a,load,phys,sc,pers,votes,out
 g=a.module(16).g
 d,q,fr=load()
+# The two corrected configuration labels follow the released visit timeline.
+w=pd.read_excel(a.here.parent/'data/inputs/00_SL2201_SubjectiveResponses.xlsx',header=1).dropna(subset=['part-id','scenario','cluster','datetime'])
+w['part_id']='SL2201_'+w['part-id'].str.strip()
+w['period']=w.cluster.str.split('_').str[-1]
+w['session_date']=pd.to_datetime(w.datetime).dt.strftime('%Y-%m-%d')
+s=pd.read_csv(a.here.parent/'metadata/sessions.csv')
+extra=w.merge(s[['session_id','part_id','period','session_date']],on=['part_id','period','session_date'],validate='one_to_one')
+cols=['session_id','tsv','tcv','tpv']
+q=q.merge(extra[cols+['thermal-acceptability','kss-aachen','sweating']],on=cols,validate='one_to_one')
+assert len(q)==83
 dest=Path(__file__).parent.parent/'results';g.OUT=dest/'Figures';g.OUT.mkdir(parents=True,exist_ok=True)
 def read(s):return pd.read_csv(out/(s+'.csv'))
 model=read('all_contrasts')
@@ -48,7 +58,7 @@ def selected(u):
  return u[(u['Paired g'].abs()>=.5)|(u['Model Holm p']<=.1)].copy()
 def pooled(ex=False):
  if ex:
-  u=pd.read_csv(a.here.parent/'reference/legacy/session_contrasts.csv').merge(pd.read_csv(a.here.parent/'reference/legacy/session_effects.csv'),on=['Family','Outcome','Comparison','Contrast'])
+  u=read('exposure_contrasts')
   labels=['PMV','SET (°C)'];kk=['pmv','SET_C']
  else:u=model;labels=[phys[k] for k in keys];kk=keys
  width=490 if ex else 365;w=width-76

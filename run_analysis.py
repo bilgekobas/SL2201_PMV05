@@ -1,18 +1,25 @@
-"""Run the current manuscript workflow from any working directory."""
+"""Rebuild primary analyses from the released grid. Optionally refresh upstream inputs."""
 from pathlib import Path
-import subprocess
-import os
-os.environ["OPENBLAS_NUM_THREADS"] = "1"
-import sys
+import os, subprocess, sys
+ROOT=Path(__file__).resolve().parent
+os.environ['OPENBLAS_NUM_THREADS']='1'
 
-ROOT = Path(__file__).resolve().parent
-steps = """analysis paper session_tables checks pmv_bands check_bands half_hour half_verify half_plots
-paired_subgroups sex_models check_sex figure6 sex_period table5 check_table5
-eda_serial verify_eda overview""".split()
+def run(script,*args):
+    print('Running',script,flush=True)
+    subprocess.run([sys.executable,str(ROOT/script),*args],cwd=ROOT,check=True)
 
-if __name__ == "__main__":
-    for name in steps:
-        print("Running", name, flush=True)
-        options = ["--repository-votes"] if name == "analysis" and "--repository-votes" in sys.argv else []
-        subprocess.run([sys.executable, str(ROOT / "analysis" / (name + ".py")), *options],
-                       cwd=ROOT, check=True)
+if __name__=='__main__':
+    if '--refresh-source' in sys.argv or '--repository-votes' in sys.argv:
+        opts=['--repository-votes'] if '--repository-votes' in sys.argv else []
+        run('analysis/analysis.py',*opts)
+        run('scripts/export.py')
+    run('scripts/apply_breaks.py')
+    run('build.py')
+    run('scripts/session_metrics.py')
+    for name in """paper session_tables checks exposures pmv_bands check_bands half_hour half_verify
+        half_plots paired_subgroups sex_models check_sex figure6 render6 sex_period table5
+        check_table5 eda_serial verify_eda overview""".split():
+        run('analysis/'+name+'.py')
+    run('analysis/ibi_check.py','data/raw/empatica_e4')
+    run('scripts/primary_tables.py')
+    run('scripts/check_release.py')

@@ -1,5 +1,47 @@
-# Supplementary methods
+---
+title: "SL2201 · Supplementary analysis sections"
+format: [html, docx]
+---
 
-## Coverage and exclusions
+# Movement and coverage
 
-## Sensitivity analyses
+The study log identified 75 interruptions surrounded by observed exposure minutes. Their 476 minute slots were already absent from the source sample. In the remaining data, we screened wrist acceleration for paired walking-like bouts. We applied an exploratory Fourier and autocorrelation screen using amplitude and frequency criteria informed by [Straczkiewicz et al.](https://doi.org/10.1038/s41746-022-00745-z). The [algorithm](../../analysis/check_movement.py) and [interval definitions](../../analysis/primary/README.md) specify preprocessing, overlapping six-second windows, pairing and selection.
+
+The broader rule identified nine unlogged intervals across eight sessions in four participants. Six intervals met the stricter criterion of at least five qualifying windows in both bouts. The other three had at least three in both and at least five in one. We included all nine in the primary exclusion rule. Among the 75 logged intervals, 68 overlapped at least one walking-like bout, 29 contained a pair under the broader bout and activity criteria and 22 contained a stricter pair. The logs do not establish walking or bathroom use.
+
+| Analysis | Eligible minute starts | Sessions | Endpoint votes |
+|---|---:|---:|---:|
+| Primary, all interruption exclusions | 14,579 | 88 | 83 |
+| Recorded breaks with buffers only | 14,653 | 88 | 83 |
+| Original source eligibility | 14,878 | 88 | 83 |
+
+The nine candidate intervals occupied 47 minute bins. Their additional 27 buffer minutes comprised nine before and 18 after. We retained all unfiltered measurements in the grid for audit. The original acquisition and processing windows were unchanged. Longer pulse windows can extend beyond the eligible start minute.
+
+# Sensitivity to exclusion choices
+
+Across the three samples, all 106 session contrasts and 21 Table 5 terms retained the same Holm decisions. Two trajectory tests were sensitive to the exclusion rule. The table gives Holm-adjusted p-values. Additional digits distinguish values close to 0.05.
+
+| Contrast | Primary | Recorded buffers only | Original |
+|---|---:|---:|---:|
+| T1 HR, pooled change at 90–119 min | 0.05749 | 0.04997 | 0.25327 |
+| Wrist temperature, T4 minus T2 difference in afternoon versus morning changes at 120–134 min | 0.05054 | 0.05396 | 0.04804 |
+
+The primary estimates were −3.40 bpm (95% CI −5.07 to −1.73) and −1.797 °C (−2.523 to −1.071), respectively. The intervals are pointwise. The first contrast uses the first 30 minutes as the reference and the second uses the first 15 minutes.
+
+# Achieved PMV
+
+Symmetric ranges around +0.50 retained 81 sessions and 78 votes at ±0.15, 78 and 75 at ±0.10, and 46 and 43 at ±0.05. The T4 versus T2 thermal preference contrast met the adjusted threshold in the full sample and at ±0.15. The narrowest range retained only five people with votes in both configurations.
+
+# Pulse-derived RMSSD
+
+Only 511 accepted window starts across 57 sessions contributed to reconstructed RMSSD. The median time spanned by accepted windows was six minutes. Afternoon-to-morning ratios were 0.568 in T2 and 0.690 in T4 (Holm p = 0.031 and 0.016). Only two participants contributed directly paired T2 summaries and seven contributed paired T4 summaries. The direct IBI analysis retained 595 starts in 68 sessions at 85% coverage. Inferences about pulse variability remain exploratory.
+
+# Serial dependence
+
+For the joint sex-by-period and configuration-by-sex-by-period test of tonic EDA, treating residuals as independent gave a nominal p below 0.001. Allowing AR(1) dependence on the same 14,087 minute starts gave p = 0.765. The extended raw-scale AR(1) model used 14,283 starts and gave p = 0.562. These tests are exploratory.
+
+![Morning changes relative to the first half-hour.](../../results/Figures/Changes-Morning.svg)
+
+![Afternoon changes relative to the first half-hour.](../../results/Figures/Changes-Afternoon.svg)
+
+![Acceptability, sleepiness and sweating responses.](../../results/Figures/Additional.svg)

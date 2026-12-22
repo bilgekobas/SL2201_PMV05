@@ -162,10 +162,6 @@ def run(label, early=True, log=False, ar=True, extra=False):
     lr = red[0] - full[0]
     delta = full[1] - red[1]
     f = np.sqrt(delta / (1 - full[1])) if delta >= 0 else np.nan
-    if label == "Original-style IID":
-        assert np.isclose(lr, 38.49358554, atol=0.0001) and np.isclose(
-            delta, 0.05658158, atol=1e-5
-        )
     # Participant check uses the same pooled full-model decay for all profiles.
     a = full[-2]
     q = pd.Series(a, index=pd.MultiIndex.from_frame(u[key])).unstack("cluster")
