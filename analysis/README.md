@@ -1,5 +1,9 @@
 # Reproduce the current analysis
 
+The current analysis uses centred five-minute means for wrist temperature, tonic EDA and device HR after the interruption exclusions. Each mean uses the current minute and up to two contiguous valid neighbours on each side. Session boundaries, excluded minutes and missing values stop the window. No values are imputed. Exposure variables, questionnaires and pulse variability retain their original resolution.
+
+See [smoothing.py](smoothing.py), [baseline.py](baseline.py) and the [early-window model guide](../results/baseline/README.md). Run python run_analysis.py from the project root to regenerate the tables, figures, diagnostics and interactive page. The manuscript text is maintained separately.
+
 Run from the root of a full checkout with Python 3.12. The default uses the tracked data and all 44 E4 archives, including the direct IBI check. Use Arial or Liberation Sans for PNG output.
 
 ```sh

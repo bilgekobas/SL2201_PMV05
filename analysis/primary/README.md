@@ -1,5 +1,7 @@
 # Primary sample and interruption rules
 
+The current analysis uses centred five-minute means for wrist temperature, tonic EDA and device HR after the interruption exclusions. Each mean uses the current minute and up to two contiguous valid neighbours on each side. Session boundaries, excluded minutes and missing values stop the window. No values are imputed. Exposure variables, questionnaires and pulse variability retain their original resolution.
+
 The [analysis file](../../data/analysis_minutes.csv) contains 14,579 minute starts across 88 sessions. This is a post hoc revision of the primary analysis. The [full grid](../../data/minutes.csv) preserves original measurements and timing. Select valid_session = 1 to reproduce the sample.
 
 | Selection step | Removed at step | Remaining |

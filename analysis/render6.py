@@ -14,7 +14,7 @@ def choose_font(bold):
 
 fonts = [choose_font(False), choose_font(True)]
 S = 3
-for file in (Path(__file__).parent.parent / "results" / "Figures").glob("Figure-[67].svg"):
+for file in (Path(__file__).parent.parent / "results" / "Figures").glob("*.svg"):
     root = ET.parse(file).getroot()
     im = Image.new(
         "RGB", tuple(int(root.get(k)) * S for k in ("width", "height")), "white"

@@ -36,6 +36,8 @@ for df, extra, token, n in [
         z.sample(frac=1, random_state=33).to_json(orient="values", double_precision=6),
     )
 page = page.replace("CURVEDATA", trajectories(minutes, dest))
+early = pd.read_csv(dest / "baseline/common_contrasts.csv")
+page = page.replace("BASELINEDATA", early.to_json(orient="records", double_precision=10))
 models = pd.read_csv(dest / "table5.csv")
 page = page.replace("MODELDATA", models.to_json(orient="records", double_precision=12))
 serial = pd.read_csv(dest / "serial/results.csv")

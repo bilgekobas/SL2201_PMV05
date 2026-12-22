@@ -11,7 +11,7 @@ table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font
 @media print{#trajectories{height:auto;overflow:visible;break-inside:auto}.strip{grid-template-columns:repeat(3,1fr)}article{break-inside:avoid}.curvebar label{display:none}}
 #preset{margin:0;background:#006864;color:white;border:0}#trajectories .curvebar{gap:10px}#trajectories select{padding:7px}#trajectories select:disabled{background:#edf4f7;color:#526b78}#availability{color:#844500}#trajectories h2{margin-bottom:4px}#tip{max-width:99vw;font-size:13px}
 @media print{#trajectories .screen{display:none!important}}
-</style><main><header><h1>Office cooling and thermal responses</h1><p>Explore 11 participants across four configurations. Hover over points for readings. Choose a trend grouping to recolor the points and lines. R² describes the visible observations. It does not account for repeated measures or estimate prediction for new participants. A dash indicates fewer than three observations or no variation.</p><a href="#trajectories">Within-session trajectories ↓</a> &nbsp; · &nbsp; <a href="#models"> Table 5 and the AR(1) check ↓</a><p>Primary sample · 14,579 eligible minutes across 88 sessions. We excluded nine possible interruptions identified from wrist movement and applied a one-minute buffer before and two minutes after each of 84 intervals. Activity type was unverified.</p></header>
+</style><main><header><h1>Office cooling and thermal responses</h1><p>Explore 11 participants across four configurations. Hover over points for readings. Choose a trend grouping to recolor the points and lines. R² describes the visible observations. It does not account for repeated measures or estimate prediction for new participants. A dash indicates fewer than three observations or no variation.</p><a href="#trajectories">Within-session trajectories ↓</a> &nbsp; · &nbsp; <a href="#baseline">Early exposure ↓</a> · <a href="#models"> Table 5 and the AR(1) check ↓</a><p>Primary sample · 14,579 eligible minutes across 88 sessions. We excluded nine possible interruptions identified from wrist movement and applied a one-minute buffer before and two minutes after each of 84 intervals. Activity type was unverified. Wrist temperature, tonic EDA and heart rate use centred five-minute means within uninterrupted valid runs. Exposures and votes retain their original resolution.</p></header>
 <nav><label>Signal resolution<select id="res"><option>Session medians</option><option>All eligible minutes</option></select></label>
 <label>Trend lines<select id="fit"><option>Pooled</option><option>By configuration</option><option>By sex</option><option>By time of day</option><option>Sex × time of day</option><option>Off</option></select></label>
 <label>Configuration<select id="sc"><option value="">All</option><option>T1</option><option>T2</option><option>T3</option><option>T4</option></select></label>
@@ -32,12 +32,18 @@ table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font
 <p id="curveNote"></p>
 <p><span id="curveDetail"></span> <span class="screen">Hover or tap a bin for estimates and intervals.</span></p>
 </section>
-<section id="signals"><canvas></canvas></section><section id="votes"><canvas></canvas></section><section id="models"><h2>Table 5 · Session model comparisons</h2><p>These estimates use all 88 sessions and stay fixed when the plot filters change. Select a heading to sort. The 21 likelihood-ratio tests share a Holm adjustment. Bold values meet the 0.05 criterion.</p>
+<section id="signals"><canvas></canvas></section><section id="votes"><canvas></canvas></section><section id="baseline" style="scroll-margin-top:100px;height:auto">
+<h2>Early exposure and subsequent levels</h2>
+<p>Compare minutes 20–178 in the same sessions for both early windows. The early reading was taken during exposure. It may already reflect the configuration. These models use the full eligible sample regardless of plot filters.</p>
+<label>Early minutes <select id="early"><option value="10">2–9</option><option value="20">2–19</option></select></label>
+<label>Contrast <select id="term"><option value="period">Afternoon − morning</option><option value="sex">Men − women</option><option value="interaction">Period contrast in men − women</option></select></label>
+<div style="overflow:auto"><table><thead><tr><th>Signal</th><th>Sessions</th><th>Later level</th><th>Adjusted for early level</th><th>Change from early level</th></tr></thead><tbody id="earlyRows"></tbody></table></div>
+<p>Each cell gives the contrast (pointwise 95% CI) and Holm p across three signals for that column and contrast. EDA uses ratios, including ratios of ratios for changes and interactions. Change compares later minus early values. Smoothing stops at the early window boundary.</p></section><section id="models"><h2>Table 5 · Session model comparisons</h2><p>These estimates use all 88 sessions and stay fixed when the plot filters change. Select a heading to sort. The 21 likelihood-ratio tests share a Holm adjustment. Bold values meet the 0.05 criterion.</p>
 <label>Outcome <select id="response"><option value="">All outcomes</option></select></label>
 <table><thead><tr id="heads"></tr></thead><tbody id="modelrows"></tbody></table>
 <p>Each main effect is removed from the additive model, each two-way interaction from the model with all two-way interactions, and the three-way interaction from the full model. All models include visit order and participant and visit intercepts. EDA uses natural logs. ΔR²m is a change in marginal R². Changes across rows are not additive.</p>
 <h2>Minute-level EDA · Serial dependence</h2><p>Joint test of sex × period and configuration × sex × period, with four degrees of freedom. Matched models use 14,087 starts. Extended models use all 14,283 valid starts, adjust for visit order and add visit and session intercepts.</p>
-<table><thead><tr><th>Residual model</th><th>1-min ρ</th><th>LR</th><th>p</th><th>ΔR²m</th><th>Cohen’s f</th></tr></thead><tbody>ARROWS</tbody></table>
+<table><thead><tr><th>Residual model</th><th>1-min ρ</th><th>LR</th><th>p</th><th>ΔR²m</th><th>Cohen’s f</th></tr></thead><tbody>ARROWS</tbody></table><p>In the matched analysis the lag-one residual correlation after AR(1) whitening was 0.537. Overlapping means leave dependence. With unsmoothed EDA it was −0.042 (joint AR(1) p = 0.765). Interpret the minute-level tests cautiously.</p>
 <p>All data are embedded for offline use. The scatterplot R² and adjusted model results answer different questions. <a href="#summary">Back to overview ↑</a></p></section><div id="tip" hidden></div></main>
 <script>
 const sessions=SESSIONDATA,mins=MINUTEDATA,models=MODELDATA;
@@ -217,7 +223,18 @@ $('preset').onclick=()=>{
  for(const id of ['width','measure','intervals','sex','sc','per','split'])$(id).selectedIndex=0;
  $('source').selectedIndex=1;refresh();
 };
-function refresh(){summary();trajectory();list();draw('signals',false,$('res').selectedIndex===1);draw('votes',true,false)}
+const earlyData=BASELINEDATA;
+function baseline(){
+ const rows=earlyData.filter(x=>x.cut===+$('early').value&&x.effect===$('term').value);
+ $('earlyRows').innerHTML=['Wrist','EDA','HR'].map((k,i)=>{
+ const r=rows.filter(x=>x.signal===k),fmt=n=>n.toFixed(2).replace('-','−');
+ return '<tr><td>'+['Wrist (°C)','EDA (ratio)','HR (bpm)'][i]+'</td><td>'+r[0].sessions+'</td>'+['unadjusted','adjusted','change'].map(m=>{
+ const x=r.find(y=>y.model===m);
+ return '<td>'+fmt(x.estimate)+' ('+fmt(x.low)+', '+fmt(x.high)+')<br>p '+(x.holm<.001?'&lt;0.001':'= '+x.holm.toFixed(3))+'</td>'
+ }).join('')+'</tr>'
+ }).join('')
+}
+function refresh(){baseline();summary();trajectory();list();draw('signals',false,$('res').selectedIndex===1);draw('votes',true,false)}
 document.querySelectorAll('select').forEach(s=>s.onchange=s.closest("#trajectories")?trajectory:refresh);$('reset').onclick=()=>{sortKey='';document.querySelectorAll('select').forEach(s=>s.selectedIndex=0);refresh()};$('print').onclick=()=>window.print();refresh();
 if(location.hash==='#figure5'){$('preset').click();$('trajectories').scrollIntoView()}
 if(location.hash==='#split'){$('fit').selectedIndex=4;refresh()} if(['#report','#split'].includes(location.hash)){let section=document.createElement('section');section.id='minutes';section.innerHTML='<canvas></canvas>';document.querySelector('main').appendChild(section);draw('minutes',false,true)}

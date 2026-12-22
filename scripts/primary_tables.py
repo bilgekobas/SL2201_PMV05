@@ -10,6 +10,13 @@ grid=pd.read_csv(root/'data/minutes.csv',dtype=str,keep_default_na=False)
 extra=pd.read_csv(root/'data/exposure_extra.csv',dtype=str,keep_default_na=False)
 selected=grid.loc[grid.valid_session.eq('1')].merge(extra,on=keys,validate='one_to_one')
 assert len(selected)==14579
+import sys
+sys.path.insert(0,str(root/'analysis'))
+from smoothing import smooth, SIGNALS
+smoothed = smooth(selected)
+for col in SIGNALS:
+    selected[col+'_unsmoothed']=selected[col]
+    selected[col]=smoothed[col]
 selected.to_csv(root/'data/analysis_minutes.csv',index=False)
 res=pd.read_csv(src/'session/all_contrasts.csv')
 diagnostics=pd.read_csv(src/'session/session_diagnostics.csv').set_index('Outcome')

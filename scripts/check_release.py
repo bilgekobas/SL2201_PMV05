@@ -58,3 +58,21 @@ for field,source in [('estimate','Model estimate'),('p_adjusted','Model Holm p')
     import numpy as np
     np.testing.assert_allclose(read('analysis/contrasts')[field],read('results/session/all_contrasts')[source])
 print("Checked the primary break exclusions and synchronized analysis tables.")
+
+# Reconstruct the five-minute means by independent forward/backward shifts.
+for key in ["skin_c", "tonic_us", "hr_bpm"]:
+    original = selected[key + "_unsmoothed"]
+    np.testing.assert_allclose(original, active[key], equal_nan=True)
+    adjacent = selected.session_id.eq(selected.session_id.shift()) & selected.minute.diff().eq(1)
+    linked = adjacent & original.notna() & original.shift().notna()
+    left = original.shift().where(linked)
+    right = original.shift(-1).where(linked.shift(-1))
+    mean = pd.concat([left.shift().where(linked), left, original, right,
+                      right.shift(-1).where(linked.shift(-1))], axis=1).mean(axis=1)
+    np.testing.assert_allclose(mean, selected[key], equal_nan=True, atol=1e-7)
+early = read("results/baseline/common_contrasts")
+assert len(early) == 54 and early.groupby(["signal","cut","model","effect"]).size().eq(1).all()
+assert early.sessions.eq(early.signal.map({"EDA":83,"Wrist":84,"HR":84})).all()
+assert early.query("model == 'unadjusted'").groupby(["signal","effect"]).estimate.nunique().eq(1).all()
+assert 'BASELINEDATA' not in (root / 'docs/index.html').read_text(encoding="utf8")
+print("Checked smoothing, missing values and matched early-window comparisons.")

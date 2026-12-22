@@ -4,9 +4,9 @@ eda_us,T2,,,
 eda_us,T3,,,
 eda_us,T4,,30.0,150.0
 hr-clean,T1,120.0,60.0,60.0
-hr-clean,T2,,90.0,90.0
+hr-clean,T2,,60.0,120.0
 hr-clean,T3,150.0,30.0,60.0
-hr-clean,T4,60.0,30.0,60.0
+hr-clean,T4,60.0,60.0,60.0
 skin-temp-wrist-smooth,T1,,30.0,
 skin-temp-wrist-smooth,T2,,,
 skin-temp-wrist-smooth,T3,,30.0,30.0

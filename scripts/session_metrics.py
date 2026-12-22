@@ -20,7 +20,12 @@ def summaries(root):
     extra=data/"exposure_extra.csv"
     temps={(r["session_id"],r["minute"]):r["SET_C"] for r in read(extra)} if extra.exists() else {}
     obs=defaultdict(list)
-    for r in read(data/"minutes.csv"):
+    import sys
+    sys.path.insert(0,str(ROOT/'analysis'))
+    from smoothing import smooth
+    import pandas as pd
+    eligible=pd.read_csv(data/"minutes.csv",dtype=str,keep_default_na=False).query("valid_session == '1'").copy()
+    for r in smooth(eligible).fillna("").to_dict("records"):
         if r["valid_session"].lower() not in ("true","1"):
             continue
         sid=r["session_id"]

@@ -1,5 +1,9 @@
 # SL2201 data
 
+The current analysis uses centred five-minute means for wrist temperature, tonic EDA and device HR after the interruption exclusions. Each mean uses the current minute and up to two contiguous valid neighbours on each side. Session boundaries, excluded minutes and missing values stop the window. No values are imputed. Exposure variables, questionnaires and pulse variability retain their original resolution.
+
+The source grid in minutes.csv retains the unsmoothed measurements. Use analysis_minutes.csv for the selected starts and analysis values. The columns skin_c, tonic_us and hr_bpm contain the smoothed values. The corresponding columns ending in _unsmoothed retain the original one-minute values. Session summaries use medians of the analysis values.
+
 Join the [minute grid](minutes.csv) to [sessions](../metadata/sessions.csv) by session_id. Select valid_session = 1 for the 14,579 eligible starts. The 15,840-row grid includes 962 unobserved slots. Missing observations remain empty. Group duplicate timestamps by median before analysis. The [primary analysis file](analysis_minutes.csv) contains these same eligible rows joined to exposure_extra.csv at exported precision. The other 299 observed minutes remain in the full grid with valid_session = 0. Segment distinguishes pre_break, candidate_break and post_break. Recorded breaks are already missing from the source grid. The [event ledger](../analysis/primary/breaks.csv) identifies them.
 
 - [Climate](climate.csv) retains manuscript operative temperature and PMV under archived_top_c and archived_pmv. Additional ISO calculations use the released MRT in [exposure_extra.csv](exposure_extra.csv), measured air speed for operative temperature and relative speed for PMV. The MRT derivation is not relabelled as an ISO correction. The range-checked PMV covers 7,270 of 14,579 eligible starts. Unrestricted estimates are flagged outside the model limits. QC paired_top_n refers to top_iso_c.

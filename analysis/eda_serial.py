@@ -12,7 +12,12 @@ from scipy.stats import chi2, t
 
 dest = Path(__file__).parent.parent / "results" / "serial"
 dest.mkdir(exist_ok=True)
-d, _, fr = load()
+import sys
+raw = '--unsmoothed' in sys.argv
+if raw:
+    dest = dest.parent/'serial_unsmoothed'
+    dest.mkdir(exist_ok=True)
+d, _, fr = load(smoothed=not raw)
 fr = (
     fr.join(d.groupby("part-id").sex.first(), on="part-id")
     .dropna(subset=["eda_tonic"])

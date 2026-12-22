@@ -1,5 +1,9 @@
 # Current manuscript analyses
 
+The current analysis uses centred five-minute means for wrist temperature, tonic EDA and device HR after the interruption exclusions. Each mean uses the current minute and up to two contiguous valid neighbours on each side. Session boundaries, excluded minutes and missing values stop the window. No values are imputed. Exposure variables, questionnaires and pulse variability retain their original resolution.
+
+[Table S28 and early-window sensitivity](baseline/README.md)
+
 **[Open the interactive overview](https://bilgekobas.github.io/SL2201_PMV05/)** · [Download an offline copy](https://github.com/bilgekobas/SL2201_PMV05/raw/refs/heads/main/results/overview.html)
 
 Compare T1–T4 across 88 sessions, 83 questionnaires and 14,579 eligible minutes. Filter by configuration, period or sex, switch signal resolution, or group the trend lines. The session table reports medians and cooling requests. Each signal has its own valid count.
@@ -63,6 +67,6 @@ To reproduce the IBI check with authorized raw archives after preparation, run `
 
 [Fit details](table5_fits.csv) support the marginal R² calculation. The denominator adds estimated random-effect and residual variances to the sample variance of fixed predictions. Delta is full minus reduced marginal R². Cohen’s f equals sqrt(delta / (1 − full marginal R²)). Contributions do not add to total R². The paired Hedges’ g values elsewhere describe individual contrasts. [Table S26](period_check.csv) averages four afternoon-minus-morning differences per person, then tests all 2,048 sign patterns under symmetry, with Holm adjustment over three outcomes.
 
-[Table S27](serial/results.csv) repeats the joint S17 test using minute-level EDA. The matched fits use 14,087 starts. AR(1) correlation decays with elapsed minutes and resets between sessions. Extended fits include 14,283 valid starts, visit order and additional visit and session intercepts. These exploratory p-values are unadjusted. For the matched raw-scale models the nominal p-value changed from below 0.001 to 0.765 after accounting for serial dependence.
+[Table S27](serial/results.csv) repeats the joint S17 test using minute-level EDA. The matched fits use 14,087 starts. AR(1) correlation decays with elapsed minutes and resets between sessions. Extended fits include 14,283 valid starts, visit order and additional visit and session intercepts. These exploratory p-values are unadjusted. For the matched raw-scale models the nominal p-value changed from below 0.001 to 0.951 with AR(1). Residual lag-one correlation after whitening was 0.537. Overlapping means leave substantial dependence. The [same analysis without smoothing](serial_unsmoothed/results.csv) gave AR(1) p = 0.765 and lag-one residual correlation −0.042. Session models remain the primary evidence.
 
 For comparison with the archived analysis, R2_reduced, R2_full, delta_R2 and f in serial/results.csv use the variance of fitted random contributions. Table S27 and the overview use variance_component_delta and the full model component_R2 in [diagnostics](serial/diagnostics.csv) with the formula above, averaging random-effect variance over the observed design. See the [independent numerical check](serial/independent_check.csv). The [overview generator](../analysis/overview.py) combines the processed data, model tables and [HTML template](../analysis/overview_template.html).

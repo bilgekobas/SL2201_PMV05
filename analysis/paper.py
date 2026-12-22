@@ -68,7 +68,7 @@ def load_upstream():
     return d, q, fr
 
 
-def load():
+def load(smoothed=True, split=None):
     root=a.here.parent
     read=lambda p:pd.read_csv(root/p)
     x=read('data/minutes.csv').query('valid_session==1')
@@ -76,6 +76,9 @@ def load():
     x=x.merge(read('data/exposure_extra.csv'),on=['part_id','session_id','minute'],validate='one_to_one')
     x=x.merge(read('metadata/sessions.csv')[['session_id','visit','period','condition_id','actual_start','session_date']],on='session_id')
     x=x.merge(read('metadata/participants.csv')[['part_id','sex']],on='part_id')
+    if smoothed:
+        from smoothing import smooth
+        x=smooth(x.sort_values(['session_id','minute']),split)
     x=x.rename(columns={'ta_c':'tdb','part_id':'part-id','condition_id':'scenario','period':'cluster','minute':'time-elapsed','skin_c':'skin-temp-wrist-smooth','tonic_us':'eda_tonic','hr_bpm':'device','visit':'order','archived_pmv':'pmv','archived_top_c':'top'})
     x['visit']=x.groupby(['part-id','scenario']).ngroup()
     x['session']=x.groupby(key).ngroup()

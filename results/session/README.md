@@ -1,5 +1,7 @@
 # Session models
 
+The current analysis uses centred five-minute means for wrist temperature, tonic EDA and device HR after the interruption exclusions. Each mean uses the current minute and up to two contiguous valid neighbours on each side. Session boundaries, excluded minutes and missing values stop the window. No values are imputed. Exposure variables, questionnaires and pulse variability retain their original resolution.
+
 [Model and paired contrasts](all_contrasts.csv) · [Diagnostics](session_diagnostics.csv) · [Coverage](coverage.csv) · [Sensitivity](sensitivity.csv)
 
 The [current workflow](../../analysis/README.md) uses these estimates for 88 exposure sessions. The paper's primary trajectories are in [30-minute contrasts](../contrasts_30.csv). The categorical and paired 15-minute tables here are supporting calculations.

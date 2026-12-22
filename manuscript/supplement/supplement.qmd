@@ -17,31 +17,427 @@ The broader rule identified nine unlogged intervals across eight sessions in fou
 
 The nine candidate intervals occupied 47 minute bins. Their additional 27 buffer minutes comprised nine before and 18 after. We retained all unfiltered measurements in the grid for audit. The original acquisition and processing windows were unchanged. Longer pulse windows can extend beyond the eligible start minute.
 
-# Sensitivity to exclusion choices
+# Signal processing
 
-Across the three samples, all 106 session contrasts and 21 Table 5 terms retained the same Holm decisions. Two trajectory tests were sensitive to the exclusion rule. The table gives Holm-adjusted p-values. Additional digits distinguish values close to 0.05.
+We screened the two 4 Hz streams independently. Temperature outside 25–40 °C, conductance outside 0.05–60 µS and missing values were invalid. We flagged both sides of steps exceeding 1 °C/s or 10 µS/s and extended each exclusion by 5 s in both directions. In surviving runs of at least 30 s, we applied a second-order Butterworth low-pass filter forward and backward at 0.1 Hz for temperature and 0.05 Hz for tonic EDA. A 60 s median required at least 216 of 240 samples, with no gap longer than 5 s. Tonic EDA had to be positive.
 
-| Contrast | Primary | Recorded buffers only | Original |
-|---|---:|---:|---:|
-| T1 HR, pooled change at 90–119 min | 0.05749 | 0.04997 | 0.25327 |
-| Wrist temperature, T4 minus T2 difference in afternoon versus morning changes at 120–134 min | 0.05054 | 0.05396 | 0.04804 |
+We synchronized each of 44 Empatica E4 HR.csv files to its Unix start time and verified the 1 Hz rate. For a minute beginning at an eligible timestamp we used the median if at least 54 one-second values were finite and within 40–200 bpm. These exploratory limits screen gross implausibility and provide no beat-level quality guarantee. Device HR replaced reconstructed HR as the secondary rate outcome after coverage review. After exclusions, we applied centred five-minute arithmetic means separately to wrist temperature, tonic EDA and device HR. Means shortened at run boundaries. Missing values stayed missing. We left exposure variables, votes and pulse intervals unsmoothed.
 
-The primary estimates were −3.40 bpm (95% CI −5.07 to −1.73) and −1.797 °C (−2.523 to −1.071), respectively. The intervals are pointwise. The first contrast uses the first 30 minutes as the reference and the second uses the first 15 minutes.
+We filtered 64 Hz blood volume pulse recordings in both directions using a third-order 0.5–5 Hz Butterworth band-pass. Adaptive prominence screening, quadratic timing refinement and local waveform templates identified candidate beats. We removed weak extra peaks when two short intervals together approximated the local median to within 12%. Accepted intervals lasted 333–1,500 ms. Their deviation from the local 11-interval median could be up to 20% if both pulse correlations were at least 0.80, or up to 12% if both were at least 0.65.
+
+Coverage was the sum of accepted interval durations divided by window length. Reconstructed heart rate used 240 s windows with ≥70% coverage and a difference ≤5 bpm from the device mean. RMSSD used 120 s windows with ≥85% accepted pulse coverage, ≥80% device interval coverage, the same heart-rate check, at least 100 adjacent interval pairs in each stream and gaps ≤10 s. We did not interpolate rejected beats for RMSSD. The device and detector used the same sensor, so agreement cannot establish ECG accuracy.
+
+Table S4. Valid starts and contributing sessions. Parentheses give sessions out of 22 per configuration.
+
+| Scenario | Wrist | EDA | Device HR | Pulse HR | RMSSD |
+| --- | --- | --- | --- | --- | --- |
+| T1 | 3562 (22) | 3540 (22) | 3569 (22) | 268 (17) | 52 (14) |
+| T2 | 3674 (22) | 3592 (22) | 3694 (22) | 298 (13) | 107 (9) |
+| T3 | 3611 (22) | 3503 (22) | 3628 (22) | 591 (19) | 133 (17) |
+| T4 | 3663 (22) | 3648 (22) | 3685 (22) | 696 (16) | 219 (17) |
+
+The device provided 14,576 usable starts in 88 sessions. Its session median exceeded reconstructed rate by 0.98 bpm on average across 65 overlapping sessions (SD 3.05, range −5.39 to 11.30 bpm). The estimates use different temporal coverage. The reconstruction required agreement with device HR, so the comparison cannot validate either source independently.
+
+RMSSD had 511 eligible starts across 57 sessions. Fourteen sessions contributed one start and 31 contributed fewer than five (median four). Section S14 compares reconstructed pulse intervals with Empatica IBIs. Overlapping windows do not increase the participant sample size.
+
+# Effect sizes and tests
+
+For each participant we averaged the available morning and afternoon differences between configurations. The session analyses use log differences for EDA and RMSSD. For change over time we subtracted the first half-hour from each later half-hour within a session before averaging the available period differences. Each participant contributes one difference Dᵢ. With n matched participants and ν = n − 1, paired Hedges’ g equals the mean of Dᵢ divided by its sample standard deviation and multiplied by J(ν).
+
+J(ν) = Γ(ν/2) / [√(ν/2) Γ((ν − 1)/2)]. The paired t statistic equals √n times the uncorrected standardized difference. We inverted its noncentral t distribution and divided the limiting noncentralities by √n for a 95% CI for the population standardized difference. We required at least three pairs and nonzero variability. The paired calculation uses no visit-order adjustment. Its denominator is the spread of within-person differences and can be quite small. It does not measure clinical importance.
+
+For example, T4 versus T2 had an estimated model temperature difference of 0.95 °C [0.15, 1.75]. The corresponding observed paired difference was 0.77 °C [0.18, 1.35] and the paired standardized estimate was 0.81 [0.16, 1.57]. The standardized effect comes from the paired observations, so dividing the adjusted estimate by the model residual SD would give a different quantity.
+
+For ordinal outcomes we used a cumulative logit with common slopes across category thresholds. We integrated participant and nested visit intercepts by Gaussian quadrature. Conditional odds ratios refer to higher scores. Paired estimates instead average signs of differences within each person, including ties as zero. We resampled participants 16,000 times for percentile intervals. Standardized mean differences would impose equal spacing on ordinal responses.
+
+We applied Holm adjustment separately to 18 configuration and three period comparisons for votes, and to 12 comparisons for PMV and SET. For continuous session outcomes we retained the original family sizes of 30 configuration, 20 period and 30 interaction tests by assigning p = 1 to excluded tests. At 30 minutes we adjusted 60 changes from the first bin and 90 differences in change separately. The corresponding 15-minute families contained 132 and 198 tests. Pooled, morning, afternoon and period-interaction results had separate adjustments. These do not cover the choice of interval length.
+
+# Configuration contrasts
+
+Table S6. Adjusted differences or ratios, paired g and pointwise 95% CIs.
+
+| Outcome | Pair | Model [95% CI] | n | Paired g [95% CI] | Holm p |
+| --- | --- | --- | --- | --- | --- |
+| Wrist (°C) | T2 − T1 | −0.56 [−1.27, 0.15] | 11 | −0.39 [−1.03, 0.21] | 1.000 |
+| Wrist (°C) | T3 − T1 | 0.31 [−0.60, 1.22] | 11 | 0.09 [−0.50, 0.68] | 1.000 |
+| Wrist (°C) | T4 − T1 | 0.39 [−0.37, 1.15] | 11 | 0.22 [−0.36, 0.84] | 1.000 |
+| Wrist (°C) | T3 − T2 | 0.86 [−0.11, 1.84] | 11 | 0.66 [0.04, 1.37] | 1.000 |
+| Wrist (°C) | T4 − T2 | 0.95 [0.15, 1.75] | 11 | 0.81 [0.16, 1.57] | 0.720 |
+| Wrist (°C) | T4 − T3 | 0.08 [−0.66, 0.82] | 11 | 0.46 [−0.14, 1.11] | 1.000 |
+| Tonic EDA | T2 − T1 | 0.59 [0.27, 1.30] | 11 | −0.53 [−1.21, 0.08] | 1.000 |
+| Tonic EDA | T3 − T1 | 1.44 [0.52, 3.98] | 11 | 0.31 [−0.28, 0.93] | 1.000 |
+| Tonic EDA | T4 − T1 | 1.92 [0.82, 4.49] | 11 | 0.72 [0.08, 1.44] | 1.000 |
+| Tonic EDA | T3 − T2 | 2.45 [0.83, 7.25] | 11 | 0.66 [0.03, 1.37] | 1.000 |
+| Tonic EDA | T4 − T2 | 3.26 [1.33, 7.98] | 11 | 0.97 [0.29, 1.78] | 0.438 |
+| Tonic EDA | T4 − T3 | 1.33 [0.58, 3.05] | 11 | 0.21 [−0.38, 0.82] | 1.000 |
+| HR (bpm) | T2 − T1 | 0.88 [−1.54, 3.30] | 11 | 0.08 [−0.51, 0.68] | 1.000 |
+| HR (bpm) | T3 − T1 | 0.55 [−2.54, 3.64] | 11 | 0.10 [−0.49, 0.70] | 1.000 |
+| HR (bpm) | T4 − T1 | 0.88 [−1.70, 3.46] | 11 | 0.18 [−0.40, 0.79] | 1.000 |
+| HR (bpm) | T3 − T2 | −0.33 [−3.64, 2.98] | 11 | −0.01 [−0.61, 0.58] | 1.000 |
+| HR (bpm) | T4 − T2 | 0.00 [−2.72, 2.72] | 11 | 0.07 [−0.52, 0.66] | 1.000 |
+| HR (bpm) | T4 − T3 | 0.33 [−2.19, 2.85] | 11 | 0.10 [−0.48, 0.70] | 1.000 |
+| RMSSD | T2 − T1 | 0.82 [0.57, 1.18] | 5 | −0.34 [−1.33, 0.52] | 1.000 |
+| RMSSD | T3 − T1 | 0.86 [0.63, 1.18] | 10 | −0.45 [−1.14, 0.18] | 1.000 |
+| RMSSD | T4 − T1 | 0.79 [0.61, 1.01] | 9 | −0.67 [−1.47, 0.02] | 1.000 |
+| RMSSD | T3 − T2 | 1.05 [0.69, 1.61] | 6 | 0.13 [−0.66, 0.95] | 1.000 |
+| RMSSD | T4 − T2 | 0.96 [0.68, 1.36] | 6 | −0.04 [−0.85, 0.76] | 1.000 |
+| RMSSD | T4 − T3 | 0.91 [0.70, 1.17] | 10 | −0.41 [−1.09, 0.21] | 1.000 |
+
+EDA and pulse RMSSD use ratios. Paired n counts participants with a matched period. Adjusted models can also use sessions without a matched counterpart. RMSSD is exploratory.
+
+# Period effects and sensitivity
+
+Table S9. Afternoon relative to morning. Paired n requires both sessions.
+
+| Outcome | Configuration | Model [95% CI] | n | Paired g [95% CI] | Holm p |
+| --- | --- | --- | --- | --- | --- |
+| Wrist (°C) | T1 | 0.55 [0.21, 0.90] | 11 | 0.99 [0.31, 1.81] | 0.089 |
+| Wrist (°C) | T2 | 0.54 [0.20, 0.89] | 11 | 1.20 [0.47, 2.11] | 0.089 |
+| Wrist (°C) | T3 | 0.39 [0.04, 0.74] | 11 | 0.50 [−0.10, 1.17] | 0.368 |
+| Wrist (°C) | T4 | 0.38 [0.03, 0.72] | 11 | 1.05 [0.36, 1.89] | 0.398 |
+| Tonic EDA | T1 | 1.58 [0.99, 2.52] | 11 | 0.81 [0.16, 1.56] | 0.487 |
+| Tonic EDA | T2 | 1.30 [0.81, 2.07] | 11 | 0.40 [−0.20, 1.04] | 1.000 |
+| Tonic EDA | T3 | 1.45 [0.91, 2.32] | 11 | 0.36 [−0.23, 0.99] | 0.858 |
+| Tonic EDA | T4 | 2.00 [1.25, 3.19] | 11 | 1.03 [0.34, 1.86] | 0.113 |
+| HR (bpm) | T1 | 4.44 [1.65, 7.22] | 11 | 1.08 [0.37, 1.93] | 0.089 |
+| HR (bpm) | T2 | 3.35 [0.56, 6.13] | 11 | 0.82 [0.17, 1.58] | 0.301 |
+| HR (bpm) | T3 | 2.90 [0.12, 5.69] | 11 | 0.63 [0.01, 1.33] | 0.425 |
+| HR (bpm) | T4 | 4.82 [2.04, 7.60] | 11 | 0.95 [0.27, 1.75] | 0.057 |
+| RMSSD | T1 | 1.04 [0.84, 1.30] | 4 | 0.53 [−0.43, 1.82] | 1.000 |
+| RMSSD | T2 | 0.57 [0.42, 0.76] | 2 | — | 0.031 |
+| RMSSD | T3 | 0.86 [0.72, 1.04] | 6 | −1.14 [−2.46, −0.18] | 0.858 |
+| RMSSD | T4 | 0.69 [0.58, 0.82] | 7 | −1.70 [−3.24, −0.63] | 0.016 |
+
+The fitted afternoon-to-morning RMSSD ratios in T2 and T4 met the Holm criterion, but only two and seven participants, respectively, had paired observations. The model also uses unpaired sessions. Section S14 examines sensitivity to interval source.
+
+Table S10. Sensitivity to visit order, residual variance, heart-rate source and minimum RMSSD coverage.
+
+| Outcome | Analysis | Sessions | Pair | Estimate [95% CI] |
+| --- | --- | --- | --- | --- |
+| Wrist | exclude first | 66 | T4 − T2 | 0.96 [0.07, 1.85] |
+| Wrist | heterogeneous | 88 | T4 − T2 | 0.95 [0.18, 1.72] |
+| EDA | exclude first | 66 | T4 − T2 | 3.12 [1.28, 7.65] |
+| EDA | heterogeneous | 88 | T4 − T2 | 3.27 [1.38, 7.74] |
+| HR | pulse | 65 | T4 − T2 | −0.65 [−6.60, 5.30] |
+| HR | device | 88 | T4 − T2 | 0.00 [−2.72, 2.72] |
+| RMSSD | Minimum starts 1 | 57 | T4 − T1 | 0.79 [0.61, 1.01] |
+| RMSSD | Minimum starts 1 | 57 | T4 − T2 | 0.96 [0.68, 1.36] |
+| RMSSD | Minimum starts 3 | 34 | T4 − T1 | 0.96 [0.71, 1.29] |
+| RMSSD | Minimum starts 3 | 34 | T4 − T2 | 1.06 [0.76, 1.48] |
+| RMSSD | Minimum starts 5 | 26 | T4 − T1 | 0.99 [0.51, 1.95] |
+| RMSSD | Minimum starts 5 | 26 | T4 − T2 | 1.00 [0.52, 1.91] |
+
+The cutoff analysis changes session membership and precision. It cannot determine the optimal threshold. Heterogeneous fits allow scenario-specific residual variances. Excluding first visits removes seven T3 and four T4 visits.
+
+# Trajectories
+
+![Figure S1. Changes from minutes 0–29 with pointwise 95% CIs. Each comparison on the right uses minutes 150–179 minus minutes 0–29. Holm adjustment covers all 60 comparisons with the first interval in this period. Bold values indicate |paired g| ≥ 0.50 or Holm p ≤ 0.05 in their respective columns.](../../results/Figures/Changes-Morning.png)
+
+![Figure S2. Changes from minutes 0–29 with pointwise 95% CIs. Each comparison on the right uses minutes 150–179 minus minutes 0–29. Holm adjustment covers all 60 comparisons with the first interval in this period. Bold values indicate |paired g| ≥ 0.50 or Holm p ≤ 0.05 in their respective columns.](../../results/Figures/Changes-Afternoon.png)
+
+![Figure S3. Mean wrist temperature change from minutes 0–29, with one standard error. Each horizontal label gives elapsed minutes. Both intervals required ten usable timestamps. The contributing samples ranged from three to five women and five to six men.](../../results/Figures/Split-0.png)
+
+![Figure S4. Absolute tonic conductance in µS over six half-hour intervals. Points show arithmetic means of individual interval medians with one standard error. Each interval required ten usable timestamps. Four or five women and five or six men contributed per point.](../../results/Figures/Split-1.png)
+
+![Figure S5. Mean device heart rate change from minutes 0–29 with one standard error. Both intervals required ten usable timestamps. Three to five women and five to six men contributed per point.](../../results/Figures/Split-2.png)
+
+![Figure S6. All 83 endpoint questionnaires. Thermal acceptability ranges from 1 (clearly unacceptable) to 4 (clearly acceptable). The original 10-point sleepiness item increases from alert to sleepy. Higher sweating scores indicate greater reported sweating. Boxes span the quartiles, pink marks give medians and whiskers show the observed range.](../../results/Figures/Additional.png)
+
+![Figure S7. Observed session levels for five women and six men, shown separately by period. Points show averages of session medians with one standard error. Tonic EDA uses geometric means with limits back-transformed from the log scale. Figure 7 averages over periods and adjusts for visit order.](../../results/Figures/Periods.png)
+
+# Participant validation
+
+Table S12. Leave-one-participant-out prediction. Each outcome supported 11 folds. Lower scores are better.
+
+| Outcome | Sessions | Metric | Model | Reference | Improved |
+| --- | --- | --- | --- | --- | --- |
+| Wrist (°C) | 88 | RMSE | 0.897 | 0.904 | 6/11 |
+| Tonic EDA | 88 | log RMSE | 1.308 | 1.307 | 5/11 |
+| HR (bpm) | 88 | RMSE | 5.967 | 6.108 | 6/11 |
+| RMSSD | 57 | log RMSE | 0.356 | 0.372 | 7/11 |
+| Sensation | 83 | RPS | 0.605 | 0.648 | 7/11 |
+| Discomfort | 83 | RPS | 0.514 | 0.492 | 7/11 |
+| Preference | 83 | RPS | 0.472 | 0.514 | 7/11 |
+
+We withheld all visits of one person and refitted the model to the others. Continuous predictions used fixed effects and zero random intercepts. Ordinal predictions integrated over the random effects. Training references used the outcome mean or empirical cumulative vote probabilities. Scores were averaged equally over participants. RMSE denotes root mean squared error, log RMSE uses transformed values, and RPS is the ranked probability score.
+
+Preference scores improved in seven folds. The change in wrist RMSE was small, and EDA prediction error increased slightly. For discomfort, seven participants had lower errors yet the average error rose. The number of improved folds does not capture the size of the errors. Section S20 examines residuals in the fitted sample.
+
+# Timing
+
+Table S13. First half-hour meeting each descriptive threshold, pooled over periods. Each cell gives elapsed minutes. A dash indicates no crossing. The comparisons use the first half-hour as reference.
+
+| Outcome | Scenario | Holm p ≤ 0.05 | &#124;g&#124; ≥ 0.50 | &#124;g&#124; ≥ 0.80 |
+| --- | --- | --- | --- | --- |
+| EDA | T1 | — | 30–59 | — |
+| EDA | T2 | — | — | — |
+| EDA | T3 | — | — | — |
+| EDA | T4 | — | 30–59 | 150–179 |
+| HR | T1 | 120–149 | 60–89 | 60–89 |
+| HR | T2 | — | 60–89 | 120–149 |
+| HR | T3 | 150–179 | 30–59 | 60–89 |
+| HR | T4 | 60–89 | 60–89 | 60–89 |
+| Wrist | T1 | — | 30–59 | — |
+| Wrist | T2 | — | — | — |
+| Wrist | T3 | — | 30–59 | 30–59 |
+| Wrist | T4 | — | 30–59 | — |
+
+An isolated threshold crossing cannot identify the onset of a physiological response. For example, in T4 the heart rate difference from minutes 0–29 met the Holm criterion at minutes 60–89 (−2.40 bpm, Holm p = 0.009), but the next interval did not (−1.90 bpm, Holm p = 0.602). Both estimates indicate a decline. The second interval was less precise.
+
+We selected the first crossing using unrounded values. For example, paired g for EDA in T4 was 0.775 at minutes 120–149 and reached 0.905 at minutes 150–179. The cutoffs summarize the observed estimates and carry no claim of practical importance.
+
+The T4–T2 difference in wrist temperature change from minutes 0–29 to 150–179 was +1.44 °C in the morning and −0.29 °C in the afternoon. The afternoon-minus-morning contrast was −1.73 °C (95% CI −3.12 to −0.34, Holm p = 1.000 across 90 comparisons). Using 15-minute intervals with at least five usable timestamps, we compared each follow-up with minutes 0–14. The T4–T2 wrist temperature interaction at minutes 120–134 was −1.82 °C (95% CI −2.53 to −1.10, Holm p = 0.041 across 198 tests). With half-hour intervals the interaction at minutes 120–149 was −1.55 °C (−2.63 to −0.46, Holm p = 0.892 across 90 tests). Both the reference and the follow-up window changed. These overlapping analyses cannot establish a specific time of divergence.
 
 # Achieved PMV
 
-Symmetric ranges around +0.50 retained 81 sessions and 78 votes at ±0.15, 78 and 75 at ±0.10, and 46 and 43 at ±0.05. The T4 versus T2 thermal preference contrast met the adjusted threshold in the full sample and at ±0.15. The narrowest range retained only five people with votes in both configurations.
+We repeated the four physiological and three ordinal models using symmetric ranges around PMV +0.50. We applied inclusive limits to the unrounded median PMV of each session, so either or both sessions from a visit could qualify. We chose the ranges after inspecting exposures. All 88 sessions remained eligible for the main analysis.
+
+Table S14. Sessions retained by configuration and coverage of preference votes. The last column counts participants with at least one vote in both T2 and T4.
+
+| PMV range | T1 | T2 | T3 | T4 | Sessions | Votes | T2 and T4 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| All sessions | 22 | 22 | 22 | 22 | 88 | 83 | 11 |
+| 0.35–0.65 | 18 | 22 | 19 | 22 | 81 | 78 | 11 |
+| 0.40–0.60 | 18 | 22 | 17 | 21 | 78 | 75 | 11 |
+| 0.45–0.55 | 10 | 12 | 13 | 11 | 46 | 43 | 5 |
+
+The widest restriction removed sessions only from T1 and T3. Under the narrowest restriction, the four configuration medians ranged from +0.489 to +0.509. Ten participants contributed votes, but only two contributed votes in all four configurations.
+
+Table S15. Requests for cooling and modeled odds of a warmer preference category in T4 versus T2. Counts describe responses. The ordinal model uses the full vote scale.
+
+| PMV range | T4 cooler | T2 cooler | Odds ratio (95% CI) | Holm p |
+| --- | --- | --- | --- | --- |
+| All sessions | 18/21 | 6/21 | 0.077 (0.016–0.370) | 0.025 |
+| 0.35–0.65 | 18/21 | 6/21 | 0.085 (0.018–0.401) | 0.033 |
+| 0.40–0.60 | 17/20 | 6/21 | 0.099 (0.021–0.464) | 0.060 |
+| 0.45–0.55 | 8/10 | 3/11 | 0.180 (0.013–2.539) | 1.000 |
+
+Cooling requests were more frequent in T4 across all ranges. In the narrowest range, the confidence interval included effects in either direction. The estimated visit variance was near zero in all three ordinal models for this subset.
+
+Table S16. T4 versus T2 for the two local skin outcomes. Estimates are wrist temperature differences and tonic conductance ratios with pointwise 95% CIs.
+
+| PMV range | Wrist difference (°C) | Conductance ratio |
+| --- | --- | --- |
+| All sessions | 0.95 (0.15–1.75) | 3.26 (1.33–7.98) |
+| 0.35–0.65 | 0.93 (0.08–1.78) | 3.34 (1.39–8.00) |
+| 0.40–0.60 | 0.96 (0.09–1.83) | 3.36 (1.39–8.13) |
+| 0.45–0.55 | 0.77 (−0.12–1.66) | 1.25 (0.24–6.67) |
+
+The wrist temperature estimate changed little. The conductance ratio fell from 3.26 to 1.25 in the narrowest range, with considerable uncertainty. Restriction changes which participants and sessions contribute, so the change in the estimate cannot be attributed to PMV alone.
+
+All intervals are pointwise. We repeated the Holm adjustments in Section S4 separately within each range, without adjustment across ranges. The subsets overlap. The repository provides all six comparisons for each outcome in signals/revision/pmv_contrasts.csv.
 
 # Pulse-derived RMSSD
 
-Only 511 accepted window starts across 57 sessions contributed to reconstructed RMSSD. The median time spanned by accepted windows was six minutes. Afternoon-to-morning ratios were 0.568 in T2 and 0.690 in T4 (Holm p = 0.031 and 0.016). Only two participants contributed directly paired T2 summaries and seven contributed paired T4 summaries. The direct IBI analysis retained 595 starts in 68 sessions at 85% coverage. Inferences about pulse variability remain exploratory.
+The RMSSD estimates in Tables S6 and S9 use intervals reconstructed from the optical pulse waveform. Empatica interbeat intervals (IBIs) help screen those windows (Section S3). In a separate exploratory analysis we calculated RMSSD directly from the IBIs to examine how interval selection affected coverage and the morning–afternoon comparisons. Both series come from the same wrist sensor.
+
+We retained intervals of 333–1,500 ms contained in each 120 s window. To avoid comparing beats across gaps, we required the elapsed time between consecutive interval endpoints to agree with the second interval to within 2 ms. A window needed at least 100 adjacent pairs, at least 85% coverage, no gap longer than 10 s and an estimated heart rate within 5 bpm of the device mean. We fitted the same log RMSSD model to the median of the accepted windows in each session.
+
+Direct IBIs yielded 595 windows in 68 sessions, compared with 511 windows in 57 sessions for the reconstructed series. Only 367 windows in 47 sessions passed both screens. On these windows, the median paired difference in RMSSD (device minus reconstruction) was +4.38 ms. Under either method the accepted windows covered a median of six minutes per contributing three-hour session, counting overlapping time once.
+
+Table S17. Afternoon-to-morning ratios of pulse RMSSD with pointwise 95% CIs. Counts show sessions and participants with both periods. Ratios below one indicate lower afternoon estimates.
+
+| Configuration | Reconstructed pulses | Empatica IBIs |
+| --- | --- | --- |
+| T1 | 1.04 (0.84–1.30)<br>14 sessions, 4 paired | 0.92 (0.74–1.13)<br>17 sessions, 6 paired |
+| T2 | 0.57 (0.42–0.76)<br>9 sessions, 2 paired | 0.85 (0.67–1.07)<br>14 sessions, 5 paired |
+| T3 | 0.86 (0.72–1.04)<br>17 sessions, 6 paired | 0.86 (0.72–1.03)<br>20 sessions, 9 paired |
+| T4 | 0.69 (0.58–0.82)<br>17 sessions, 7 paired | 0.92 (0.75–1.14)<br>17 sessions, 6 paired |
+
+The largest discrepancy was in T2. Restricting both methods to identical window starts still gave afternoon-to-morning ratios of 0.60 (95% CI 0.44–0.81) for reconstructed pulses and 0.72 (0.52–0.99) for Empatica IBIs. Window selection alone therefore does not explain the difference. Sparse coverage and sensitivity to interval processing limit conclusions about changes in pulse variability over the day.
+
+# Sex and configuration
+
+We used all 88 sessions for each outcome. The primary models for Figure 6 compare periods within participants. For Figure 7 we added sex and configuration × sex to the fixed effects for configuration, period, configuration × period and categorical visit order. Participant and nested visit intercepts accounted for repeated observations. The models assume a common sex difference across periods within each configuration.
+
+We averaged predictions equally over periods and visit orders. Overall contrasts also weighted the four configurations equally. We used approximate pointwise t intervals with nine degrees of freedom (11 participants minus two groups). We adjusted the three overall tests and the 12 configuration-specific tests as separate Holm families.
+
+Table S19. Men versus women. Positive differences and ratios above one indicate higher levels in men. The overall EDA contrast averages on the log scale.
+
+| Outcome | Level | Model [95% CI] | Hedges’ g [95% CI] | p | Holm p |
+| --- | --- | --- | --- | --- | --- |
+| Wrist (°C) | All | 0.21 [−0.49, 0.91] | 0.38 [−0.80, 1.60] | 0.512 | 1.000 |
+| Wrist (°C) | T1 | 0.58 [−0.55, 1.70] | 0.49 [−0.69, 1.74] | 0.276 | 1.000 |
+| Wrist (°C) | T2 | 0.54 [−0.58, 1.66] | 0.51 [−0.67, 1.76] | 0.306 | 1.000 |
+| Wrist (°C) | T3 | −0.14 [−1.25, 0.98] | −0.24 [−1.44, 0.94] | 0.786 | 1.000 |
+| Wrist (°C) | T4 | −0.13 [−1.25, 0.99] | −0.30 [−1.51, 0.88] | 0.797 | 1.000 |
+| EDA ratio | All | 3.39 [1.28, 8.93] | 1.58 [0.27, 3.11] | 0.019 | 0.058 |
+| EDA ratio | T1 | 3.12 [0.76, 12.78] | 0.99 [−0.23, 2.34] | 0.102 | 1.000 |
+| EDA ratio | T2 | 4.13 [1.01, 16.84] | 1.41 [0.13, 2.89] | 0.048 | 0.578 |
+| EDA ratio | T3 | 2.66 [0.66, 10.77] | 0.84 [−0.37, 2.15] | 0.148 | 1.000 |
+| EDA ratio | T4 | 3.84 [0.95, 15.59] | 1.32 [0.06, 2.77] | 0.058 | 0.634 |
+| HR (bpm) | All | 0.92 [−5.95, 7.80] | 0.17 [−1.01, 1.37] | 0.768 | 1.000 |
+| HR (bpm) | T1 | −1.59 [−9.07, 5.88] | −0.28 [−1.49, 0.90] | 0.641 | 1.000 |
+| HR (bpm) | T2 | 2.03 [−5.43, 9.50] | 0.38 [−0.79, 1.61] | 0.553 | 1.000 |
+| HR (bpm) | T3 | 1.66 [−5.80, 9.11] | 0.27 [−0.91, 1.48] | 0.627 | 1.000 |
+| HR (bpm) | T4 | 1.60 [−5.86, 9.06] | 0.31 [−0.87, 1.52] | 0.639 | 1.000 |
+
+For independent-groups Hedges’ g we first averaged each participant’s session medians over periods, using log conductance for EDA. For the overall comparison we averaged over configurations as well. We divided the difference in group means by the pooled within-group SD and applied J(9) from Section S4. Intervals for the standardized population difference use inversion of the noncentral t distribution. These unadjusted estimates use independent groups, unlike the paired effects in Figure 6.
+
+The pointwise interval for overall conductance excludes one. Its adjusted p-value of 0.058 reflects the three overall comparisons. The wide interval limits precision, and the result does not identify a physiological mechanism.
+
+We tested the three configuration × sex coefficients jointly for each outcome, retaining the main sex term. An approximate Wald F test used 3 and 9 degrees of freedom. As a sensitivity check, we centered each participant’s observations and design columns within person and compared reductions in residual sums of squares across all 462 assignments of six and five complete participant profiles. This check assumes exchangeable centered profiles under the null. The study recorded sex observationally.
+
+Table S20. Joint interaction tests. Each method uses a separate Holm adjustment across the three outcomes.
+
+| Outcome | F (3, 9) | Model p | Holm p | Permutation p | Holm p |
+| --- | --- | --- | --- | --- | --- |
+| Wrist (°C) | 0.816 | 0.517 | 1.000 | 0.524 | 1.000 |
+| Log EDA | 0.149 | 0.928 | 1.000 | 0.946 | 1.000 |
+| HR (bpm) | 1.274 | 0.341 | 1.000 | 0.292 | 0.877 |
+
+Table S21. Differences between configuration effects in men and women. EDA entries are ratios of ratios. Holm adjustment covers all 18 pairwise interactions.
+
+| Outcome | Pair | Model [95% CI] | Hedges’ g [95% CI] | p | Holm p |
+| --- | --- | --- | --- | --- | --- |
+| Wrist (°C) | T2 vs T1 | −0.04 [−1.49, 1.40] | −0.08 [−1.27, 1.10] | 0.950 | 1.000 |
+| Wrist (°C) | T3 vs T1 | −0.72 [−2.14, 0.71] | −0.51 [−1.76, 0.67] | 0.285 | 1.000 |
+| Wrist (°C) | T4 vs T1 | −0.71 [−2.14, 0.73] | −0.52 [−1.77, 0.66] | 0.293 | 1.000 |
+| Wrist (°C) | T3 vs T2 | −0.67 [−2.10, 0.75] | −0.78 [−2.08, 0.41] | 0.311 | 1.000 |
+| Wrist (°C) | T4 vs T2 | −0.67 [−2.08, 0.75] | −0.69 [−1.97, 0.50] | 0.314 | 1.000 |
+| Wrist (°C) | T4 vs T3 | 0.01 [−1.41, 1.43] | 0.06 [−1.12, 1.25] | 0.992 | 1.000 |
+| EDA ratio | T2 vs T1 | 1.33 [0.25, 7.11] | 0.30 [−0.88, 1.52] | 0.712 | 1.000 |
+| EDA ratio | T3 vs T1 | 0.85 [0.16, 4.47] | −0.12 [−1.32, 1.06] | 0.834 | 1.000 |
+| EDA ratio | T4 vs T1 | 1.23 [0.23, 6.53] | 0.26 [−0.92, 1.47] | 0.782 | 1.000 |
+| EDA ratio | T3 vs T2 | 0.64 [0.12, 3.36] | −0.33 [−1.55, 0.85] | 0.561 | 1.000 |
+| EDA ratio | T4 vs T2 | 0.93 [0.18, 4.82] | −0.05 [−1.24, 1.13] | 0.923 | 1.000 |
+| EDA ratio | T4 vs T3 | 1.44 [0.28, 7.52] | 0.28 [−0.90, 1.49] | 0.626 | 1.000 |
+| HR (bpm) | T2 vs T1 | 3.63 [−1.17, 8.42] | 0.77 [−0.42, 2.07] | 0.121 | 1.000 |
+| HR (bpm) | T3 vs T1 | 3.25 [−1.47, 7.97] | 0.87 [−0.33, 2.19] | 0.154 | 1.000 |
+| HR (bpm) | T4 vs T1 | 3.19 [−1.56, 7.95] | 1.08 [−0.15, 2.46] | 0.163 | 1.000 |
+| HR (bpm) | T3 vs T2 | −0.37 [−5.09, 4.34] | −0.25 [−1.46, 0.93] | 0.862 | 1.000 |
+| HR (bpm) | T4 vs T2 | −0.43 [−5.13, 4.26] | −0.11 [−1.30, 1.07] | 0.840 | 1.000 |
+| HR (bpm) | T4 vs T3 | −0.06 [−4.77, 4.65] | 0.07 [−1.11, 1.26] | 0.978 | 1.000 |
+
+For each pair we subtracted the change in women from the change in men, taking the first configuration relative to the second. For example, the T3 versus T1 wrist difference was 0.72 °C smaller in men. For EDA we exponentiated the difference in log contrasts. Hedges’ g compares each person’s configuration difference between the two groups. Wide intervals preclude a conclusion of equal responses.
+
+# Sex and period
+
+We compared the afternoon and morning session medians within each visit. This differs from the first-to-last half-hour change within a session (Section S12). We extended the models in Section S16 with sex × period and configuration × sex × period. A four-degree-of-freedom likelihood-ratio test compared the two models fitted by maximum likelihood. It tests whether the morning-to-afternoon change differs between men and women in any of the four configurations.
+
+We estimated contrasts by restricted maximum likelihood, weighting configurations equally. Pointwise 95% CIs use a t reference with nine degrees of freedom. We adjusted across three outcomes separately for the joint tests and the average interactions. A sensitivity check permuted the four paired period differences together for each participant across all 462 assignments of five and six people, assuming exchangeable response profiles. The statistic was the sum of the four squared group differences.
+
+Table S22. Joint tests across T1–T4. The last column shows unadjusted permutation p-values.
+
+| Outcome | LR (4 df) | p | Holm p | Permutation p |
+| --- | --- | --- | --- | --- |
+| Wrist temperature | 2.62 | 0.623 | 1.000 | 0.656 |
+| Log tonic EDA | 2.11 | 0.716 | 1.000 | 0.779 |
+| Heart rate | 1.85 | 0.764 | 1.000 | 0.773 |
+
+Table S23. Afternoon relative to morning. Interaction estimates compare men with women. Wrist temperature and heart rate use differences. EDA uses ratios.
+
+| Outcome | Women | Men | Interaction [95% CI] | Holm p |
+| --- | --- | --- | --- | --- |
+| Wrist (°C) | 0.52 | 0.42 | −0.11 [−0.47, 0.26] | 0.961 |
+| Tonic EDA | 1.42 | 1.69 | 1.19 [0.73, 1.94] | 0.961 |
+| Heart rate (bpm) | 3.13 | 4.49 | 1.36 [−1.57, 4.29] | 0.961 |
+
+Table S24. Afternoon-to-morning conductance ratios by configuration. Holm adjustment covers 12 configuration-specific interactions across three outcomes.
+
+| Configuration | Women | Men | Ratio of ratios [95% CI] | Holm p |
+| --- | --- | --- | --- | --- |
+| T1 | 1.47 | 1.68 | 1.14 [0.43, 3.06] | 1.000 |
+| T2 | 1.18 | 1.41 | 1.19 [0.45, 3.19] | 1.000 |
+| T3 | 1.10 | 1.83 | 1.67 [0.63, 4.46] | 1.000 |
+| T4 | 2.16 | 1.88 | 0.87 [0.33, 2.32] | 1.000 |
+
+The largest proportional difference was in T3, with considerable uncertainty. A separate three-degree-of-freedom test compared the full model with a common sex × period interaction across configurations (LR = 1.37, p = 0.712 for EDA).
+
+On the original conductance scale, the mean afternoon increase was 1.48 µS in men and 0.34 µS in women. Their difference was 1.15 µS (95% CI −0.25 to 2.54). The joint test on this scale gave LR = 6.44 (4 df, p = 0.168). These exploratory analyses cannot separate clock time from lunch or the order of the two periods.
+
+# Contributions to model fit
+
+We used the same 88 sessions for all comparisons, with wrist temperature and heart rate in their original units and tonic EDA on the natural log scale. Every model included categorical visit order and random intercepts for participant and visit within participant. We refitted both members of each pair by maximum likelihood. Table 5 uses the likelihood-ratio statistic, twice the log-likelihood difference, with a chi-square reference and Holm adjustment over seven terms and three outcomes.
+
+For each main effect we retained the other two main effects. For each two-way interaction we retained all main effects and the other two-way interactions. Adding the three-way term tested whether the sex × period interaction varied by configuration. The separate test in Table S22 jointly assesses the common and configuration-specific components (four degrees of freedom). The tests in Tables S19–S20 target specific contrasts or use a different model and adjustment family.
+
+Marginal R² (R²m) is the sample variance of the fixed predictions divided by that variance plus the estimated participant, visit and residual variances. We computed ΔR²m as the larger model’s R²m minus the reduced model’s R²m, and f = √[ΔR²m / (1 − R²m,larger)]. This version of Cohen’s f uses a change in marginal R². It depends on the fitted variances and has no direction. Paired Hedges’ g in Table S6 describes the magnitude and direction of individual configuration contrasts.
+
+Table S25. Likelihood-ratio statistics and unadjusted p-values for Table 5. Degrees of freedom (df) count the additional fixed-effect coefficients.
+
+| Term | df | Wrist LR (p) | Log EDA LR (p) | HR LR (p) |
+| --- | --- | --- | --- | --- |
+| Configuration | 3 | 7.85 (0.049) | 9.23 (0.026) | 1.08 (0.783) |
+| Period | 1 | 27.61 (<0.001) | 15.62 (<0.001) | 30.78 (<0.001) |
+| Sex | 1 | 0.56 (0.456) | 7.06 (0.008) | 0.11 (0.737) |
+| Configuration × period | 3 | 1.24 (0.743) | 2.48 (0.479) | 1.73 (0.630) |
+| Configuration × sex | 3 | 3.20 (0.361) | 0.61 (0.894) | 4.88 (0.181) |
+| Sex × period | 1 | 0.51 (0.475) | 0.73 (0.392) | 1.32 (0.251) |
+| Configuration × sex × period | 3 | 2.11 (0.549) | 1.37 (0.712) | 0.53 (0.912) |
+
+Within each participant we averaged the four afternoon-minus-morning differences. We used paired t intervals with 10 degrees of freedom and enumerated all 2,048 sign patterns under the assumption of symmetric independent participant differences. We adjusted across three outcomes. This check averages across configurations, whereas Figure 6 compares periods separately within each configuration.
+
+Table S26. Afternoon relative to morning. Conductance is a geometric mean ratio. Other estimates are differences. Intervals are pointwise.
+
+| Outcome | Estimate [95% CI] | Sign-flip p | Holm p |
+| --- | --- | --- | --- |
+| Wrist temperature (°C) | 0.47 [0.24, 0.69] | 0.002 | 0.004 |
+| Tonic EDA | 1.56 [1.31, 1.86] | <0.001 | 0.003 |
+| Heart rate (bpm) | 3.88 [1.69, 6.06] | 0.003 | 0.004 |
+
+The repository provides the fitted variance components, full and reduced R² values and log likelihoods. These comparisons are exploratory, particularly for between-person terms.
 
 # Serial dependence
 
-For the joint sex-by-period and configuration-by-sex-by-period test of tonic EDA, treating residuals as independent gave a nominal p below 0.001. Allowing AR(1) dependence on the same 14,087 minute starts gave p = 0.765. The extended raw-scale AR(1) model used 14,283 starts and gave p = 0.562. These tests are exploratory.
+We checked whether the evidence for a sex difference in morning-to-afternoon change depended on treating successive readings as independent. The matched fits used 14,087 valid EDA windows starting in minutes 2–178, to match the time window of the original analysis. The models included configuration, sex and period, all interactions, and participant-specific intercepts and period slopes with unrestricted covariance.
 
-![Morning changes relative to the first half-hour.](../../results/Figures/Changes-Morning.svg)
+In the continuous-time AR(1) fits, the residual correlation between two readings in the same session was ρ raised to the elapsed time in minutes. This uses actual timestamp gaps and resets at each session. The extended fits used all 14,283 valid starts in minutes 0–179 and added visit order and random intercepts for visit and session. We compared models with and without the four sex × period terms defined in Section S17. The sensitivity tests use nominal p-values.
 
-![Afternoon changes relative to the first half-hour.](../../results/Figures/Changes-Afternoon.svg)
+Table S27. Joint likelihood-ratio tests (4 df) and descriptive fit changes. The first three rows use the same observations. A dash indicates independent residuals. The log models use natural logs.
 
-![Acceptability, sleepiness and sweating responses.](../../results/Figures/Additional.svg)
+| Model | 1-min ρ | LR | p | ΔR²m | f |
+| --- | --- | --- | --- | --- | --- |
+| Raw, independent | — | 43.49 | <0.001 | 0.0602 | 0.285 |
+| Raw, AR(1) | 0.995 | 0.71 | 0.951 | 0.0338 | 0.212 |
+| Log, AR(1) | 0.996 | 1.96 | 0.743 | 0.0085 | 0.114 |
+| Raw, extended AR(1) | 0.992 | 1.03 | 0.905 | 0.0470 | 0.255 |
+| Log, extended AR(1) | 0.996 | 1.94 | 0.748 | 0.0087 | 0.114 |
+
+We used the definition in Section S18, averaging random-effect variances over the observed design to accommodate the period slope. Raw denotes the original µS scale. All rows use five-minute means.
+
+For the matched readings on the original scale, the joint test gave p < 0.001 with independent errors and p = 0.951 with AR(1) errors. Adjacent residual correlation fell from 0.991 to 0.537 after whitening. Overlapping means still shared observations, so the AR(1) model left substantial serial dependence. Repeating the test with the same unsmoothed minutes gave ρ = 0.972, residual correlation −0.042 and LR = 1.84 (4 df, p = 0.765).
+
+Averaged equally over configurations, the estimated afternoon increase in men exceeded that in women by 0.72 µS (approximate 95% CI −1.44 to 2.88) in the matched AR(1) model. For log EDA, the ratio of afternoon-to-morning ratios was 0.91 (0.42 to 1.98). Intervals use fitted covariance estimates and nine degrees of freedom.
+
+As a check we repeated the participant permutation procedure in Section S17 using session means weighted by the fitted AR(1) precision matrix, holding ρ fixed. The matched raw-scale result was p = 0.582. Consecutive readings provide information about each exposure, but only 11 participants contributed independent profiles.
+
+# Residual diagnostics
+
+We refitted the four Gaussian session models and checked their variance components against Table S5. For each session we subtracted the fitted fixed effects and the predicted participant and visit intercepts. For display we divided each conditional residual by the sample SD of all conditional residuals for that outcome. EDA and RMSSD residuals use the natural log scale.
+
+![Figure S8. A, each point represents one participant’s average over available periods in a configuration. EDA and RMSSD use geometric means. EDA has a log axis. B, each point represents one session. Horizontal offsets reduce overlap. C, ordered residuals against standard normal quantiles. The pink line indicates equality.](../../results/Figures/Figure-S8.png)
+
+Residual SDs ranged from 0.17 to 0.36 °C for wrist temperature and from 0.27 to 0.49 for log EDA. Allowing separate residual variances left the T4–T2 wrist contrast at 0.95 °C and changed the conductance ratio from 3.26 to 3.27 (Table S10).
+
+These plots are descriptive. Conditional residuals share fitted effects and can be correlated. Eleven participants provide little information about the shape of the participant-effect distribution. The checks do not establish normality, equal variance or proportional odds for the separate vote models.
+
+# S21   Early exposure and later physiological levels
+
+We examined whether differences later in the session persisted after accounting for early levels. Both early windows occurred during exposure. Adjustment may remove part of a response to the configuration. These exploratory models address a different question from the full-session comparisons.
+
+We required three valid minutes in minutes 2–9 and used the same sessions for both early medians (2–9 or 2–19). The outcome was the median for minutes 20–178. Smoothing stopped at the end of each early interval and restarted at minute 20 for the outcome. All 11 participants contributed data, with 84 sessions for wrist temperature and HR and 83 for EDA.
+
+We fitted restricted maximum likelihood models with configuration, sex, period, all interactions, categorical visit order and a common slope for the early level. Random intercepts represented participant and visit within participant. We used natural logs for both EDA measures and averaged contrasts equally over configurations and the other factor. Approximate t intervals used 10 df for period and 9 for sex and the interaction.
+
+Table S28. Later levels before and after adjustment for the early median. Pointwise 95% CIs and Holm p across three signals per contrast and specification.
+
+| Contrast | Signal | No early term | Early 2–9 | Early 2–19 | Holm p¹ |
+| --- | --- | --- | --- | --- | --- |
+| Period | Wrist (°C) | 0.52<br>[0.33, 0.70] | 0.33<br>[0.13, 0.53] | 0.31<br>[0.10, 0.52] | 0.008<br>0.023 |
+| Period | EDA ratio | 1.52<br>[1.19, 1.94] | 1.20<br>[0.92, 1.57] | 1.14<br>[0.89, 1.46] | 0.164<br>0.357 |
+| Period | HR (bpm) | 3.66<br>[2.15, 5.18] | 2.99<br>[1.72, 4.25] | 0.97<br>[−0.53, 2.47] | 0.001<br>0.357 |
+| Sex | Wrist (°C) | 0.20<br>[−0.46, 0.86] | −0.14<br>[−0.71, 0.43] | −0.17<br>[−0.70, 0.36] | 1.000<br>0.961 |
+| Sex | EDA ratio | 3.46<br>[1.21, 9.88] | 1.74<br>[0.89, 3.40] | 1.47<br>[0.82, 2.62] | 0.283<br>0.505 |
+| Sex | HR (bpm) | 0.76<br>[−6.20, 7.72] | −0.33<br>[−5.53, 4.87] | −0.39<br>[−3.80, 3.03] | 1.000<br>0.961 |
+| Sex × period | Wrist (°C) | −0.15<br>[−0.53, 0.23] | 0.08<br>[−0.30, 0.46] | 0.11<br>[−0.29, 0.51] | 0.963<br>1.000 |
+| Sex × period | EDA ratio | 1.13<br>[0.69, 1.86] | 1.18<br>[0.70, 1.99] | 1.14<br>[0.71, 1.85] | 0.963<br>1.000 |
+| Sex × period | HR (bpm) | 1.67<br>[−1.41, 4.75] | 3.07<br>[0.49, 5.66] | 1.67<br>[−0.94, 4.27] | 0.074<br>0.546 |
+
+¹ Upper and lower p-values refer to minutes 2–9 and 2–19, respectively. Period compares afternoon with morning and sex compares men with women. The interaction compares the period contrast in men with that in women. EDA uses ratios and a ratio of ratios.
+
+The afternoon wrist difference persisted with both early windows. The estimated sex difference in conductance decreased after adjustment. The HR interaction depended on the window. In simpler maximum likelihood models without configuration interactions, adding sex × period gave Holm p = 0.028 and 0.349, respectively.
+
+For prediction we also started follow-up immediately after each early window. For minutes 10–178, adding sex and its period interaction to a model with configuration, visit order, early HR and period raised leave-one-participant-out RMSE from 5.01 to 5.26 bpm. We gave each participant equal weight. The repository includes all five candidate models, direct change scores and alternative smoothing checks.
+
+[Detailed results and model definitions](../../results/baseline/README.md)

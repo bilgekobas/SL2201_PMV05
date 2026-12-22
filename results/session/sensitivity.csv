@@ -1,91 +1,91 @@
 key,variant,sessions,comparison,pair,estimate,low,high
-skin-temp-wrist-smooth,exclude first,66,Scenario,T2 − T1,-0.5594017922,-1.320268412,0.2014648277
-skin-temp-wrist-smooth,exclude first,66,Scenario,T3 − T1,0.2721271166,-0.9560521705,1.500306404
-skin-temp-wrist-smooth,exclude first,66,Scenario,T4 − T1,0.4062333936,-0.4506635202,1.263130307
-skin-temp-wrist-smooth,exclude first,66,Scenario,T3 − T2,0.8315289088,-0.4806358505,2.143693668
-skin-temp-wrist-smooth,exclude first,66,Scenario,T4 − T2,0.9656351858,0.08033133462,1.850939037
-skin-temp-wrist-smooth,exclude first,66,Scenario,T4 − T3,0.134106277,-1.164570797,1.432783351
-skin-temp-wrist-smooth,exclude first,66,Time within scenario,T1,0.5320358482,0.1982193399,0.8658523564
-skin-temp-wrist-smooth,exclude first,66,Time within scenario,T2,0.5392904927,0.2054739845,0.873107001
-skin-temp-wrist-smooth,exclude first,66,Time within scenario,T3,0.3218252012,-0.2317468521,0.8753972546
-skin-temp-wrist-smooth,exclude first,66,Time within scenario,T4,0.4264846664,0.008023527575,0.8449458053
-skin-temp-wrist-smooth,heterogeneous,88,Scenario,T2 − T1,-0.5627640497,-1.261177712,0.1356496123
-skin-temp-wrist-smooth,heterogeneous,88,Scenario,T3 − T1,0.3250389484,-0.5834852306,1.233563127
-skin-temp-wrist-smooth,heterogeneous,88,Scenario,T4 − T1,0.3936190795,-0.3462907389,1.133528898
-skin-temp-wrist-smooth,heterogeneous,88,Scenario,T3 − T2,0.8878029981,-0.07025080762,1.845856804
-skin-temp-wrist-smooth,heterogeneous,88,Scenario,T4 − T2,0.9563831292,0.1880404114,1.724725847
-skin-temp-wrist-smooth,heterogeneous,88,Scenario,T4 − T3,0.0685801311,-0.6644260374,0.8015862996
-skin-temp-wrist-smooth,heterogeneous,88,Time within scenario,T1,0.5320358482,0.1492474911,0.9148242053
-skin-temp-wrist-smooth,heterogeneous,88,Time within scenario,T2,0.5392904927,0.2650007016,0.8135802839
-skin-temp-wrist-smooth,heterogeneous,88,Time within scenario,T3,0.3767991595,-0.07636848204,0.8299668011
-skin-temp-wrist-smooth,heterogeneous,88,Time within scenario,T4,0.37695262,0.1612035463,0.5927016937
-eda_tonic,exclude first,66,Scenario,T2 − T1,0.5875182988,0.2754034198,1.253353178
-eda_tonic,exclude first,66,Scenario,T3 − T1,1.676240446,0.4599455335,6.108945146
-eda_tonic,exclude first,66,Scenario,T4 − T1,1.828993759,0.7685687097,4.352529745
-eda_tonic,exclude first,66,Scenario,T3 − T2,2.853086363,0.7167817831,11.35645742
-eda_tonic,exclude first,66,Scenario,T4 − T2,3.113083904,1.278009785,7.583112042
-eda_tonic,exclude first,66,Scenario,T4 − T3,1.091128521,0.2647269406,4.497318809
-eda_tonic,exclude first,66,Time within scenario,T1,1.568068555,1.037082444,2.370919505
-eda_tonic,exclude first,66,Time within scenario,T2,1.303674619,0.8622187177,1.971155898
-eda_tonic,exclude first,66,Time within scenario,T3,1.844109885,0.9290388611,3.660494099
-eda_tonic,exclude first,66,Time within scenario,T4,1.814411562,1.080577094,3.046602906
-eda_tonic,heterogeneous,88,Scenario,T2 − T1,0.5911150929,0.2791524817,1.251706777
-eda_tonic,heterogeneous,88,Scenario,T3 − T1,1.454607904,0.5334293672,3.966568557
-eda_tonic,heterogeneous,88,Scenario,T4 − T1,1.927537124,0.8585695793,4.327429547
-eda_tonic,heterogeneous,88,Scenario,T3 − T2,2.460786269,0.8423543535,7.188743121
-eda_tonic,heterogeneous,88,Scenario,T4 − T2,3.260849109,1.381251288,7.698191494
-eda_tonic,heterogeneous,88,Scenario,T4 − T3,1.32512488,0.5763490054,3.046688604
-eda_tonic,heterogeneous,88,Time within scenario,T1,1.568068555,1.1102678,2.21463596
-eda_tonic,heterogeneous,88,Time within scenario,T2,1.303674619,0.868328505,1.957286328
-eda_tonic,heterogeneous,88,Time within scenario,T3,1.437335049,0.7602309718,2.717505757
-eda_tonic,heterogeneous,88,Time within scenario,T4,1.97905381,1.286736172,3.043867165
-hr-clean,pulse,65,Scenario,T2 − T1,1.65561805,-3.909294157,7.220530256
-hr-clean,pulse,65,Scenario,T3 − T1,-1.089652324,-6.67716881,4.497864163
-hr-clean,pulse,65,Scenario,T4 − T1,1.009648031,-3.547343419,5.566639481
-hr-clean,pulse,65,Scenario,T3 − T2,-2.745270374,-9.94714804,4.456607292
-hr-clean,pulse,65,Scenario,T4 − T2,-0.6459700183,-6.596757054,5.304817017
-hr-clean,pulse,65,Scenario,T4 − T3,2.099300355,-2.551572336,6.750173046
-hr-clean,pulse,65,Time within scenario,T1,4.460698173,-0.394362993,9.315759339
-hr-clean,pulse,65,Time within scenario,T2,3.726042354,-1.457569571,8.909654279
-hr-clean,pulse,65,Time within scenario,T3,1.985597103,-2.432571313,6.40376552
-hr-clean,pulse,65,Time within scenario,T4,6.344666052,1.438770964,11.25056114
-hr-clean,device,88,Scenario,T2 − T1,0.3309671548,-2.154259474,2.816193783
-hr-clean,device,88,Scenario,T3 − T1,0.5660727827,-2.615718715,3.74786428
-hr-clean,device,88,Scenario,T4 − T1,1.09549893,-1.557325472,3.748323333
-hr-clean,device,88,Scenario,T3 − T2,0.2351056279,-3.167658394,3.63786965
-hr-clean,device,88,Scenario,T4 − T2,0.7645317755,-2.035328084,3.564391635
-hr-clean,device,88,Scenario,T4 − T3,0.5294261476,-2.063609615,3.12246191
-hr-clean,device,88,Time within scenario,T1,4.305227273,1.572291194,7.038163352
-hr-clean,device,88,Time within scenario,T2,3.036818182,0.303882103,5.769754261
-hr-clean,device,88,Time within scenario,T3,3.011590909,0.2786548303,5.744526988
-hr-clean,device,88,Time within scenario,T4,4.785227273,2.052291194,7.518163352
-rmssd,1,57,Scenario,T2 − T1,0.8195130226,0.567789391,1.182835757
-rmssd,1,57,Scenario,T3 − T1,0.8638192422,0.6329777246,1.178846671
-rmssd,1,57,Scenario,T4 − T1,0.7853782732,0.6090583695,1.012742067
-rmssd,1,57,Scenario,T3 − T2,1.054064082,0.6899815184,1.610262102
-rmssd,1,57,Scenario,T4 − T2,0.9583475205,0.6751648652,1.360304745
-rmssd,1,57,Scenario,T4 − T3,0.9091928436,0.7048733343,1.172737833
-rmssd,1,57,Time within scenario,T1,1.043672997,0.8350560483,1.304407443
-rmssd,1,57,Time within scenario,T2,0.5680518972,0.4226786137,0.7634239053
-rmssd,1,57,Time within scenario,T3,0.8646136423,0.7182909225,1.040743697
-rmssd,1,57,Time within scenario,T4,0.6897651991,0.5795076627,0.8210004121
-rmssd,3,34,Scenario,T2 − T1,0.8993819001,0.5909497878,1.368792779
-rmssd,3,34,Scenario,T3 − T1,0.9087285127,0.6411421871,1.287994343
-rmssd,3,34,Scenario,T4 − T1,0.9564838479,0.7117446509,1.285378612
-rmssd,3,34,Scenario,T3 − T2,1.010392262,0.6848655392,1.490646653
-rmssd,3,34,Scenario,T4 − T2,1.063490212,0.7642131181,1.479968617
-rmssd,3,34,Scenario,T4 − T3,1.052551818,0.8572696637,1.292318364
-rmssd,3,34,Time within scenario,T1,1.074082465,0.7310063237,1.57817122
-rmssd,3,34,Time within scenario,T2,0.5706155306,0.4028509403,0.8082445668
-rmssd,3,34,Time within scenario,T3,0.8222651156,0.6520887334,1.036852633
-rmssd,3,34,Time within scenario,T4,0.7399918464,0.5695366467,0.9614621569
-rmssd,5,26,Scenario,T2 − T1,0.9952820052,0.5102937698,1.941207846
-rmssd,5,26,Scenario,T3 − T1,0.9940268271,0.4390292355,2.250623086
-rmssd,5,26,Scenario,T4 − T1,0.9949187575,0.506964218,1.952530965
-rmssd,5,26,Scenario,T3 − T2,0.9987388719,0.48258294,2.06695938
-rmssd,5,26,Scenario,T4 − T2,0.9996350304,0.5230124373,1.910605031
-rmssd,5,26,Scenario,T4 − T3,1.00089729,0.7143389026,1.402409111
-rmssd,5,26,Time within scenario,T1,1.22642487,0.8361542221,1.798852319
-rmssd,5,26,Time within scenario,T2,0.686508254,0.4694052217,1.004022881
-rmssd,5,26,Time within scenario,T3,0.8376383056,0.6712115963,1.045330467
-rmssd,5,26,Time within scenario,T4,0.6985659351,0.533333325,0.91498945
+skin-temp-wrist-smooth,exclude first,66,Scenario,T2 − T1,-0.5557206388,-1.3195201,0.2080788224
+skin-temp-wrist-smooth,exclude first,66,Scenario,T3 − T1,0.2566458016,-0.9757345567,1.48902616
+skin-temp-wrist-smooth,exclude first,66,Scenario,T4 − T1,0.4064930518,-0.4536049516,1.266591055
+skin-temp-wrist-smooth,exclude first,66,Scenario,T3 − T2,0.8123664404,-0.5042885988,2.12902148
+skin-temp-wrist-smooth,exclude first,66,Scenario,T4 − T2,0.9622136906,0.07356207302,1.850865308
+skin-temp-wrist-smooth,exclude first,66,Scenario,T4 − T3,0.1498472502,-1.152883776,1.452578276
+skin-temp-wrist-smooth,exclude first,66,Time within scenario,T1,0.5522345865,0.2192704304,0.8851987425
+skin-temp-wrist-smooth,exclude first,66,Time within scenario,T2,0.5434071526,0.2104429965,0.8763713087
+skin-temp-wrist-smooth,exclude first,66,Time within scenario,T3,0.3270548822,-0.2251037049,0.8792134694
+skin-temp-wrist-smooth,exclude first,66,Time within scenario,T4,0.417792267,0.0003996081723,0.8351849259
+skin-temp-wrist-smooth,heterogeneous,88,Scenario,T2 − T1,-0.5591062133,-1.260405178,0.1421927511
+skin-temp-wrist-smooth,heterogeneous,88,Scenario,T3 − T1,0.312505446,-0.601013333,1.226024225
+skin-temp-wrist-smooth,heterogeneous,88,Scenario,T4 − T1,0.391771883,-0.35117327,1.134717036
+skin-temp-wrist-smooth,heterogeneous,88,Scenario,T3 − T2,0.8716116593,-0.09326092749,1.836484246
+skin-temp-wrist-smooth,heterogeneous,88,Scenario,T4 − T2,0.9508780963,0.1773039688,1.724452224
+skin-temp-wrist-smooth,heterogeneous,88,Scenario,T4 − T3,0.07926643699,-0.6594015323,0.8179344063
+skin-temp-wrist-smooth,heterogeneous,88,Time within scenario,T1,0.5522345865,0.1814809174,0.9229882555
+skin-temp-wrist-smooth,heterogeneous,88,Time within scenario,T2,0.5434071526,0.2636618294,0.8231524758
+skin-temp-wrist-smooth,heterogeneous,88,Time within scenario,T3,0.3905205055,-0.07124046228,0.8522814734
+skin-temp-wrist-smooth,heterogeneous,88,Time within scenario,T4,0.3755788069,0.1573314503,0.5938261634
+eda_tonic,exclude first,66,Scenario,T2 − T1,0.5840361287,0.2725992894,1.25128059
+eda_tonic,exclude first,66,Scenario,T3 − T1,1.662794111,0.4531236581,6.101831598
+eda_tonic,exclude first,66,Scenario,T4 − T1,1.824888265,0.76315439,4.363752895
+eda_tonic,exclude first,66,Scenario,T3 − T2,2.847074057,0.7100261618,11.41624228
+eda_tonic,exclude first,66,Scenario,T4 − T2,3.12461537,1.276364589,7.649241679
+eda_tonic,exclude first,66,Scenario,T4 − T3,1.097482997,0.2643392253,4.556527425
+eda_tonic,exclude first,66,Time within scenario,T1,1.581185659,1.042244471,2.398811562
+eda_tonic,exclude first,66,Time within scenario,T2,1.29834428,0.8558085131,1.969713838
+eda_tonic,exclude first,66,Time within scenario,T3,1.864354859,0.9340110943,3.721389457
+eda_tonic,exclude first,66,Time within scenario,T4,1.811834346,1.074499826,3.055136556
+eda_tonic,heterogeneous,88,Scenario,T2 − T1,0.5878635362,0.2764117357,1.250249149
+eda_tonic,heterogeneous,88,Scenario,T3 − T1,1.442106735,0.524932404,3.961789786
+eda_tonic,heterogeneous,88,Scenario,T4 − T1,1.922278842,0.8537219153,4.328289903
+eda_tonic,heterogeneous,88,Scenario,T3 − T2,2.453131801,0.8337200769,7.218076907
+eda_tonic,heterogeneous,88,Scenario,T4 − T2,3.269940596,1.381126018,7.741879714
+eda_tonic,heterogeneous,88,Scenario,T4 − T3,1.332965719,0.5764946228,3.082071434
+eda_tonic,heterogeneous,88,Time within scenario,T1,1.581185659,1.116915467,2.238439847
+eda_tonic,heterogeneous,88,Time within scenario,T2,1.29834428,0.8637138256,1.95168564
+eda_tonic,heterogeneous,88,Time within scenario,T3,1.450199937,0.7540864757,2.78891072
+eda_tonic,heterogeneous,88,Time within scenario,T4,1.998515286,1.313573592,3.040608742
+hr-clean,pulse,65,Scenario,T2 − T1,1.655618165,-3.909294169,7.2205305
+hr-clean,pulse,65,Scenario,T3 − T1,-1.089652247,-6.677168801,4.497864307
+hr-clean,pulse,65,Scenario,T4 − T1,1.009648193,-3.547343296,5.566639682
+hr-clean,pulse,65,Scenario,T3 − T2,-2.745270412,-9.947148247,4.456607422
+hr-clean,pulse,65,Scenario,T4 − T2,-0.6459699724,-6.596757124,5.304817179
+hr-clean,pulse,65,Scenario,T4 − T3,2.09930044,-2.551572318,6.750173198
+hr-clean,pulse,65,Time within scenario,T1,4.460698033,-0.3943626419,9.315758707
+hr-clean,pulse,65,Time within scenario,T2,3.726042338,-1.457568987,8.909653662
+hr-clean,pulse,65,Time within scenario,T3,1.985597121,-2.432570805,6.403765046
+hr-clean,pulse,65,Time within scenario,T4,6.344666316,1.438771739,11.25056089
+hr-clean,device,88,Scenario,T2 − T1,0.8794854329,-1.536936917,3.295907783
+hr-clean,device,88,Scenario,T3 − T1,0.5494820124,-2.54422059,3.643184615
+hr-clean,device,88,Scenario,T4 − T1,0.8799491908,-1.699430936,3.459329318
+hr-clean,device,88,Scenario,T3 − T2,-0.3300034205,-3.638560854,2.978554013
+hr-clean,device,88,Scenario,T4 − T2,0.0004637578583,-2.721881103,2.722808619
+hr-clean,device,88,Scenario,T4 − T3,0.3304671783,-2.190779576,2.851713933
+hr-clean,device,88,Time within scenario,T1,4.435969697,1.653011576,7.218927818
+hr-clean,device,88,Time within scenario,T2,3.3465,0.5635418787,6.129458121
+hr-clean,device,88,Time within scenario,T3,2.90230303,0.119344909,5.685261152
+hr-clean,device,88,Time within scenario,T4,4.818893939,2.035935818,7.601852061
+rmssd,1,57,Scenario,T2 − T1,0.8195129716,0.5677893831,1.182835626
+rmssd,1,57,Scenario,T3 − T1,0.863819233,0.6329777533,1.178846592
+rmssd,1,57,Scenario,T4 − T1,0.7853782651,0.6090583921,1.012742009
+rmssd,1,57,Scenario,T3 − T2,1.054064137,0.6899816032,1.61026207
+rmssd,1,57,Scenario,T4 − T2,0.9583475702,0.6751649392,1.360304738
+rmssd,1,57,Scenario,T4 − T3,0.9091928439,0.7048733697,1.172737775
+rmssd,1,57,Time within scenario,T1,1.043672942,0.8350559728,1.304407424
+rmssd,1,57,Time within scenario,T2,0.5680519282,0.4226786205,0.7634239764
+rmssd,1,57,Time within scenario,T3,0.864613666,0.7182909179,1.040743761
+rmssd,1,57,Time within scenario,T4,0.6897652141,0.579507656,0.8210004574
+rmssd,3,34,Scenario,T2 − T1,0.8993819034,0.5909498142,1.368792728
+rmssd,3,34,Scenario,T3 − T1,0.9087285206,0.6411422166,1.287994306
+rmssd,3,34,Scenario,T4 − T1,0.9564838617,0.7117446837,1.28537859
+rmssd,3,34,Scenario,T3 − T2,1.010392267,0.684865571,1.490646599
+rmssd,3,34,Scenario,T4 − T2,1.063490224,0.7642131524,1.479968583
+rmssd,3,34,Scenario,T4 − T3,1.052551824,0.8572696887,1.292318341
+rmssd,3,34,Time within scenario,T1,1.074082503,0.7310063827,1.578171205
+rmssd,3,34,Time within scenario,T2,0.5706155248,0.402850953,0.8082445249
+rmssd,3,34,Time within scenario,T3,0.822265134,0.6520887639,1.036852631
+rmssd,3,34,Time within scenario,T4,0.7399918433,0.5695366619,0.9614621232
+rmssd,5,26,Scenario,T2 − T1,0.9952819319,0.5102937776,1.941207531
+rmssd,5,26,Scenario,T3 − T1,0.9940267596,0.4390292706,2.250622601
+rmssd,5,26,Scenario,T4 − T1,0.9949186768,0.5069642359,1.95253058
+rmssd,5,26,Scenario,T3 − T2,0.9987388776,0.4825829977,2.066959156
+rmssd,5,26,Scenario,T4 − T2,0.9996350229,0.5230124935,1.910604797
+rmssd,5,26,Scenario,T4 − T3,1.000897277,0.7143389409,1.402408999
+rmssd,5,26,Time within scenario,T1,1.226424756,0.8361538553,1.798852773
+rmssd,5,26,Time within scenario,T2,0.686508218,0.46940504,1.004023164
+rmssd,5,26,Time within scenario,T3,0.837638269,0.6712114327,1.04533063
+rmssd,5,26,Time within scenario,T4,0.698565995,0.5333332424,0.9149897486

@@ -20,6 +20,12 @@ We revised the primary analysis after inspecting the break records and wrist acc
 
 ## Statistical analysis
 
+For wrist temperature, tonic EDA and device heart rate, we averaged each valid minute with up to two adjacent minutes on either side, stopping at gaps and session boundaries. We used session medians and retained all PMV values. Section S13 examines three symmetric PMV ranges around +0.50.
+
+For paired Hedges’ g, we averaged each participant’s matched morning and afternoon differences, using log differences for ratios. We divided the mean by the SD of these participant differences and applied a small-sample correction (Section S4). Thus g describes the observed differences relative to their variability across people. The model estimates also adjust for visit position. Table S18 gives the unadjusted contrasts by sex and period.
+
+Nested maximum-likelihood models gave changes in marginal R² and Cohen’s f (21 tests, Holm adjustment, Section S18). We also checked period differences using participant averages and sex × period using minute-level EDA with serial correlation (Section S19). In exploratory models we adjusted later levels for readings early in the same exposure (Section S21).
+
 We calculated session medians separately for each signal. We fitted mixed models with configuration, period, their interaction and categorical visit order, with random intercepts for participants and visits nested within participants. Session EDA and RMSSD were log transformed. We used cumulative-logit mixed models for the three ordinal endpoints. We tested the contribution of period, configuration, sex and their interactions using hierarchical maximum-likelihood comparisons with Holm adjustment over 21 tests. As a participant-level check, we averaged each person's four afternoon-minus-morning differences and evaluated all 2,048 sign permutations. We back-transformed the EDA contrast to a ratio.
 
 For within-session changes, we modelled 30-minute bin medians with at least ten usable minute starts, using categorical time and an autoregressive residual structure. We estimated changes relative to minutes 0–29 and weighted morning and afternoon equally for pooled contrasts. We used absolute EDA changes in µS for trajectories. The 15-minute analysis required five starts per bin. Confidence intervals are pointwise. We adjusted within-configuration changes and between-configuration differences in change separately within each period definition.
@@ -32,49 +38,111 @@ Of 15,840 planned minute starts, 14,878 had an eligible source observation befor
 
 ## Exposure and physiological responses
 
-Median session PMV was 0.520, 0.462, 0.508 and 0.487 for T1 through T4, respectively. No pairwise configuration contrast in the session-level physiological models reached the Holm-adjusted 0.05 threshold.
+In T1, median air temperature exceeded mean radiant temperature by 1.6 °C (28.1 versus 26.5 °C). In T2 this relationship reversed (27.1 versus 28.1 °C). Operative temperatures were close (27.3 and 27.6 °C). T2 had higher relative humidity (44.6% versus 40.7%) and a higher air-speed input (0.15 versus 0.10 m/s) than T1 (Table 3).
 
-![Session PMV and standard effective temperature. Points represent session medians.](../results/Figures/Exposure.svg)
+Air and mean radiant temperatures were closely matched at the desk in T3 and T4. Median SET fell from 26.6 to 25.9 °C as clothing insulation decreased and temperature rose. PMV ranged from 0.46 to 0.52 across configuration medians and from 0.27 to 0.68 across session medians (Figure 3). Only 46 of 88 sessions fell within 0.45–0.55. The adjusted T3–T2 PMV difference was 0.10 (95% CI 0.01 to 0.19, Holm p = 0.279).
 
-![Modelled physiological levels by configuration with pointwise 95% confidence intervals.](../results/Figures/Physiology.svg)
+| Measure | T1 | T2 | T3 | T4 |
+| --- | --- | --- | --- | --- |
+| Air temperature (°C) | 28.1 [28, 28.3] | 27.1 [27, 27.3] | 30.8 [30.6, 30.9] | 32.1 [32, 32.1] |
+| Globe temperature (°C) | 27.2 [27.2, 27.5] | 27.6 [27.6, 27.6] | 30.7 [30.7, 30.8] | 32 [32, 32.1] |
+| Mean radiant temperature (°C) | 26.5 [26.3, 26.7] | 28.1 [28, 28.2] | 30.7 [30.4, 30.8] | 32 [31.6, 32.2] |
+| Operative temperature (°C) | 27.3 [27.3, 27.5] | 27.6 [27.5, 27.6] | 30.7 [30.6, 30.8] | 32 [32, 32.1] |
+| Relative humidity (%) | 40.7 [36.1, 43.9] | 44.6 [43.1, 49.5] | 41.2 [37.8, 44.1] | 40.3 [36.6, 42.8] |
+| Air speed input (m/s) | 0.1 | 0.15 | 0.75 | 0.75 |
+| Clothing insulation (clo) | 0.49 | 0.49 | 0.49 | 0.25 |
+| Metabolic rate (met) | 1.1 | 1.1 | 1.1 | 1.1 |
+| CO₂ (ppm) | 560 [500, 677] | 656 [605, 708] | 590 [559, 628] | 606 [578, 647] |
+| PMV | 0.52 [0.471, 0.556] | 0.462 [0.438, 0.494] | 0.508 [0.494, 0.568] | 0.487 [0.445, 0.514] |
+| SET (°C) | 26.2 [26.1, 26.4] | 26.6 [26.6, 26.8] | 26.6 [26.4, 26.7] | 25.9 [25.7, 26] |
 
-Afternoon values were higher for all three main signals. Period was the only term that met the adjusted threshold in the 21 model comparisons. The participant-level checks gave similar evidence for all three signals.
+![Figure 3. Session medians (circles) and configuration medians (pink bars). The dashed target is PMV +0.5. Horizontal lines compare right versus left. Labels show paired g and Holm-adjusted p. Bold labels indicate Holm p ≤ 0.05. A large g can reflect little variation in the paired differences.](../results/Figures/Exposure.png)
 
-| Outcome | Afternoon versus morning (95% CI) | Paired Holm p | Model Cohen’s f | Model Holm p |
-|---|---:|---:|---:|---:|
-| Wrist temperature | +0.456 °C (0.230 to 0.682) | 0.0039 | 0.297 | <0.001 |
-| Tonic EDA | 1.553-fold (1.307 to 1.845) | 0.0029 | 0.229 | 0.0015 |
-| HR | +3.78 bpm (1.64 to 5.93) | 0.0039 | 0.341 | <0.001 |
+At similar operative temperatures, T2 had the lowest fitted wrist temperature and conductance (Figure 4). The paired wrist difference from T1 was similar in both periods and both sex groups (Table 4). In the warmer fan-assisted T3, the adjusted wrist estimate was 0.31 °C above T1. Raising operative temperature a further 1.3 °C with lighter clothing in T4 gave a small estimated wrist difference from T3 (+0.08 °C), with a 95% CI from −0.66 to 0.82 °C.
 
-The first two numeric columns give participant-level estimates and adjusted sign-flip tests. The last two give model comparisons from Table 5.
+The largest skin contrasts were between T4 and T2. Wrist temperature was an estimated 0.95 °C higher in T4 (paired g = 0.81, Holm p = 0.720), and the conductance ratio was 3.26 (g = 0.97, Holm p = 0.438). The pointwise CIs excluded zero and one, respectively (Table 4). No physiological comparison between configurations met the Holm criterion. Adjusted heart rate differences from T1 ranged from +0.55 to +0.88 bpm (Table S6).
+
+![Figure 4. Fitted levels and pointwise 95% CIs for 11 participants, averaged equally over periods and visit orders. EDA uses geometric means. Lines compare right versus left and give paired g and model Holm p when |g| ≥ 0.50 or p ≤ 0.10.](../results/Figures/Physiology.png)
+
+Table 4. Adjusted skin responses and unadjusted comparisons by period and sex.
+
+| Pair | Experimental rationale | Overall findings | By time of day | By sex |
+| --- | --- | --- | --- | --- |
+| T1 | Low air speed with standard clothing. Air was 1.6 °C warmer than the radiant surroundings. | Reference levels<br>Wrist 34.85 °C<br>EDA 1.21 µS | Both were higher in the afternoon.<br>Wrist 34.57 to 35.12 °C<br>EDA 0.96 to 1.52 µS | Men had higher average EDA (2.01 vs 0.66 µS) and wrist temperature (35.12 vs 34.51 °C). |
+| T2 vs T1 | Air conditioning and radiant heating made the air cooler than the radiant surroundings. | Both estimates were lower.<br>Wrist −0.56 [−1.27, 0.15] °C<br>EDA ratio 0.59 [0.27, 1.30] | Wrist differences<br>morning −0.45 °C and afternoon −0.46 °C. | Wrist differences<br>women −0.40 °C and men −0.50 °C. |
+| T3 vs T1 | A ceiling fan accompanied a 3.4 °C increase in operative temperature at the same clothing level. | Both estimates were higher.<br>Wrist +0.31 [−0.60, 1.22] °C<br>EDA ratio 1.44 [0.52, 3.98] | Wrist differences<br>morning 0.21 °C and afternoon 0.05 °C. | Wrist differences<br>women 0.54 °C and men −0.22 °C. |
+| T4 vs T3 | Operative temperature rose 1.3 °C at the same fan setting. Clothing fell from 0.49 to 0.25 clo. | Wrist estimates were close.<br>Wrist +0.08 [−0.66, 0.82] °C<br>EDA ratio 1.33 [0.58, 3.05] | EDA ratios<br>morning 1.14 and afternoon 1.57. | EDA ratios<br>women 1.08 and men 1.60. |
+| T4 vs T2 | Warm air and a fan in T4 contrasted with cooled air and heated surfaces in T2. | Largest skin contrasts<br>Wrist +0.95 [0.15, 1.75] °C<br>EDA ratio 3.26 [1.33, 7.98] | EDA ratios<br>morning 2.63 and afternoon 4.06. | EDA ratios<br>women 3.40 and men 3.17. |
+
+T1 values are means of session medians (geometric means for EDA). Subsequent rows compare the first configuration with the second. Adjusted estimates include pointwise 95% CIs. Period and sex columns show unadjusted within-person comparisons (11 participants per period, five women and six men). They do not test interactions. Tables S6 and S18 give all contrasts, paired effect sizes and intervals.
+
+Period met the Holm criterion for all three signals (Table 5). Adding configuration increased marginal R² by 0.112 for wrist temperature, 0.084 for log conductance and 0.004 for heart rate. The largest increase was 0.240 for sex in the conductance model (f = 0.63). That comparison relied on 11 people and had Holm p = 0.142. No interaction met the adjusted criterion.
+
+Table 5. Contribution of each term to session-level model fit across 88 sessions. Each outcome is shown with the change in marginal R², Cohen’s f and Holm-adjusted p.
+
+| Term | Wrist ΔR²m | Wrist f | Wrist Holm p | Log EDA ΔR²m | Log EDA f | Log EDA Holm p | HR ΔR²m | HR f | HR Holm p |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Configuration | 0.112 | 0.38 | 0.787 | 0.084 | 0.37 | 0.448 | 0.004 | 0.07 | 1.000 |
+| Period | 0.071 | 0.30 | <0.001 | 0.032 | 0.23 | 0.001 | 0.115 | 0.37 | <0.001 |
+| Sex | 0.015 | 0.14 | 1.000 | 0.240 | 0.63 | 0.142 | 0.006 | 0.09 | 1.000 |
+| Configuration × period | 0.002 | 0.06 | 1.000 | 0.004 | 0.08 | 1.000 | 0.005 | 0.07 | 1.000 |
+| Configuration × sex | 0.039 | 0.23 | 1.000 | 0.005 | 0.09 | 1.000 | 0.016 | 0.14 | 1.000 |
+| Sex × period | 0.001 | 0.04 | 1.000 | 0.001 | 0.04 | 1.000 | 0.004 | 0.06 | 1.000 |
+| Configuration × sex × period | 0.004 | 0.07 | 1.000 | 0.002 | 0.06 | 1.000 | 0.001 | 0.04 | 1.000 |
+
+Period compares afternoon with morning. Each main effect was omitted from the additive model in turn. We tested two-way interactions in a model containing all two-way interactions and tested the three-way interaction against that model. Values across rows do not sum to total R². Bold p-values meet the 0.05 criterion (Section S18).
 
 ## Within-session changes
 
-Pooled HR declined from the first to the last half-hour in all four configurations. The change met the adjusted threshold in T1, T3 and T4. No difference in 30-minute changes between configurations met that threshold. The individual within-configuration tests therefore provide no evidence that the HR decline differed between T2 and the other configurations.
+From the first to the last half-hour, estimated wrist temperature changed by +0.26, −0.18, +0.02 and +0.40 °C in T1 through T4, respectively (Figure 5). Tonic conductance rose most in T4 (+1.48 µS, 95% CI 0.47 to 2.49, paired g = 0.90, Holm p = 0.434) and changed little in T2 (−0.09 µS). Heart rate fell by 2.97–4.34 bpm across configurations. This decline met the Holm criterion in T3 and T4. No difference in change between configurations met that criterion. The T4–T2 contrast in wrist temperature change was larger in the morning than in the afternoon, but the period interaction was uncertain after adjustment (Section S12).
 
-| Configuration | HR change in bpm (95% CI) | Paired Hedges’ g | Holm p |
-|---|---:|---:|---:|
-| T1 | −4.44 (−6.43 to −2.45) | −1.47 | 0.0305 |
-| T2 | −3.16 (−5.66 to −0.66) | −0.84 | 0.8006 |
-| T3 | −4.68 (−6.70 to −2.65) | −1.12 | 0.0240 |
-| T4 | −3.28 (−4.68 to −1.87) | −1.45 | 0.0227 |
+| Configuration | HR change in bpm [95% CI] | Paired g | Holm p |
+|---|---|---|---|
+| T1 | −4.20 [−6.57, −1.83] | −1.18 | 0.146 |
+| T2 | −3.26 [−6.10, −0.43] | −0.80 | 1.000 |
+| T3 | −4.34 [−6.38, −2.31] | −1.22 | 0.043 |
+| T4 | −2.97 [−4.36, −1.59] | −1.33 | 0.043 |
 
-![Figure 5. Pooled changes from the first half-hour.](../results/Figures/Changes-Pooled.svg)
+![Figure 5. Changes relative to minutes 0–29, averaged over morning and afternoon. Bars show pointwise 95% CIs. The right side compares minutes 150–179 with minutes 0–29 within each configuration. Bold values mark |paired g| ≥ 0.50 or Holm p ≤ 0.05 in their respective columns.](../results/Figures/Changes-Pooled.png)
 
-![Figure 6. Morning and afternoon estimates within configuration.](../results/Figures/Figure-6.png)
+## Period and sex
 
-![Figure 7. Exploratory comparisons by sex.](../results/Figures/Figure-7.png)
+Across configurations, afternoon values exceeded morning values by 0.47 °C at the wrist (95% CI 0.24 to 0.69) and 3.88 bpm for heart rate (1.69 to 6.06). The conductance ratio was 1.56 (1.31 to 1.86, Table S26). These paired comparisons average four visits per participant. Within individual configurations, none of the period comparisons for these three signals met the Holm criterion (Figure 6, Table S9). Heart rate declined within sessions in both periods (Figures S1 and S2).
+
+![Figure 6. Adjusted session levels by period for the same 11 participants. Bars show pointwise 95% CIs. Tonic EDA uses geometric means on a log scale. Labels compare afternoon with morning using paired Hedges’ g and Holm-adjusted model p-values (Table S9).](../results/Figures/Figure-6.png)
+
+Men had higher fitted tonic conductance than women in every configuration (Figure 7). Averaged across configurations, the estimated ratio was 3.39 (95% CI 1.28 to 8.93, independent-groups g = 1.58, 95% CI 0.27 to 3.11, Holm p = 0.058). Overall differences in wrist temperature (+0.21 °C, −0.49 to 0.91) and heart rate (+0.92 bpm, −5.95 to 7.80) were imprecise.
+
+The wrist temperature gap between men and women was +0.58 °C in T1 and −0.14 °C in T3. None of the three outcomes showed clear evidence that the sex difference varied across configurations (Tables S19–S21).
+
+Afternoon conductance was 1.42 times the morning level in women and 1.69 times the morning level in men. The ratio of these changes was 1.19 (95% CI 0.73 to 1.94, Holm p = 0.961). The joint test across T1–T4 also gave little evidence of a sex difference in this change (Table S22).
+
+![Figure 7. Adjusted session levels for five women and six men, averaged equally over morning and afternoon. Axes and intervals follow Figure 6. Labels compare men with women using independent-groups Hedges’ g and Holm-adjusted model p-values (Table S19).](../results/Figures/Figure-7.png)
 
 ## Thermal perception
 
-Participants requested cooling in 18 of 21 T4 questionnaires and six of 21 T2 questionnaires. The odds of a higher thermal preference category, indicating a preference for warmer conditions, were lower in T4 than T2 (odds ratio 0.077, 95% CI 0.016 to 0.370, Holm p = 0.025). Across configurations, afternoon responses shifted towards warmer sensation, greater discomfort and a preference for cooling.
+Of 88 sessions, 83 had endpoint questionnaires and 35 responses came at or after minute 180. Participants requested cooling on 14/22 questionnaires in T1, 6/21 in T2, 17/19 in T3 and 18/21 in T4 (Figure 8). For T4 versus T2, the odds ratio for a warmer preference category was 0.077 (95% CI 0.016 to 0.370, Holm p = 0.025). After averaging the signs of matched vote differences, nine participants favored cooler conditions in T4 relative to T2 and two had a net tie. The paired net probability was −0.68 (−0.91 to −0.45). A sign-flip test of this participant summary gave Holm p = 0.070 (Table S7).
 
-![Figure 8. Endpoint thermal votes.](../results/Figures/Votes.svg)
+The corresponding odds ratios for warmer sensation and greater discomfort were 7.06 (1.33 to 37.53) and 0.91 (0.14 to 5.94). Only preference met the Holm criterion among configuration contrasts. Across configurations, afternoon responses indicated warmer sensations, greater discomfort and stronger preference for cooling (Table S7). Restricting PMV to 0.45–0.55 left five participants with votes in both T4 and T2. Cooling requests remained more frequent in T4 (8/10 versus 3/11), with an imprecise odds ratio (0.180, 0.013 to 2.539, Table S15).
+
+![Figure 8. All 83 endpoint questionnaires. Boxes span the quartiles, pink marks show medians and whiskers show the range. Higher scores indicate warmer sensation, greater discomfort or a desire for warmer conditions. Odds ratios above panels compare right versus left. Labels below compare periods. All p-values are Holm-adjusted.](../results/Figures/Votes.png)
 
 # Interpretation and limitations
 
-Across these four configurations, the most consistent physiological differences were between morning and afternoon. The protocol cannot isolate endogenous circadian effects from time awake, prior exposure, lunch or repeated testing. The small sample also limits inferences about equivalence between configurations or differences by sex. Wrist acceleration cannot establish whether a participant left the room. Seven of the nine inferred interruptions occurred in two participants. The [supplement](supplement/supplement.qmd) reports how the findings changed with the exclusion rule.
+Tonic conductance estimates rose from T1 to T3 and from T3 to T4, although both intervals included one. T4 and T2 differed most in conductance (ratio 3.26) and also differed in air and radiant temperatures, air movement and clothing. Allowing unequal residual variances or excluding first visits gave ratios of 3.27 and 3.12 (Table S10). Restricting PMV to 0.45–0.55 gave 1.25 (95% CI 0.24 to 6.67, Table S16). The restriction changed the participants and sessions contributing to the estimate. The data therefore leave considerable uncertainty about conductance at closely matched PMV.
+
+Men had higher average conductance than women. In sessions with early readings, the estimated male-to-female ratio for minutes 20–178 fell from 3.46 to 1.74 after adjustment for minutes 2–9 (Section S21). Much of the difference was already present early in exposure. The afternoon rise averaged 1.48 µS in men and 0.34 µS in women (difference 1.15 µS, 95% CI −0.25 to 2.54). Treating successive minutes as independent overstated the evidence for an interaction (Table S27). Only 11 independent profiles informed this comparison.
+
+Heart rate generally fell during each session even though afternoon levels were higher than morning levels. The adjusted afternoon difference fell from 2.99 to 0.97 bpm when the early window extended through minute 19 instead of minute 9. Both windows include exposure and may capture early responses. The afternoon session always followed lunch and a previous exposure, so the period contrast cannot isolate a circadian effect.
+
+Only T3 and T4 occurred first. Adjustment assumes a common visit-order effect and cannot exclude carryover. Air speed at one height cannot describe airflow around a seated person or desk. We did not record water intake or standardize lunch. Some questionnaires followed the sensor window, and windows starting near its end could extend beyond it. Wrist measurements are local and pulse screening may favor still periods. Preference, timing and PMV restrictions were exploratory. Pointwise CIs do not account for these choices. We did not test neutral or cool targets.
+
+At a slightly warm PMV target, the combination of cooled air and warmer surfaces (T2) gave the lowest wrist temperature and conductance estimates. The largest estimated skin differences were between T2 and the warmest fan-assisted configuration (T4). No physiological comparison between configurations met the Holm criterion.
+
+Participants requested cooling more often in T4 than in T2, including on some occasions when they rated T4 comfortable. This exploratory finding supports asking about preferred changes when comparing cooling strategies. A larger study with balanced visit order and independent variation of air speed and clothing at each temperature could distinguish their contributions.
 
 # Data and code availability
+
+[Explore the updated analyses](https://bilgekobas.github.io/SL2201_PMV05/#baseline). The smoothing and early-window analyses are available on GitHub and postdate the v4 archive.
 
 The [SL2201 repository](https://github.com/bilgekobas/SL2201_PMV05) provides minute-level eligibility, the selected dataset, raw E4 recordings and analysis code. [Zenodo v4](https://doi.org/10.5281/zenodo.25508631) archives all 44 raw Empatica E4 recordings, the 14,579 eligible minute starts, the full eligibility ledger including the nine inferred interruptions, and the analysis code. The raw and processed data are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
